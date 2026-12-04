@@ -5,7 +5,7 @@ shows the installed version.
 
 ## General
 
-![General tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/ffccebeca1e651fd3f2f7d68f724da6b6f13450b/assets/img/settings-general.png)
+![General tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/50099823630a3b363a3b7e6550c6b5dab13f71da/assets/img/settings-general.png)
 
 ### Recording
 
@@ -58,7 +58,7 @@ status shows whether it is available.
 
 ## Camera
 
-![Camera tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/ffccebeca1e651fd3f2f7d68f724da6b6f13450b/assets/img/settings-camera.png)
+![Camera tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/50099823630a3b363a3b7e6550c6b5dab13f71da/assets/img/settings-camera.png)
 
 | Setting | Default | Effect |
 | --- | --- | --- |
@@ -76,7 +76,7 @@ the way it is configured there; without one, the file preview is used.
 
 ## Temperature
 
-![Temperature tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/ffccebeca1e651fd3f2f7d68f724da6b6f13450b/assets/img/settings-temperature.png)
+![Temperature tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/50099823630a3b363a3b7e6550c6b5dab13f71da/assets/img/settings-temperature.png)
 
 | Setting | Default | Effect |
 | --- | --- | --- |
@@ -85,7 +85,7 @@ the way it is configured there; without one, the file preview is used.
 
 ## Report
 
-![Report tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/ffccebeca1e651fd3f2f7d68f724da6b6f13450b/assets/img/settings-report.png)
+![Report tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/50099823630a3b363a3b7e6550c6b5dab13f71da/assets/img/settings-report.png)
 
 Reports are rendered from Jinja templates, one for a single print job and one for several.
 
@@ -96,11 +96,12 @@ Reports are rendered from Jinja templates, one for a single print job and one fo
 
 ## Export / Import
 
-![Export and import tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/ffccebeca1e651fd3f2f7d68f724da6b6f13450b/assets/img/settings-export-import.png)
+![Export and import tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/50099823630a3b363a3b7e6550c6b5dab13f71da/assets/img/settings-export-import.png)
 
 - **Export** downloads all print jobs as a CSV file.
 - **Import** uploads a CSV file and either **appends** it (default) or **replaces** the
-  current database. A backup of the database is created before every import.
+  current database. A backup of the database is created before every import; spools in
+  SpoolManagerExtended are not changed.
 
 The delimiter is a comma, a header row is required and the column order doesn't matter.
 Mandatory columns are `Print result [success canceled failed]`, `File Name`,
@@ -109,7 +110,7 @@ The **sample csv** link downloads a file with every column.
 
 ## Storage
 
-![Storage tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/ffccebeca1e651fd3f2f7d68f724da6b6f13450b/assets/img/settings-storage.png)
+![Storage tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/50099823630a3b363a3b7e6550c6b5dab13f71da/assets/img/settings-storage.png)
 
 | Section | What it does |
 | --- | --- |
@@ -126,7 +127,7 @@ database, and are not shared with other instances. Backups are named like
 
 ## Debugging
 
-![Debugging tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/ffccebeca1e651fd3f2f7d68f724da6b6f13450b/assets/img/settings-debugging.png)
+![Debugging tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/50099823630a3b363a3b7e6550c6b5dab13f71da/assets/img/settings-debugging.png)
 
 | Setting | Default | Effect |
 | --- | --- | --- |

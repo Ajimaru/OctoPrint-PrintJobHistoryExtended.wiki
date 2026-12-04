@@ -50,7 +50,7 @@ flowchart TD
 
 ## Print job table
 
-![Print job table with filament, notes, costs and images](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/ffccebeca1e651fd3f2f7d68f724da6b6f13450b/assets/img/print-job-table.png)
+![Print job table with filament, notes, costs and images](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/50099823630a3b363a3b7e6550c6b5dab13f71da/assets/img/print-job-table.png)
 
 The **Print Job History Extended** tab lists the recorded jobs, newest first. Each row shows the
 result, user, start and end time, duration, file with size, temperatures, height and layers,
@@ -76,7 +76,7 @@ column):
 
 ## Editing a print job
 
-![Edit dialog of a print job: general tab](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/ffccebeca1e651fd3f2f7d68f724da6b6f13450b/assets/img/edit-print-job.png)
+![Edit dialog of a print job: general tab](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/50099823630a3b363a3b7e6550c6b5dab13f71da/assets/img/edit-print-job.png)
 
 The header shows the file, the result icon, start, end and duration, height and layers, and
 the temperatures. Clicking the result icon changes the result (success or failed).
@@ -87,7 +87,7 @@ the temperatures. Clicking the result icon changes the result (success or failed
 - **Tool measurement**: one row per tool for prints with several extruders.
 - **Costs**: total, filament, electricity, printer and any number of named other costs.
 
-![Edit dialog of a print job: costs tab](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/ffccebeca1e651fd3f2f7d68f724da6b6f13450b/assets/img/edit-print-job-costs.png)
+![Edit dialog of a print job: costs tab](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/50099823630a3b363a3b7e6550c6b5dab13f71da/assets/img/edit-print-job-costs.png)
 
 Below the tabs is the note editor. On the right, **Capture** shows the webcam stream and
 **Take snapshot** keeps the picture, **Delete Image** removes the image and
@@ -98,15 +98,16 @@ loads the job's file again when it is still available. **Save** stores the chang
 
 ## Statistics
 
-![Statistics of all print jobs](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/ffccebeca1e651fd3f2f7d68f724da6b6f13450b/assets/img/statistics.png)
+![Statistics of all print jobs](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/50099823630a3b363a3b7e6550c6b5dab13f71da/assets/img/statistics.png)
 
 **Statistic** sums up the jobs that match the current filter and timeframe: count, results,
 first and last date, total duration, used length and weight, file size, and how often each
-material and spool was used.
+material and spool was used. Recorded jobs count per tool; jobs imported from CSV count with
+the totals of their row.
 
 ## Comparing slicer settings
 
-![Slicer settings of two print jobs side by side](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/ffccebeca1e651fd3f2f7d68f724da6b6f13450b/assets/img/compare-slicer-settings.png)
+![Slicer settings of two print jobs side by side](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/50099823630a3b363a3b7e6550c6b5dab13f71da/assets/img/compare-slicer-settings.png)
 
 Select two or more jobs and click **Compare selected**. The dialog lists every slicer setting
 read from the G-code side by side; values that differ from the first job are red, settings a
@@ -128,7 +129,7 @@ every import.
 
 ## Optional plugins
 
-![Optional plugins hint](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/ffccebeca1e651fd3f2f7d68f724da6b6f13450b/assets/img/missing-plugins.png)
+![Optional plugins hint](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/50099823630a3b363a3b7e6550c6b5dab13f71da/assets/img/missing-plugins.png)
 
 Two plugins unlock data this plugin cannot collect on its own. If either is missing, a hint
 points at it once; **disable optional plugin check** or the setting in
