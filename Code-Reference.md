@@ -1,10 +1,10 @@
 # Code Reference
 
 > [!NOTE]
-> Generated from the Python docstrings and JSDoc comments at commit [`aa90a56`](https://github.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/commit/aa90a561b9526fe8a4f7525399e22df07608a38f)
+> Generated from the Python docstrings and JSDoc comments at commit [`ffccebe`](https://github.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/commit/ffccebeca1e651fd3f2f7d68f724da6b6f13450b)
 > on every wiki sync. Edit the source code, not this page.
 
-**Python:** [`octoprint_PrintJobHistoryExtended.CameraManager`](#octoprint_printjobhistoryextendedcameramanager) · [`octoprint_PrintJobHistoryExtended.DatabaseManager`](#octoprint_printjobhistoryextendeddatabasemanager) · [`octoprint_PrintJobHistoryExtended.WrappedLoggingHandler`](#octoprint_printjobhistoryextendedwrappedlogginghandler) · [`octoprint_PrintJobHistoryExtended`](#octoprint_printjobhistoryextended) · [`octoprint_PrintJobHistoryExtended.api.PrintJobHistoryExtendedAPI`](#octoprint_printjobhistoryextendedapiprintjobhistoryextendedapi) · [`octoprint_PrintJobHistoryExtended.api.TransformPrintJob2JSON`](#octoprint_printjobhistoryextendedapitransformprintjob2json) · [`octoprint_PrintJobHistoryExtended.api.TransformSlicerSettings2JSON`](#octoprint_printjobhistoryextendedapitransformslicersettings2json) · [`octoprint_PrintJobHistoryExtended.common.CSVExportImporter`](#octoprint_printjobhistoryextendedcommoncsvexportimporter) · [`octoprint_PrintJobHistoryExtended.common.CameraSettingsMigration`](#octoprint_printjobhistoryextendedcommoncamerasettingsmigration) · [`octoprint_PrintJobHistoryExtended.common.DateTimeUtils`](#octoprint_printjobhistoryextendedcommondatetimeutils) · [`octoprint_PrintJobHistoryExtended.common.PrintJobUtils`](#octoprint_printjobhistoryextendedcommonprintjobutils) · [`octoprint_PrintJobHistoryExtended.common.ResetAbleLogFileHandler`](#octoprint_printjobhistoryextendedcommonresetablelogfilehandler) · [`octoprint_PrintJobHistoryExtended.common.SettingsKeys`](#octoprint_printjobhistoryextendedcommonsettingskeys) · [`octoprint_PrintJobHistoryExtended.common.SlicerSettingsParser`](#octoprint_printjobhistoryextendedcommonslicersettingsparser) · [`octoprint_PrintJobHistoryExtended.common.StringUtils`](#octoprint_printjobhistoryextendedcommonstringutils) · [`octoprint_PrintJobHistoryExtended.models.BaseModel`](#octoprint_printjobhistoryextendedmodelsbasemodel) · [`octoprint_PrintJobHistoryExtended.models.CostModel`](#octoprint_printjobhistoryextendedmodelscostmodel) · [`octoprint_PrintJobHistoryExtended.models.FilamentModel`](#octoprint_printjobhistoryextendedmodelsfilamentmodel) · [`octoprint_PrintJobHistoryExtended.models.PluginMetaDataModel`](#octoprint_printjobhistoryextendedmodelspluginmetadatamodel) · [`octoprint_PrintJobHistoryExtended.models.PrintJobModel`](#octoprint_printjobhistoryextendedmodelsprintjobmodel) · [`octoprint_PrintJobHistoryExtended.models.PrintJobSpoolMapModel`](#octoprint_printjobhistoryextendedmodelsprintjobspoolmapmodel) · [`octoprint_PrintJobHistoryExtended.models.TemperatureModel`](#octoprint_printjobhistoryextendedmodelstemperaturemodel) · [`octoprint_PrintJobHistoryExtended.services.PrintJobService`](#octoprint_printjobhistoryextendedservicesprintjobservice) · [`octoprint_PrintJobHistoryExtended.services.SlicerSettingsService`](#octoprint_printjobhistoryextendedservicesslicersettingsservice) · [`octoprint_PrintJobHistoryExtended.test.test_CameraSettingsMigration`](#octoprint_printjobhistoryextendedtesttest_camerasettingsmigration) · [`octoprint_PrintJobHistoryExtended.test.test_DatabaseManager`](#octoprint_printjobhistoryextendedtesttest_databasemanager) · [`octoprint_PrintJobHistoryExtended.test.test_LegacyMigration`](#octoprint_printjobhistoryextendedtesttest_legacymigration) · [`octoprint_PrintJobHistoryExtended.test.test_Permissions`](#octoprint_printjobhistoryextendedtesttest_permissions) · [`octoprint_PrintJobHistoryExtended.test.test_PluginDependencyVersions`](#octoprint_printjobhistoryextendedtesttest_plugindependencyversions) · [`octoprint_PrintJobHistoryExtended.test.test_PrintJobEnd`](#octoprint_printjobhistoryextendedtesttest_printjobend) · [`octoprint_PrintJobHistoryExtended.test.test_PrintJobImage`](#octoprint_printjobhistoryextendedtesttest_printjobimage) · [`octoprint_PrintJobHistoryExtended.test.test_PrintJobModel`](#octoprint_printjobhistoryextendedtesttest_printjobmodel) · [`octoprint_PrintJobHistoryExtended.test.test_PrintJobReport`](#octoprint_printjobhistoryextendedtesttest_printjobreport) · [`octoprint_PrintJobHistoryExtended.test.test_PrintJobService`](#octoprint_printjobhistoryextendedtesttest_printjobservice) · [`octoprint_PrintJobHistoryExtended.test.test_PrintJobUtils`](#octoprint_printjobhistoryextendedtesttest_printjobutils) · [`octoprint_PrintJobHistoryExtended.test.test_ResetAbleLogFileHandler`](#octoprint_printjobhistoryextendedtesttest_resetablelogfilehandler) · [`octoprint_PrintJobHistoryExtended.test.test_SelectionErrorDisclosure`](#octoprint_printjobhistoryextendedtesttest_selectionerrordisclosure) · [`octoprint_PrintJobHistoryExtended.test.test_SlicerSettingsParser`](#octoprint_printjobhistoryextendedtesttest_slicersettingsparser) · [`octoprint_PrintJobHistoryExtended.test.test_SnapshotRoutes`](#octoprint_printjobhistoryextendedtesttest_snapshotroutes) · [`octoprint_PrintJobHistoryExtended.test.test_SpoolManagerUsage`](#octoprint_printjobhistoryextendedtesttest_spoolmanagerusage) · [`octoprint_PrintJobHistoryExtended.test.test_StringUtils`](#octoprint_printjobhistoryextendedtesttest_stringutils) · [`octoprint_PrintJobHistoryExtended.test.test_TemplateAutoescape`](#octoprint_printjobhistoryextendedtesttest_templateautoescape)
+**Python:** [`octoprint_PrintJobHistoryExtended.CameraManager`](#octoprint_printjobhistoryextendedcameramanager) · [`octoprint_PrintJobHistoryExtended.DatabaseManager`](#octoprint_printjobhistoryextendeddatabasemanager) · [`octoprint_PrintJobHistoryExtended.WrappedLoggingHandler`](#octoprint_printjobhistoryextendedwrappedlogginghandler) · [`octoprint_PrintJobHistoryExtended`](#octoprint_printjobhistoryextended) · [`octoprint_PrintJobHistoryExtended.api.PrintJobHistoryExtendedAPI`](#octoprint_printjobhistoryextendedapiprintjobhistoryextendedapi) · [`octoprint_PrintJobHistoryExtended.api.TransformPrintJob2JSON`](#octoprint_printjobhistoryextendedapitransformprintjob2json) · [`octoprint_PrintJobHistoryExtended.api.TransformSlicerSettings2JSON`](#octoprint_printjobhistoryextendedapitransformslicersettings2json) · [`octoprint_PrintJobHistoryExtended.common.CSVExportImporter`](#octoprint_printjobhistoryextendedcommoncsvexportimporter) · [`octoprint_PrintJobHistoryExtended.common.CameraSettingsMigration`](#octoprint_printjobhistoryextendedcommoncamerasettingsmigration) · [`octoprint_PrintJobHistoryExtended.common.DateTimeUtils`](#octoprint_printjobhistoryextendedcommondatetimeutils) · [`octoprint_PrintJobHistoryExtended.common.PrintJobUtils`](#octoprint_printjobhistoryextendedcommonprintjobutils) · [`octoprint_PrintJobHistoryExtended.common.ResetAbleLogFileHandler`](#octoprint_printjobhistoryextendedcommonresetablelogfilehandler) · [`octoprint_PrintJobHistoryExtended.common.SettingsKeys`](#octoprint_printjobhistoryextendedcommonsettingskeys) · [`octoprint_PrintJobHistoryExtended.common.SlicerSettingsParser`](#octoprint_printjobhistoryextendedcommonslicersettingsparser) · [`octoprint_PrintJobHistoryExtended.common.StringUtils`](#octoprint_printjobhistoryextendedcommonstringutils) · [`octoprint_PrintJobHistoryExtended.models.BaseModel`](#octoprint_printjobhistoryextendedmodelsbasemodel) · [`octoprint_PrintJobHistoryExtended.models.CostModel`](#octoprint_printjobhistoryextendedmodelscostmodel) · [`octoprint_PrintJobHistoryExtended.models.FilamentModel`](#octoprint_printjobhistoryextendedmodelsfilamentmodel) · [`octoprint_PrintJobHistoryExtended.models.PluginMetaDataModel`](#octoprint_printjobhistoryextendedmodelspluginmetadatamodel) · [`octoprint_PrintJobHistoryExtended.models.PrintJobModel`](#octoprint_printjobhistoryextendedmodelsprintjobmodel) · [`octoprint_PrintJobHistoryExtended.models.PrintJobSpoolMapModel`](#octoprint_printjobhistoryextendedmodelsprintjobspoolmapmodel) · [`octoprint_PrintJobHistoryExtended.models.TemperatureModel`](#octoprint_printjobhistoryextendedmodelstemperaturemodel) · [`octoprint_PrintJobHistoryExtended.services.PrintJobService`](#octoprint_printjobhistoryextendedservicesprintjobservice) · [`octoprint_PrintJobHistoryExtended.services.SlicerSettingsService`](#octoprint_printjobhistoryextendedservicesslicersettingsservice) · [`octoprint_PrintJobHistoryExtended.test.test_CameraSettingsMigration`](#octoprint_printjobhistoryextendedtesttest_camerasettingsmigration) · [`octoprint_PrintJobHistoryExtended.test.test_DatabaseManager`](#octoprint_printjobhistoryextendedtesttest_databasemanager) · [`octoprint_PrintJobHistoryExtended.test.test_LegacyMigration`](#octoprint_printjobhistoryextendedtesttest_legacymigration) · [`octoprint_PrintJobHistoryExtended.test.test_Permissions`](#octoprint_printjobhistoryextendedtesttest_permissions) · [`octoprint_PrintJobHistoryExtended.test.test_PluginDependencyVersions`](#octoprint_printjobhistoryextendedtesttest_plugindependencyversions) · [`octoprint_PrintJobHistoryExtended.test.test_PrintJobEnd`](#octoprint_printjobhistoryextendedtesttest_printjobend) · [`octoprint_PrintJobHistoryExtended.test.test_PrintJobImage`](#octoprint_printjobhistoryextendedtesttest_printjobimage) · [`octoprint_PrintJobHistoryExtended.test.test_PrintJobModel`](#octoprint_printjobhistoryextendedtesttest_printjobmodel) · [`octoprint_PrintJobHistoryExtended.test.test_PrintJobReport`](#octoprint_printjobhistoryextendedtesttest_printjobreport) · [`octoprint_PrintJobHistoryExtended.test.test_PrintJobService`](#octoprint_printjobhistoryextendedtesttest_printjobservice) · [`octoprint_PrintJobHistoryExtended.test.test_PrintJobUtils`](#octoprint_printjobhistoryextendedtesttest_printjobutils) · [`octoprint_PrintJobHistoryExtended.test.test_ResetAbleLogFileHandler`](#octoprint_printjobhistoryextendedtesttest_resetablelogfilehandler) · [`octoprint_PrintJobHistoryExtended.test.test_SelectionErrorDisclosure`](#octoprint_printjobhistoryextendedtesttest_selectionerrordisclosure) · [`octoprint_PrintJobHistoryExtended.test.test_SlicerSettingsParser`](#octoprint_printjobhistoryextendedtesttest_slicersettingsparser) · [`octoprint_PrintJobHistoryExtended.test.test_SnapshotRoutes`](#octoprint_printjobhistoryextendedtesttest_snapshotroutes) · [`octoprint_PrintJobHistoryExtended.test.test_SpoolManagerUsage`](#octoprint_printjobhistoryextendedtesttest_spoolmanagerusage) · [`octoprint_PrintJobHistoryExtended.test.test_StringUtils`](#octoprint_printjobhistoryextendedtesttest_stringutils) · [`octoprint_PrintJobHistoryExtended.test.test_TemplateAutoescape`](#octoprint_printjobhistoryextendedtesttest_templateautoescape) · [`octoprint_PrintJobHistoryExtended.test.test_UploadPaths`](#octoprint_printjobhistoryextendedtesttest_uploadpaths)
 
 **JavaScript:** [`octoprint_PrintJobHistoryExtended/static/js/PrintJobHistoryExtended-APIClient.js`](#octoprint_printjobhistoryextendedstaticjsprintjobhistoryextended-apiclientjs) · [`octoprint_PrintJobHistoryExtended/static/js/PrintJobHistoryExtended-ComponentFactory.js`](#octoprint_printjobhistoryextendedstaticjsprintjobhistoryextended-componentfactoryjs) · [`octoprint_PrintJobHistoryExtended/static/js/PrintJobHistoryExtended-EditJobDialog.js`](#octoprint_printjobhistoryextendedstaticjsprintjobhistoryextended-editjobdialogjs) · [`octoprint_PrintJobHistoryExtended/static/js/PrintJobHistoryExtended-ImportDialog.js`](#octoprint_printjobhistoryextendedstaticjsprintjobhistoryextended-importdialogjs) · [`octoprint_PrintJobHistoryExtended/static/js/PrintJobHistoryExtended-LegacyMigration.js`](#octoprint_printjobhistoryextendedstaticjsprintjobhistoryextended-legacymigrationjs) · [`octoprint_PrintJobHistoryExtended/static/js/PrintJobHistoryExtended-MessageConfirmDialog.js`](#octoprint_printjobhistoryextendedstaticjsprintjobhistoryextended-messageconfirmdialogjs) · [`octoprint_PrintJobHistoryExtended/static/js/PrintJobHistoryExtended-PluginCheckDialog.js`](#octoprint_printjobhistoryextendedstaticjsprintjobhistoryextended-plugincheckdialogjs) · [`octoprint_PrintJobHistoryExtended/static/js/PrintJobHistoryExtended-SettingsCompareDialog.js`](#octoprint_printjobhistoryextendedstaticjsprintjobhistoryextended-settingscomparedialogjs) · [`octoprint_PrintJobHistoryExtended/static/js/PrintJobHistoryExtended-StatisticDialog.js`](#octoprint_printjobhistoryextendedstaticjsprintjobhistoryextended-statisticdialogjs) · [`octoprint_PrintJobHistoryExtended/static/js/PrintJobHistoryExtended.js`](#octoprint_printjobhistoryextendedstaticjsprintjobhistoryextendedjs) · [`octoprint_PrintJobHistoryExtended/static/js/ResetSettingsUtilV3.js`](#octoprint_printjobhistoryextendedstaticjsresetsettingsutilv3js) · [`octoprint_PrintJobHistoryExtended/static/js/TableItemHelper.js`](#octoprint_printjobhistoryextendedstaticjstableitemhelperjs)
 
@@ -636,6 +636,17 @@ _No docstring._
 Route: `PUT /undoLegacyMigration/<undoKind>`
 
 _No docstring._
+
+</details>
+
+#### Functions
+
+<details>
+<summary>Functions (1)</summary>
+
+**`resolvedInside(path, folder)`**
+
+Return path resolved to an absolute path if it lies inside folder, else None.
 
 </details>
 
@@ -3056,6 +3067,80 @@ _No docstring._
 <summary>Functions (1)</summary>
 
 **`renderUiTemplate(templateName, autoescape)`**
+
+_No docstring._
+
+</details>
+
+### `octoprint_PrintJobHistoryExtended.test.test_UploadPaths`
+
+Tests that the upload routes only move files OctoPrint stored and only into their folder.
+
+The routes take the uploaded file's path from a form field and, for snapshots, the target
+name from the URL. Both are checked: the source must lie in the system temp folder, where
+OctoPrint keeps uploads, and the snapshot must stay in the snapshot folder.
+
+#### class `TestResolvedInside`
+
+Bases: `unittest.TestCase`
+
+<details>
+<summary>Methods (7)</summary>
+
+**`setUp()`**
+
+_No docstring._
+
+**`tearDown()`**
+
+_No docstring._
+
+**`test_a_file_in_the_folder_is_accepted()`**
+
+_No docstring._
+
+**`test_parent_references_cannot_leave_the_folder()`**
+
+_No docstring._
+
+**`test_a_folder_sharing_the_name_prefix_is_outside()`**
+
+_No docstring._
+
+**`test_a_symlink_pointing_out_of_the_folder_is_rejected()`**
+
+_No docstring._
+
+**`test_the_folder_itself_is_not_a_file_inside_it()`**
+
+_No docstring._
+
+</details>
+
+#### class `TestUploadedFileLocation`
+
+Bases: `unittest.TestCase`
+
+<details>
+<summary>Methods (5)</summary>
+
+**`setUp()`**
+
+_No docstring._
+
+**`location(form)`**
+
+_No docstring._
+
+**`test_a_file_in_the_temp_folder_is_returned()`**
+
+_No docstring._
+
+**`test_a_path_outside_the_temp_folder_is_ignored()`**
+
+_No docstring._
+
+**`test_a_request_without_upload_is_ignored()`**
 
 _No docstring._
 
