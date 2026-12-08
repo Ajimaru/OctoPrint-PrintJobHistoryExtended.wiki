@@ -53,9 +53,12 @@ flowchart TD
 
 ## Print job table
 
-![Print job table with filament, notes, costs and images](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/35b26781ace0fba5f21911657acc2c0dd1559bcc/assets/img/print-job-table.png)
+![Print job table with filament, notes, costs and images](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/1f29bf17a0628d112e338350141363d150ae0d98/assets/img/print-job-table.png)
 
-The **Print Job History Extended** tab lists the recorded jobs, newest first. Each row shows the
+The **Print Job History Extended** tab has two sub-tabs: **Print jobs**, the table described
+here, and the [**Calendar**](#print-calendar).
+
+The table lists the recorded jobs, newest first. Each row shows the
 result, user, start and end time, duration, file with size, temperatures, height and layers,
 filament use, the note, the total cost and the image.
 
@@ -77,9 +80,34 @@ column):
 | Compare selected | [compares the slicer settings](#comparing-slicer-settings) of two or more jobs |
 | Delete selected | deletes the selected jobs after asking |
 
+## Print calendar
+
+![Print calendar: month view](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/1f29bf17a0628d112e338350141363d150ae0d98/assets/img/print-calendar-month.png)
+
+The **Calendar** sub-tab shows what was printed when, and how it went. ‹ and › move by a month
+(or a year), **Today** jumps back, **Month** and **Year** switch the view. With several
+instances in one database, **Instance:** picks one; it is the same filter as the table's.
+
+- **Month**: each print is a chip on the day it started (the server's clock, as in the table):
+  green ✓ successful, red ✗ failed, grey ⊘ canceled. Hovering shows file, result, start and
+  end, duration and instance; clicking opens the [edit dialog](#editing-a-print-job). A day
+  shows up to three chips, **+N more** the rest. The line above the grid counts the prints of
+  the month: results, print time and filament.
+- **Year**: one small month per card, each day shaded by its number of prints (1, 2–3, 4–5,
+  6 or more), a red dot marks a day with a failed or canceled print. Clicking a day or a month
+  name opens that month.
+
+![Print calendar: year view](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/1f29bf17a0628d112e338350141363d150ae0d98/assets/img/print-calendar-year.png)
+
+Clicking a day's number, or **+N more**, opens the list of that day's prints. A print in
+the list opens its edit dialog; closing it returns to the list. **Show in job list** switches
+to the table with the timeframe set to that day.
+
+![Prints of one day](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/1f29bf17a0628d112e338350141363d150ae0d98/assets/img/print-calendar-day.png)
+
 ## Editing a print job
 
-![Edit dialog of a print job: general tab](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/35b26781ace0fba5f21911657acc2c0dd1559bcc/assets/img/edit-print-job.png)
+![Edit dialog of a print job: general tab](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/1f29bf17a0628d112e338350141363d150ae0d98/assets/img/edit-print-job.png)
 
 The header shows the file, the result icon, start, end and duration, height and layers, and
 the temperatures. Clicking the result icon changes the result (success or failed).
@@ -90,7 +118,7 @@ the temperatures. Clicking the result icon changes the result (success or failed
 - **Tool measurement**: one row per tool for prints with several extruders.
 - **Costs**: total, filament, electricity, printer and any number of named other costs.
 
-![Edit dialog of a print job: costs tab](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/35b26781ace0fba5f21911657acc2c0dd1559bcc/assets/img/edit-print-job-costs.png)
+![Edit dialog of a print job: costs tab](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/1f29bf17a0628d112e338350141363d150ae0d98/assets/img/edit-print-job-costs.png)
 
 Below the tabs is the note editor. Under it, **Slicer Settings**, **Maintenance Report** and
 **Technical Log** open the job's slicer settings, what the print wore (with
@@ -104,7 +132,7 @@ loads the job's file again when it is still available. **Save** stores the chang
 
 ## Statistics
 
-![Statistics of all print jobs](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/35b26781ace0fba5f21911657acc2c0dd1559bcc/assets/img/statistics.png)
+![Statistics of all print jobs](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/1f29bf17a0628d112e338350141363d150ae0d98/assets/img/statistics.png)
 
 **Statistic** sums up the jobs that match the current filter and timeframe: count, results,
 first and last date, total duration, used length and weight, file size, and how often each
@@ -113,7 +141,7 @@ the totals of their row.
 
 ## Comparing slicer settings
 
-![Slicer settings of two print jobs side by side](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/35b26781ace0fba5f21911657acc2c0dd1559bcc/assets/img/compare-slicer-settings.png)
+![Slicer settings of two print jobs side by side](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/1f29bf17a0628d112e338350141363d150ae0d98/assets/img/compare-slicer-settings.png)
 
 Select two or more jobs and click **Compare selected**. The dialog lists every slicer setting
 read from the G-code side by side; values that differ from the first job are red, settings a
@@ -135,7 +163,7 @@ every import.
 
 ## Optional plugins
 
-![Optional plugins hint](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/35b26781ace0fba5f21911657acc2c0dd1559bcc/assets/img/missing-plugins.png)
+![Optional plugins hint](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/1f29bf17a0628d112e338350141363d150ae0d98/assets/img/missing-plugins.png)
 
 Two plugins unlock data this plugin cannot collect on its own. If either is missing, a hint
 points at it once; **disable optional plugin check** or the setting in
