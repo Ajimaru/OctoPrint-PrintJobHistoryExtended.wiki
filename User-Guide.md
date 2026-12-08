@@ -28,7 +28,8 @@ Per print job:
 - spool name, material, used and calculated length, used weight and filament cost
 - a cost breakdown: filament, electricity (measured, when a Tasmota plug reports it), printer
   wear and free-form other costs
-- the slicer settings, read from the G-code
+- the slicer settings, read from the G-code; a file stored on the printer (Moonraker, Bambu
+  Lab) is downloaded for this once, 30 seconds after the print started
 
 What is recorded, and when the edit dialog opens afterwards, is set in
 [Configuration](Configuration#general).
@@ -52,7 +53,7 @@ flowchart TD
 
 ## Print job table
 
-![Print job table with filament, notes, costs and images](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/5622427fc5dfa1344044d2a5de1be0e8e528aa9a/assets/img/print-job-table.png)
+![Print job table with filament, notes, costs and images](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/35b26781ace0fba5f21911657acc2c0dd1559bcc/assets/img/print-job-table.png)
 
 The **Print Job History Extended** tab lists the recorded jobs, newest first. Each row shows the
 result, user, start and end time, duration, file with size, temperatures, height and layers,
@@ -78,7 +79,7 @@ column):
 
 ## Editing a print job
 
-![Edit dialog of a print job: general tab](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/5622427fc5dfa1344044d2a5de1be0e8e528aa9a/assets/img/edit-print-job.png)
+![Edit dialog of a print job: general tab](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/35b26781ace0fba5f21911657acc2c0dd1559bcc/assets/img/edit-print-job.png)
 
 The header shows the file, the result icon, start, end and duration, height and layers, and
 the temperatures. Clicking the result icon changes the result (success or failed).
@@ -89,7 +90,7 @@ the temperatures. Clicking the result icon changes the result (success or failed
 - **Tool measurement**: one row per tool for prints with several extruders.
 - **Costs**: total, filament, electricity, printer and any number of named other costs.
 
-![Edit dialog of a print job: costs tab](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/5622427fc5dfa1344044d2a5de1be0e8e528aa9a/assets/img/edit-print-job-costs.png)
+![Edit dialog of a print job: costs tab](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/35b26781ace0fba5f21911657acc2c0dd1559bcc/assets/img/edit-print-job-costs.png)
 
 Below the tabs is the note editor. Under it, **Slicer Settings**, **Maintenance Report** and
 **Technical Log** open the job's slicer settings, what the print wore (with
@@ -103,7 +104,7 @@ loads the job's file again when it is still available. **Save** stores the chang
 
 ## Statistics
 
-![Statistics of all print jobs](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/5622427fc5dfa1344044d2a5de1be0e8e528aa9a/assets/img/statistics.png)
+![Statistics of all print jobs](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/35b26781ace0fba5f21911657acc2c0dd1559bcc/assets/img/statistics.png)
 
 **Statistic** sums up the jobs that match the current filter and timeframe: count, results,
 first and last date, total duration, used length and weight, file size, and how often each
@@ -112,7 +113,7 @@ the totals of their row.
 
 ## Comparing slicer settings
 
-![Slicer settings of two print jobs side by side](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/5622427fc5dfa1344044d2a5de1be0e8e528aa9a/assets/img/compare-slicer-settings.png)
+![Slicer settings of two print jobs side by side](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/35b26781ace0fba5f21911657acc2c0dd1559bcc/assets/img/compare-slicer-settings.png)
 
 Select two or more jobs and click **Compare selected**. The dialog lists every slicer setting
 read from the G-code side by side; values that differ from the first job are red, settings a
@@ -134,7 +135,7 @@ every import.
 
 ## Optional plugins
 
-![Optional plugins hint](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/5622427fc5dfa1344044d2a5de1be0e8e528aa9a/assets/img/missing-plugins.png)
+![Optional plugins hint](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/35b26781ace0fba5f21911657acc2c0dd1559bcc/assets/img/missing-plugins.png)
 
 Two plugins unlock data this plugin cannot collect on its own. If either is missing, a hint
 points at it once; **disable optional plugin check** or the setting in
@@ -191,5 +192,5 @@ folder.
 | No electricity cost | no Tasmota plug or price per kWh set, or Tasmota does not poll the plug often enough |
 | No printer cost | purchase price, lifespan and maintenance per hour must all be set |
 | No image | the file has no preview and no snapshot webcam is configured |
-| No slicer settings in Compare | the G-code comments do not match the slicer settings expressions |
+| No slicer settings in Compare | the G-code comments do not match the slicer settings expressions; for a file on the printer, the print ended within 30 seconds, the printer was already printing when OctoPrint connected, or the connection cannot download files |
 | Jobs of another instance are hidden | in a shared external database each instance shows the jobs stored under its instance name |
