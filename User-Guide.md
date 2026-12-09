@@ -53,7 +53,7 @@ flowchart TD
 
 ## Print job table
 
-![Print job table with filament, notes, costs and images](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/ac10cdf8af95e028c310da3860b6aa3149fa6ea0/assets/img/print-job-table.png)
+![Print job table with filament, notes, costs and images](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/dc184b5d421815f180e87a2a0fd8dbc93e9408ac/assets/img/print-job-table.png)
 
 The **Print Job History Extended** tab has two sub-tabs: **Print jobs**, the table described
 here, and the [**Calendar**](#print-calendar).
@@ -82,7 +82,7 @@ column):
 
 ## Print calendar
 
-![Print calendar: month view](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/ac10cdf8af95e028c310da3860b6aa3149fa6ea0/assets/img/print-calendar-month.png)
+![Print calendar: month view](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/dc184b5d421815f180e87a2a0fd8dbc93e9408ac/assets/img/print-calendar-month.png)
 
 The **Calendar** sub-tab shows what was printed when, and how it went. ‹ and › move by a month
 (or a year), **Today** jumps back, **Month** and **Year** switch the view. With several
@@ -97,17 +97,17 @@ instances in one database, **Instance:** picks one; it is the same filter as the
   6 or more), a red dot marks a day with a failed or canceled print. Clicking a day or a month
   name opens that month.
 
-![Print calendar: year view](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/ac10cdf8af95e028c310da3860b6aa3149fa6ea0/assets/img/print-calendar-year.png)
+![Print calendar: year view](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/dc184b5d421815f180e87a2a0fd8dbc93e9408ac/assets/img/print-calendar-year.png)
 
 Clicking a day's number, or **+N more**, opens the list of that day's prints. A print in
 the list opens its edit dialog; closing it returns to the list. **Show in job list** switches
 to the table with the timeframe set to that day.
 
-![Prints of one day](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/ac10cdf8af95e028c310da3860b6aa3149fa6ea0/assets/img/print-calendar-day.png)
+![Prints of one day](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/dc184b5d421815f180e87a2a0fd8dbc93e9408ac/assets/img/print-calendar-day.png)
 
 ## Editing a print job
 
-![Edit dialog of a print job: general tab](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/ac10cdf8af95e028c310da3860b6aa3149fa6ea0/assets/img/edit-print-job.png)
+![Edit dialog of a print job: general tab](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/dc184b5d421815f180e87a2a0fd8dbc93e9408ac/assets/img/edit-print-job.png)
 
 The header shows the file, the result icon, start, end and duration, height and layers, and
 the temperatures. Clicking the result icon changes the result (success or failed).
@@ -116,9 +116,11 @@ the temperatures. Clicking the result icon changes the result (success or failed
   These values are kept in this plugin only; they are not written back to the spool
   manager.
 - **Tool measurement**: one row per tool for prints with several extruders.
-- **Costs**: total, filament, electricity, printer and any number of named other costs.
+- **Costs**: total, filament, electricity, printer, spare parts and one named other cost.
+  The total adds them up. Spare parts come from MaintenanceManagerProPlus when tracked parts
+  with a price and an expected life wore during the print; they can also be typed in.
 
-![Edit dialog of a print job: costs tab](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/ac10cdf8af95e028c310da3860b6aa3149fa6ea0/assets/img/edit-print-job-costs.png)
+![Edit dialog of a print job: costs tab](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/dc184b5d421815f180e87a2a0fd8dbc93e9408ac/assets/img/edit-print-job-costs.png)
 
 Below the tabs is the note editor. Under it, **Slicer Settings**, **Maintenance Report** and
 **Technical Log** open the job's slicer settings, what the print wore (with
@@ -132,7 +134,7 @@ loads the job's file again when it is still available. **Save** stores the chang
 
 ## Statistics
 
-![Statistics of all print jobs](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/ac10cdf8af95e028c310da3860b6aa3149fa6ea0/assets/img/statistics.png)
+![Statistics of all print jobs](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/dc184b5d421815f180e87a2a0fd8dbc93e9408ac/assets/img/statistics.png)
 
 **Statistic** sums up the jobs that match the current filter and timeframe: count, results,
 first and last date, total duration, used length and weight, file size, and how often each
@@ -141,7 +143,7 @@ the totals of their row.
 
 ## Comparing slicer settings
 
-![Slicer settings of two print jobs side by side](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/ac10cdf8af95e028c310da3860b6aa3149fa6ea0/assets/img/compare-slicer-settings.png)
+![Slicer settings of two print jobs side by side](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/dc184b5d421815f180e87a2a0fd8dbc93e9408ac/assets/img/compare-slicer-settings.png)
 
 Select two or more jobs and click **Compare selected**. The dialog lists every slicer setting
 read from the G-code side by side; values that differ from the first job are red, settings a
@@ -163,7 +165,7 @@ every import.
 
 ## Optional plugins
 
-![Optional plugins hint](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/ac10cdf8af95e028c310da3860b6aa3149fa6ea0/assets/img/missing-plugins.png)
+![Optional plugins hint](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/dc184b5d421815f180e87a2a0fd8dbc93e9408ac/assets/img/missing-plugins.png)
 
 Two plugins unlock data this plugin cannot collect on its own. If either is missing, a hint
 points at it once; **disable optional plugin check** or the setting in
@@ -186,7 +188,8 @@ These are used when present and never asked for:
 - [PrintHistory](https://plugins.octoprint.org/plugins/printhistory/): import source for its
   recorded jobs
 - [MaintenanceManagerProPlus](https://github.com/Ajimaru/OctoPrint-MaintenanceManagerProPlus):
-  the maintenance report of each print (wear and the maintenance tasks it moved)
+  the maintenance report of each print (wear and the maintenance tasks it moved) and the
+  spare parts cost of the print
 
 Filament tracking is on whenever SpoolManagerExtended is installed. Configurations still
 naming FilamentManager or Spoolman are migrated forward automatically.
