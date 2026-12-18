@@ -5,7 +5,7 @@ shows the installed version.
 
 ## General
 
-![General tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/ad9d70f7df564b9b5254501bfba8b84c16e44c02/assets/img/settings-general.png)
+![General tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/104e4f0b31894552b31632478881b96046bba7f7/assets/img/settings-general.png)
 
 ### Recording
 
@@ -58,7 +58,7 @@ status shows whether it is available.
 
 ## Camera
 
-![Camera tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/ad9d70f7df564b9b5254501bfba8b84c16e44c02/assets/img/settings-camera.png)
+![Camera tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/104e4f0b31894552b31632478881b96046bba7f7/assets/img/settings-camera.png)
 
 | Setting | Default | Effect |
 | --- | --- | --- |
@@ -76,7 +76,7 @@ the way it is configured there; without one, the file preview is used.
 
 ## Temperature
 
-![Temperature tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/ad9d70f7df564b9b5254501bfba8b84c16e44c02/assets/img/settings-temperature.png)
+![Temperature tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/104e4f0b31894552b31632478881b96046bba7f7/assets/img/settings-temperature.png)
 
 | Setting | Default | Effect |
 | --- | --- | --- |
@@ -85,7 +85,7 @@ the way it is configured there; without one, the file preview is used.
 
 ## Report
 
-![Report tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/ad9d70f7df564b9b5254501bfba8b84c16e44c02/assets/img/settings-report.png)
+![Report tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/104e4f0b31894552b31632478881b96046bba7f7/assets/img/settings-report.png)
 
 Reports are rendered from Jinja templates, one for a single print job and one for several.
 
@@ -96,7 +96,7 @@ Reports are rendered from Jinja templates, one for a single print job and one fo
 
 ## Export / Import
 
-![Export and import tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/ad9d70f7df564b9b5254501bfba8b84c16e44c02/assets/img/settings-export-import.png)
+![Export and import tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/104e4f0b31894552b31632478881b96046bba7f7/assets/img/settings-export-import.png)
 
 - **Export** downloads all print jobs as a CSV file.
 - **Import** uploads a CSV file and either **appends** it (default) or **replaces** the
@@ -110,7 +110,7 @@ The **sample csv** link downloads a file with every column.
 
 ## Storage
 
-![Storage tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/ad9d70f7df564b9b5254501bfba8b84c16e44c02/assets/img/settings-storage.png)
+![Storage tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/104e4f0b31894552b31632478881b96046bba7f7/assets/img/settings-storage.png)
 
 | Section | What it does |
 | --- | --- |
@@ -127,7 +127,7 @@ database, and are not shared with other instances. Backups are named like
 
 ## Debugging
 
-![Debugging tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/ad9d70f7df564b9b5254501bfba8b84c16e44c02/assets/img/settings-debugging.png)
+![Debugging tab of the plugin settings](https://raw.githubusercontent.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/104e4f0b31894552b31632478881b96046bba7f7/assets/img/settings-debugging.png)
 
 | Setting | Default | Effect |
 | --- | --- | --- |
