@@ -1,7 +1,7 @@
 # Code Reference
 
 > [!NOTE]
-> Generated from the Python docstrings and JSDoc comments at commit [`0e42495`](https://github.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/commit/0e42495f7b9ff90e4083ed2213dcf3a0e6306a0e)
+> Generated from the Python docstrings and JSDoc comments at commit [`c8975ab`](https://github.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/commit/c8975ab9cb420ff858685a4419caca4a16276a99)
 > on every wiki sync. Edit the source code, not this page.
 
 **Python:** [`octoprint_PrintJobHistoryExtended.CameraManager`](#octoprint_printjobhistoryextendedcameramanager) · [`octoprint_PrintJobHistoryExtended.DatabaseManager`](#octoprint_printjobhistoryextendeddatabasemanager) · [`octoprint_PrintJobHistoryExtended.WrappedLoggingHandler`](#octoprint_printjobhistoryextendedwrappedlogginghandler) · [`octoprint_PrintJobHistoryExtended`](#octoprint_printjobhistoryextended) · [`octoprint_PrintJobHistoryExtended.api.PrintJobHistoryExtendedAPI`](#octoprint_printjobhistoryextendedapiprintjobhistoryextendedapi) · [`octoprint_PrintJobHistoryExtended.api.TransformPrintJob2JSON`](#octoprint_printjobhistoryextendedapitransformprintjob2json) · [`octoprint_PrintJobHistoryExtended.api.TransformSlicerSettings2JSON`](#octoprint_printjobhistoryextendedapitransformslicersettings2json) · [`octoprint_PrintJobHistoryExtended.common.CSVExportImporter`](#octoprint_printjobhistoryextendedcommoncsvexportimporter) · [`octoprint_PrintJobHistoryExtended.common.CameraSettingsMigration`](#octoprint_printjobhistoryextendedcommoncamerasettingsmigration) · [`octoprint_PrintJobHistoryExtended.common.DateTimeUtils`](#octoprint_printjobhistoryextendedcommondatetimeutils) · [`octoprint_PrintJobHistoryExtended.common.NoteSanitizer`](#octoprint_printjobhistoryextendedcommonnotesanitizer) · [`octoprint_PrintJobHistoryExtended.common.PendingDialogStore`](#octoprint_printjobhistoryextendedcommonpendingdialogstore) · [`octoprint_PrintJobHistoryExtended.common.PrintCalendar`](#octoprint_printjobhistoryextendedcommonprintcalendar) · [`octoprint_PrintJobHistoryExtended.common.PrintJobUtils`](#octoprint_printjobhistoryextendedcommonprintjobutils) · [`octoprint_PrintJobHistoryExtended.common.PrinterFileSlicerSettings`](#octoprint_printjobhistoryextendedcommonprinterfileslicersettings) · [`octoprint_PrintJobHistoryExtended.common.ResetAbleLogFileHandler`](#octoprint_printjobhistoryextendedcommonresetablelogfilehandler) · [`octoprint_PrintJobHistoryExtended.common.SettingsKeys`](#octoprint_printjobhistoryextendedcommonsettingskeys) · [`octoprint_PrintJobHistoryExtended.common.SlicerSettingsParser`](#octoprint_printjobhistoryextendedcommonslicersettingsparser) · [`octoprint_PrintJobHistoryExtended.common.StringUtils`](#octoprint_printjobhistoryextendedcommonstringutils) · [`octoprint_PrintJobHistoryExtended.models.BaseModel`](#octoprint_printjobhistoryextendedmodelsbasemodel) · [`octoprint_PrintJobHistoryExtended.models.CostModel`](#octoprint_printjobhistoryextendedmodelscostmodel) · [`octoprint_PrintJobHistoryExtended.models.FilamentModel`](#octoprint_printjobhistoryextendedmodelsfilamentmodel) · [`octoprint_PrintJobHistoryExtended.models.PluginMetaDataModel`](#octoprint_printjobhistoryextendedmodelspluginmetadatamodel) · [`octoprint_PrintJobHistoryExtended.models.PrintJobModel`](#octoprint_printjobhistoryextendedmodelsprintjobmodel) · [`octoprint_PrintJobHistoryExtended.models.PrintJobSpoolMapModel`](#octoprint_printjobhistoryextendedmodelsprintjobspoolmapmodel) · [`octoprint_PrintJobHistoryExtended.models.TemperatureModel`](#octoprint_printjobhistoryextendedmodelstemperaturemodel) · [`octoprint_PrintJobHistoryExtended.services.PrintJobService`](#octoprint_printjobhistoryextendedservicesprintjobservice) · [`octoprint_PrintJobHistoryExtended.services.SlicerSettingsService`](#octoprint_printjobhistoryextendedservicesslicersettingsservice) · [`octoprint_PrintJobHistoryExtended.test.conftest`](#octoprint_printjobhistoryextendedtestconftest) · [`octoprint_PrintJobHistoryExtended.test.test_ApiDatabaseRoutes`](#octoprint_printjobhistoryextendedtesttest_apidatabaseroutes) · [`octoprint_PrintJobHistoryExtended.test.test_ApiPrintJobRoutes`](#octoprint_printjobhistoryextendedtesttest_apiprintjobroutes) · [`octoprint_PrintJobHistoryExtended.test.test_CSVCostColumns`](#octoprint_printjobhistoryextendedtesttest_csvcostcolumns) · [`octoprint_PrintJobHistoryExtended.test.test_CSVTemperatureFormat`](#octoprint_printjobhistoryextendedtesttest_csvtemperatureformat) · [`octoprint_PrintJobHistoryExtended.test.test_CameraSettingsMigration`](#octoprint_printjobhistoryextendedtesttest_camerasettingsmigration) · [`octoprint_PrintJobHistoryExtended.test.test_DatabaseManager`](#octoprint_printjobhistoryextendedtesttest_databasemanager) · [`octoprint_PrintJobHistoryExtended.test.test_LegacyMigration`](#octoprint_printjobhistoryextendedtesttest_legacymigration) · [`octoprint_PrintJobHistoryExtended.test.test_MaintenanceReport`](#octoprint_printjobhistoryextendedtesttest_maintenancereport) · [`octoprint_PrintJobHistoryExtended.test.test_NoteSanitizer`](#octoprint_printjobhistoryextendedtesttest_notesanitizer) · [`octoprint_PrintJobHistoryExtended.test.test_PendingPrintJobDialog`](#octoprint_printjobhistoryextendedtesttest_pendingprintjobdialog) · [`octoprint_PrintJobHistoryExtended.test.test_Permissions`](#octoprint_printjobhistoryextendedtesttest_permissions) · [`octoprint_PrintJobHistoryExtended.test.test_PluginDependencyVersions`](#octoprint_printjobhistoryextendedtesttest_plugindependencyversions) · [`octoprint_PrintJobHistoryExtended.test.test_PrintCalendar`](#octoprint_printjobhistoryextendedtesttest_printcalendar) · [`octoprint_PrintJobHistoryExtended.test.test_PrintJobEnd`](#octoprint_printjobhistoryextendedtesttest_printjobend) · [`octoprint_PrintJobHistoryExtended.test.test_PrintJobImage`](#octoprint_printjobhistoryextendedtesttest_printjobimage) · [`octoprint_PrintJobHistoryExtended.test.test_PrintJobModel`](#octoprint_printjobhistoryextendedtesttest_printjobmodel) · [`octoprint_PrintJobHistoryExtended.test.test_PrintJobReport`](#octoprint_printjobhistoryextendedtesttest_printjobreport) · [`octoprint_PrintJobHistoryExtended.test.test_PrintJobService`](#octoprint_printjobhistoryextendedtesttest_printjobservice) · [`octoprint_PrintJobHistoryExtended.test.test_PrintJobUtils`](#octoprint_printjobhistoryextendedtesttest_printjobutils) · [`octoprint_PrintJobHistoryExtended.test.test_PrinterFileSlicerSettings`](#octoprint_printjobhistoryextendedtesttest_printerfileslicersettings) · [`octoprint_PrintJobHistoryExtended.test.test_ResetAbleLogFileHandler`](#octoprint_printjobhistoryextendedtesttest_resetablelogfilehandler) · [`octoprint_PrintJobHistoryExtended.test.test_SelectionErrorDisclosure`](#octoprint_printjobhistoryextendedtesttest_selectionerrordisclosure) · [`octoprint_PrintJobHistoryExtended.test.test_SlicerSettingsParser`](#octoprint_printjobhistoryextendedtesttest_slicersettingsparser) · [`octoprint_PrintJobHistoryExtended.test.test_SnapshotRoutes`](#octoprint_printjobhistoryextendedtesttest_snapshotroutes) · [`octoprint_PrintJobHistoryExtended.test.test_SpoolManagerUsage`](#octoprint_printjobhistoryextendedtesttest_spoolmanagerusage) · [`octoprint_PrintJobHistoryExtended.test.test_StatisticFilament`](#octoprint_printjobhistoryextendedtesttest_statisticfilament) · [`octoprint_PrintJobHistoryExtended.test.test_StringUtils`](#octoprint_printjobhistoryextendedtesttest_stringutils) · [`octoprint_PrintJobHistoryExtended.test.test_StringUtilsConversions`](#octoprint_printjobhistoryextendedtesttest_stringutilsconversions) · [`octoprint_PrintJobHistoryExtended.test.test_TemplateAutoescape`](#octoprint_printjobhistoryextendedtesttest_templateautoescape) · [`octoprint_PrintJobHistoryExtended.test.test_UploadPaths`](#octoprint_printjobhistoryextendedtesttest_uploadpaths)
@@ -58,14 +58,15 @@ _No docstring._
 The webcam OctoPrint takes snapshots with ("Webcam & Timelapse" settings), or None
 when none of the configured webcams can take one.
 
-Deliberately OctoPrint's webcam system and not the global "webcam.snapshot" URL: that
-one is only a deprecated compatibility view of the default webcam since OctoPrint 1.9.
-It lacks the orientation, ignores the chosen snapshot webcam and is going away.
+Deliberately OctoPrint's webcam system and not the global "webcam.snapshot" URL:
+that one is only a deprecated compatibility view of the default webcam since
+OctoPrint 1.9. It lacks the orientation, ignores the chosen snapshot webcam and is
+going away.
 
 **`takeSnapshot(snapshotFilename, sendErrorMessageToClientFunction=None, callbackFunction=None)`**
 
-Stores a snapshot of the snapshot webcam as the image of a print job. Returns whether
-an image was stored, and hands the same answer to callbackFunction.
+Stores a snapshot of the snapshot webcam as the image of a print job. Returns
+whether an image was stored, and hands the same answer to callbackFunction.
 
 **`takeSnapshotAsync(snapshotFilename, sendErrorMessageToClientFunction=None, callbackFunction=None)`**
 
@@ -73,7 +74,8 @@ _No docstring._
 
 **`storeThumbnail(snapshotFilename, imageData)`**
 
-Stores a slicer preview image (bytes of any format PIL reads) as the image of a print job.
+Stores a slicer preview image (bytes of any format PIL reads) as the image
+of a print job.
 
 **`takePluginThumbnail(snapshotFilename, thumbnailLocation)`**
 
@@ -103,7 +105,8 @@ _No docstring._
 
 **`connectToDatabase(sendErrorPopUp=True)`**
 
-(Re)build the connection from the current settings and bind the models to it.
+(Re)build the connection from the current settings and bind the models to
+it.
 
 **`closeDatabase()`**
 
@@ -115,9 +118,10 @@ Give back a connection this thread holds outside any _connectionScope.
 
 peewee's autoconnect opens a connection silently for any query that runs outside a
 scope, and the thread then keeps it in threading.local for ever. On a long-lived
-thread like OctoPrint's event dispatcher that connection idles for hours until MySQL
-(or a router) drops it, and the next query on the thread fails with "server has gone
-away". Returning it to the pool means the next checkout gets a pinged, live one.
+thread like OctoPrint's event dispatcher that connection idles for hours until
+MySQL (or a router) drops it, and the next query on the thread fails with "server
+has gone away". Returning it to the pool means the next checkout gets a pinged,
+live one.
 
 A no-op while a scope is active on this thread or a transaction is open.
 
@@ -153,9 +157,11 @@ Returns None on success, otherwise an error message.
 
 **`loadDatabaseMetaInformations(databaseSettings=None)`**
 
-Report scheme version and job count for the local and (if configured) external database.
+Report scheme version and job count for the local and (if configured) external
+database.
 
-databaseSettings: candidate external settings to probe, or None to use the stored ones.
+databaseSettings: candidate external settings to probe, or None to use the stored
+    ones.
 
 This runs on every page load, concurrently with ordinary history queries in other
 worker threads, so it must never rebind the global models. See
@@ -177,9 +183,9 @@ _No docstring._
 
 Copy the local print jobs into the external database, one copy at a time.
 
-The lock only excludes a second copy (a double-clicked button, or two admins): both
-contenders take it. It does NOT protect concurrent readers - see the hazard note on
-_copyPrintJobDataToExternalDatabase.
+The lock only excludes a second copy (a double-clicked button, or two admins):
+both contenders take it. It does NOT protect concurrent readers - see the hazard
+note on _copyPrintJobDataToExternalDatabase.
 
 **`getDatabase()`**
 
@@ -215,7 +221,8 @@ _No docstring._
 
 **`loadCalendarJobs(startDay, endDay, instanceName)`**
 
-Jobs started from startDay to endDay (both included) and their filament in grams.
+Jobs started from startDay to endDay (both included) and their filament in
+grams.
 
 Only the columns the calendar shows, in two queries: the full models would pull
 filaments, temperatures and costs with three more queries per job.
@@ -869,7 +876,8 @@ _No docstring._
 
 **`translateCameraSettings(values)`**
 
-Returns the settings with the obsolete camera keys replaced by SETTINGS_KEY_IMAGE_SOURCE.
+Returns the settings with the obsolete camera keys replaced by
+SETTINGS_KEY_IMAGE_SOURCE.
 
 Settings without any obsolete key come back as the very same object, so callers can
 tell "nothing to do" from a translation. An image source that is already present wins
@@ -921,8 +929,8 @@ The note HTML with only the editor's formatting; None stays None.
 Remembers the print job whose edit dialog is still to be shown after a print.
 
 Kept in a small file in the plugin data folder instead of config.yaml: every write there
-changes OctoPrint's config hash, and open browsers then ask for a page reload on their next
-reconnect.
+changes OctoPrint's config hash, and open browsers then ask for a page reload on their
+next reconnect.
 
 #### class `PendingDialogStore`
 
@@ -973,7 +981,8 @@ ValueError unless the last day is not before the first and the span fits.
 
 **`normalizeStatus(status)`**
 
-Success and canceled as they are, anything else counts as failed (like the table).
+Success and canceled as they are, anything else counts as failed (like the
+table).
 
 **`jobEntry(job, weight=None)`**
 
@@ -1177,8 +1186,9 @@ _No docstring._
 
 **`get_formatted_size(num)`**
 
-Formats the given byte count as a human readable rounded size expressed in the most pressing unit among B(ytes),
-K(ilo)B(ytes), M(ega)B(ytes), G(iga)B(ytes) and T(era)B(ytes), with one decimal place.
+Formats the given byte count as a human readable rounded size expressed in the most
+pressing unit among B(ytes), K(ilo)B(ytes), M(ega)B(ytes), G(iga)B(ytes) and
+T(era)B(ytes), with one decimal place.
 
 Based on http://stackoverflow.com/a/1094933/2028598
 
@@ -1240,7 +1250,8 @@ The stored values of the cost parts, None where a part is empty.
 
 **`sumOfCostParts(costModel)`**
 
-totalCosts as the sum of the cost parts; empty or unreadable parts count as zero.
+totalCosts as the sum of the cost parts; empty or unreadable parts count as
+zero.
 
 </details>
 
@@ -1351,7 +1362,8 @@ _No docstring._
 
 ### `octoprint_PrintJobHistoryExtended.test.conftest`
 
-A real plugin instance on a throw-away database, for tests of the API and the plugin.
+A real plugin instance on a throw-away database, for tests of the API and the
+plugin.
 
 #### class `FakeSettings`
 
@@ -1409,7 +1421,8 @@ _No docstring._
 
 **`request_context()`**
 
-Run route handlers inside a Flask request built from method, path, query and json.
+Run route handlers inside a Flask request built from method, path, query and
+json.
 
 **`route(handler)`**
 
@@ -2141,15 +2154,15 @@ _No docstring._
 
 **`test_secondMigrationIsRefusedAfterTheFirstOne()`**
 
-Without this the second run copies over the already migrated database. The conflict
-guard below cannot catch it: the plugin holds its database open until it restarts,
-so the freshly copied jobs are not visible to it yet.
+Without this the second run copies over the already migrated database. The
+conflict guard below cannot catch it: the plugin holds its database open until it
+restarts, so the freshly copied jobs are not visible to it yet.
 
 **`test_undoLiftsTheAlreadyMigratedBlock()`**
 
-After an undo the "already migrated" block is gone. What may still stand in the way
-is the ordinary conflict guard - if the undo left a database holding jobs behind,
-replacing it stays the user's decision.
+After an undo the "already migrated" block is gone. What may still stand in the
+way is the ordinary conflict guard - if the undo left a database holding jobs
+behind, replacing it stays the user's decision.
 
 **`test_undoingOnlyTheDataUnblocksMigrationEvenWithMigratedSettings()`**
 
@@ -2329,8 +2342,8 @@ _No docstring._
 
 ### `octoprint_PrintJobHistoryExtended.test.test_NoteSanitizer`
 
-Tests for cleaning the note HTML of a print job: only the editor's formatting is stored and
-sent to the browser - never a script, an event handler or a javascript: link.
+Tests for cleaning the note HTML of a print job: only the editor's formatting is stored
+and sent to the browser - never a script, an event handler or a javascript: link.
 
 #### class `TestSanitizeNoteHtml`
 
@@ -2378,9 +2391,9 @@ _No docstring._
 
 Tests for the print job whose edit dialog is still to be shown after a print.
 
-Its id used to live in config.yaml, written after every print and cleared again through the
-settings API when the dialog was closed. Each write changed OctoPrint's config hash, so open
-browsers asked for a page reload on their next reconnect (OllisGit #200).
+Its id used to live in config.yaml, written after every print and cleared again through
+the settings API when the dialog was closed. Each write changed OctoPrint's config hash,
+so open browsers asked for a page reload on their next reconnect (OllisGit #200).
 
 #### class `FakeSettings`
 
@@ -2508,10 +2521,10 @@ _No docstring._
 Tests for the plugin's access permissions.
 
 The plugin used to declare only EDIT_JOB and DELETE_JOB, so an admin had no way to grant
-read-only access to the history (OllisGit #220) while, the other way round, every read route
-was reachable by any logged-in account regardless of group. A VIEW permission plus an
-explicit check on every route closes both halves, and these tests pin the parts of that which
-are easy to undo by accident.
+read-only access to the history (OllisGit #220) while, the other way round, every read
+route was reachable by any logged-in account regardless of group. A VIEW permission plus
+an explicit check on every route closes both halves, and these tests pin the parts of that
+which are easy to undo by accident.
 
 #### class `TestPermissionDeclarations`
 
@@ -2537,12 +2550,12 @@ _No docstring._
 Do not add a second role to VIEW.
 
 OctoPrint satisfies a permission only for an identity carrying *every* need it
-declares, so two roles are ANDed, not ORed - verified against the running instance,
-where a VIEW of [view_job, print_operator] was allowed for neither a view_job holder
-nor a print_operator holder. The same reason rules out expressing "EDIT_JOB implies
-VIEW" through roles or through a "permissions" key, which only widens EDIT_JOB's own
-need set. Read access for a write-permission holder is handled in the API instead,
-by _canViewHistory.
+declares, so two roles are ANDed, not ORed - verified against the running
+instance, where a VIEW of [view_job, print_operator] was allowed for neither a
+view_job holder nor a print_operator holder. The same reason rules out expressing
+"EDIT_JOB implies VIEW" through roles or through a "permissions" key, which only
+widens EDIT_JOB's own need set. Read access for a write-permission holder is
+handled in the API instead, by _canViewHistory.
 
 **`test_write_permissions_do_not_try_to_imply_view()`**
 
@@ -2552,9 +2565,9 @@ _No docstring._
 
 Do not mark VIEW dangerous.
 
-OctoPrint filters dangerous permissions out when they are added to the guests group,
-so the flag would make read-only sharing ungrantable - the very thing the permission
-was added for (OllisGit #220).
+OctoPrint filters dangerous permissions out when they are added to the guests
+group, so the flag would make read-only sharing ungrantable - the very thing the
+permission was added for (OllisGit #220).
 
 **`test_every_permission_has_a_name_and_description()`**
 
@@ -2585,9 +2598,9 @@ _No docstring._
 
 A holder of EDIT_JOB or DELETE_JOB must keep read access.
 
-There is no implication between OctoPrint permissions, so an admin who grants only a
-write permission - or takes VIEW off a group that has EDIT_JOB - would otherwise lock
-that user out of the very table they are allowed to edit.
+There is no implication between OctoPrint permissions, so an admin who grants only
+a write permission - or takes VIEW off a group that has EDIT_JOB - would otherwise
+lock that user out of the very table they are allowed to edit.
 
 **`test_the_read_routes_that_were_open_are_closed()`**
 
@@ -2607,11 +2620,12 @@ Bases: `unittest.TestCase`
 The tab config must not gate the tab.
 
 OctoPrint merges a tab config's data_bind into the same data-bind attribute as
-allowBindings on the tab's outer div, and that pair governs whether knockout descends
-into the subtree. A "visible" binding there left the dialogs - which sit in that
-subtree - entirely unbound: every permission binding and every click handler inside
-them stopped working, with no error, so a read-only user saw a Save button and could
-not close the dialog. The gating lives in the tab template instead.
+allowBindings on the tab's outer div, and that pair governs whether knockout
+descends into the subtree. A "visible" binding there left the dialogs - which sit
+in that subtree - entirely unbound: every permission binding and every click
+handler inside them stopped working, with no error, so a read-only user saw a Save
+button and could not close the dialog. The gating lives in the tab template
+instead.
 
 **`test_tab_div_gates_itself_on_a_read_permission()`**
 
@@ -2625,11 +2639,11 @@ _No docstring._
 
 Go through the dialog's accessors, not through webCamSettings itself.
 
-OctoPrint withholds the webcam settings from a user without SETTINGS, so the object
-is null for them and a binding like webCamSettings.streamUrl throws while knockout
-is walking the dialog. Knockout then silently abandons the rest of that subtree: the
-modal footer stopped being bound altogether, so a read-only user saw a Save button
-that should have been hidden and a Close button that did nothing.
+OctoPrint withholds the webcam settings from a user without SETTINGS, so the
+object is null for them and a binding like webCamSettings.streamUrl throws while
+knockout is walking the dialog. Knockout then silently abandons the rest of that
+subtree: the modal footer stopped being bound altogether, so a read-only user saw
+a Save button that should have been hidden and a Close button that did nothing.
 
 **`test_select_for_printing_is_gated_on_edit()`**
 
@@ -2646,9 +2660,10 @@ The button 403ed for a user without EDIT_JOB because nothing hid it.
 
 Route rule -&gt; the permissions its view function checks.
 
-Read off the syntax tree rather than by importing: the API class cannot be instantiated
-without a running OctoPrint. The flip side is that this proves a check is *written* in
-the view, not that it runs before the side effect - read the diff for that.
+Read off the syntax tree rather than by importing: the API class cannot be
+instantiated without a running OctoPrint. The flip side is that this proves a check is
+*written* in the view, not that it runs before the side effect - read the diff for
+that.
 
 **`createPlugin()`**
 
@@ -2849,8 +2864,8 @@ _No docstring._
 
 ### `octoprint_PrintJobHistoryExtended.test.test_PrintJobEnd`
 
-Tests for the end of a print job when the end event is incomplete, and for saving a job the
-capture could not complete.
+Tests for the end of a print job when the end event is incomplete, and for saving a job
+the capture could not complete.
 
 K9 (Marlin), 2026-10-03: an emergency stop during a pause made OctoPrint 2.0.0rc5 fire
 PrintFailed with the payload of the Disconnected event ({"connector": "serial"}). The
@@ -3065,7 +3080,8 @@ _No docstring._
 
 Bases: `unittest.TestCase`
 
-K9 run 3: a file on the Marlin printer's SD card has metadata, but its "analysis" is None.
+K9 run 3: a file on the Marlin printer's SD card has metadata, but its
+"analysis" is None.
 
 <details>
 <summary>Methods (3)</summary>
@@ -3088,7 +3104,8 @@ _No docstring._
 
 Bases: `unittest.TestCase`
 
-Total test on all three printers, 2026-10-06: printer-hosted jobs on U1 (Moonraker) and A1 mini (Bambu).
+Total test on all three printers, 2026-10-06: printer-hosted jobs on U1
+(Moonraker) and A1 mini (Bambu).
 
 <details>
 <summary>Methods (20)</summary>
@@ -3634,10 +3651,10 @@ _No docstring._
 
 Tests for the default print job report templates.
 
-2026-10-06: the multi-job report returned HTTP 500 on every instance, because it always loads
-all jobs and K9 job 146 had been stored without any filament row ("'dict object' has no
-attribute 'total'"). The single report failed the same way for that job, and for every job
-that did not print on tool0 (U1 jobs on T2/T3 have no tool0 row).
+2026-10-06: the multi-job report returned HTTP 500 on every instance, because it always
+loads all jobs and K9 job 146 had been stored without any filament row ("'dict object' has
+no attribute 'total'"). The single report failed the same way for that job, and for every
+job that did not print on tool0 (U1 jobs on T2/T3 have no tool0 row).
 
 #### class `SinglePrintJobReportTestCase`
 
@@ -3741,10 +3758,10 @@ Tests for deciding whether a stored print job can be selected for printing again
 
 The job in the database holds a path, but two different forms of it are needed: the
 storage-relative one, which is the only thing OctoPrint's file manager accepts, and the
-absolute one on disk, which is what a person reads in a tooltip or an error message. Mixing
-the two is what broke "Select for printing" on OctoPrint 2.0: 1.x still resolved an absolute
-path back to its relative form, 2.0 joins it onto the storage root instead and ends up with a
-doubled path that exists nowhere.
+absolute one on disk, which is what a person reads in a tooltip or an error message.
+Mixing the two is what broke "Select for printing" on OctoPrint 2.0: 1.x still resolved an
+absolute path back to its relative form, 2.0 joins it onto the storage root instead and
+ends up with a doubled path that exists nowhere.
 
 #### class `FakeStorageError`
 
@@ -4004,9 +4021,10 @@ Tests that a failed "select for printing" does not hand the exception text to th
 
 Code-scanning alert #4 (py/stack-trace-exposure) flagged the selection route: it was the
 only one of the eleven that is reachable without SETTINGS rights - EDIT_JOB is enough - so
-an operator who is not an admin could read whatever the exception carried. In practice that
-is a filesystem path or a storage-backend internal, not a formatted traceback, but neither
-belongs in a popup. The detail stays in the log, where self._logger.exception already put it.
+an operator who is not an admin could read whatever the exception carried. In practice
+that is a filesystem path or a storage-backend internal, not a formatted traceback, but
+neither belongs in a popup. The detail stays in the log, where self._logger.exception
+already put it.
 
 The handler cannot be called without a running OctoPrint, so the two failure paths are
 checked on the source: the client message must not interpolate the exception, and the
@@ -4081,10 +4099,10 @@ _No docstring._
 
 Tests that the frontend only requests snapshot routes the plugin actually serves.
 
-"Take picture" used to point the video stream's img at /plugin/.../mysnapshot to freeze the
-picture during the shutter animation, but the UrlProxyHandler serving that route had never
-been enabled. Every click produced a 404 and no freeze, while the snapshot itself was taken
-correctly by the call right after - so nothing looked broken except the log.
+"Take picture" used to point the video stream's img at /plugin/.../mysnapshot to freeze
+the picture during the shutter animation, but the UrlProxyHandler serving that route had
+never been enabled. Every click produced a 404 and no freeze, while the snapshot itself
+was taken correctly by the call right after - so nothing looked broken except the log.
 
 #### class `TestSnapshotRoutes`
 
@@ -4528,8 +4546,8 @@ Tests for declaring the plugin's templates as autoescaped.
 
 OctoPrint 2.0 logs a warning on every start for a plugin that does not override
 is_template_autoescaped(), and OctoPrint 2.1 enforces autoescaping for all plugins. The UI
-templates must render exactly the same with autoescaping on, otherwise the flag would change
-what the user sees.
+templates must render exactly the same with autoescaping on, otherwise the flag would
+change what the user sees.
 
 #### class `TemplateAutoescapeTestCase`
 
