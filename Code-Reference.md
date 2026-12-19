@@ -1,10 +1,10 @@
 # Code Reference
 
 > [!NOTE]
-> Generated from the Python docstrings and JSDoc comments at commit [`c8975ab`](https://github.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/commit/c8975ab9cb420ff858685a4419caca4a16276a99)
+> Generated from the Python docstrings and JSDoc comments at commit [`4575c9f`](https://github.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/commit/4575c9f4569f5dbea404e3e24b765afe43d28349)
 > on every wiki sync. Edit the source code, not this page.
 
-**Python:** [`octoprint_PrintJobHistoryExtended.CameraManager`](#octoprint_printjobhistoryextendedcameramanager) · [`octoprint_PrintJobHistoryExtended.DatabaseManager`](#octoprint_printjobhistoryextendeddatabasemanager) · [`octoprint_PrintJobHistoryExtended.WrappedLoggingHandler`](#octoprint_printjobhistoryextendedwrappedlogginghandler) · [`octoprint_PrintJobHistoryExtended`](#octoprint_printjobhistoryextended) · [`octoprint_PrintJobHistoryExtended.api.PrintJobHistoryExtendedAPI`](#octoprint_printjobhistoryextendedapiprintjobhistoryextendedapi) · [`octoprint_PrintJobHistoryExtended.api.TransformPrintJob2JSON`](#octoprint_printjobhistoryextendedapitransformprintjob2json) · [`octoprint_PrintJobHistoryExtended.api.TransformSlicerSettings2JSON`](#octoprint_printjobhistoryextendedapitransformslicersettings2json) · [`octoprint_PrintJobHistoryExtended.common.CSVExportImporter`](#octoprint_printjobhistoryextendedcommoncsvexportimporter) · [`octoprint_PrintJobHistoryExtended.common.CameraSettingsMigration`](#octoprint_printjobhistoryextendedcommoncamerasettingsmigration) · [`octoprint_PrintJobHistoryExtended.common.DateTimeUtils`](#octoprint_printjobhistoryextendedcommondatetimeutils) · [`octoprint_PrintJobHistoryExtended.common.NoteSanitizer`](#octoprint_printjobhistoryextendedcommonnotesanitizer) · [`octoprint_PrintJobHistoryExtended.common.PendingDialogStore`](#octoprint_printjobhistoryextendedcommonpendingdialogstore) · [`octoprint_PrintJobHistoryExtended.common.PrintCalendar`](#octoprint_printjobhistoryextendedcommonprintcalendar) · [`octoprint_PrintJobHistoryExtended.common.PrintJobUtils`](#octoprint_printjobhistoryextendedcommonprintjobutils) · [`octoprint_PrintJobHistoryExtended.common.PrinterFileSlicerSettings`](#octoprint_printjobhistoryextendedcommonprinterfileslicersettings) · [`octoprint_PrintJobHistoryExtended.common.ResetAbleLogFileHandler`](#octoprint_printjobhistoryextendedcommonresetablelogfilehandler) · [`octoprint_PrintJobHistoryExtended.common.SettingsKeys`](#octoprint_printjobhistoryextendedcommonsettingskeys) · [`octoprint_PrintJobHistoryExtended.common.SlicerSettingsParser`](#octoprint_printjobhistoryextendedcommonslicersettingsparser) · [`octoprint_PrintJobHistoryExtended.common.StringUtils`](#octoprint_printjobhistoryextendedcommonstringutils) · [`octoprint_PrintJobHistoryExtended.models.BaseModel`](#octoprint_printjobhistoryextendedmodelsbasemodel) · [`octoprint_PrintJobHistoryExtended.models.CostModel`](#octoprint_printjobhistoryextendedmodelscostmodel) · [`octoprint_PrintJobHistoryExtended.models.FilamentModel`](#octoprint_printjobhistoryextendedmodelsfilamentmodel) · [`octoprint_PrintJobHistoryExtended.models.PluginMetaDataModel`](#octoprint_printjobhistoryextendedmodelspluginmetadatamodel) · [`octoprint_PrintJobHistoryExtended.models.PrintJobModel`](#octoprint_printjobhistoryextendedmodelsprintjobmodel) · [`octoprint_PrintJobHistoryExtended.models.PrintJobSpoolMapModel`](#octoprint_printjobhistoryextendedmodelsprintjobspoolmapmodel) · [`octoprint_PrintJobHistoryExtended.models.TemperatureModel`](#octoprint_printjobhistoryextendedmodelstemperaturemodel) · [`octoprint_PrintJobHistoryExtended.services.PrintJobService`](#octoprint_printjobhistoryextendedservicesprintjobservice) · [`octoprint_PrintJobHistoryExtended.services.SlicerSettingsService`](#octoprint_printjobhistoryextendedservicesslicersettingsservice) · [`octoprint_PrintJobHistoryExtended.test.conftest`](#octoprint_printjobhistoryextendedtestconftest) · [`octoprint_PrintJobHistoryExtended.test.test_ApiDatabaseRoutes`](#octoprint_printjobhistoryextendedtesttest_apidatabaseroutes) · [`octoprint_PrintJobHistoryExtended.test.test_ApiPrintJobRoutes`](#octoprint_printjobhistoryextendedtesttest_apiprintjobroutes) · [`octoprint_PrintJobHistoryExtended.test.test_CSVCostColumns`](#octoprint_printjobhistoryextendedtesttest_csvcostcolumns) · [`octoprint_PrintJobHistoryExtended.test.test_CSVTemperatureFormat`](#octoprint_printjobhistoryextendedtesttest_csvtemperatureformat) · [`octoprint_PrintJobHistoryExtended.test.test_CameraSettingsMigration`](#octoprint_printjobhistoryextendedtesttest_camerasettingsmigration) · [`octoprint_PrintJobHistoryExtended.test.test_DatabaseManager`](#octoprint_printjobhistoryextendedtesttest_databasemanager) · [`octoprint_PrintJobHistoryExtended.test.test_LegacyMigration`](#octoprint_printjobhistoryextendedtesttest_legacymigration) · [`octoprint_PrintJobHistoryExtended.test.test_MaintenanceReport`](#octoprint_printjobhistoryextendedtesttest_maintenancereport) · [`octoprint_PrintJobHistoryExtended.test.test_NoteSanitizer`](#octoprint_printjobhistoryextendedtesttest_notesanitizer) · [`octoprint_PrintJobHistoryExtended.test.test_PendingPrintJobDialog`](#octoprint_printjobhistoryextendedtesttest_pendingprintjobdialog) · [`octoprint_PrintJobHistoryExtended.test.test_Permissions`](#octoprint_printjobhistoryextendedtesttest_permissions) · [`octoprint_PrintJobHistoryExtended.test.test_PluginDependencyVersions`](#octoprint_printjobhistoryextendedtesttest_plugindependencyversions) · [`octoprint_PrintJobHistoryExtended.test.test_PrintCalendar`](#octoprint_printjobhistoryextendedtesttest_printcalendar) · [`octoprint_PrintJobHistoryExtended.test.test_PrintJobEnd`](#octoprint_printjobhistoryextendedtesttest_printjobend) · [`octoprint_PrintJobHistoryExtended.test.test_PrintJobImage`](#octoprint_printjobhistoryextendedtesttest_printjobimage) · [`octoprint_PrintJobHistoryExtended.test.test_PrintJobModel`](#octoprint_printjobhistoryextendedtesttest_printjobmodel) · [`octoprint_PrintJobHistoryExtended.test.test_PrintJobReport`](#octoprint_printjobhistoryextendedtesttest_printjobreport) · [`octoprint_PrintJobHistoryExtended.test.test_PrintJobService`](#octoprint_printjobhistoryextendedtesttest_printjobservice) · [`octoprint_PrintJobHistoryExtended.test.test_PrintJobUtils`](#octoprint_printjobhistoryextendedtesttest_printjobutils) · [`octoprint_PrintJobHistoryExtended.test.test_PrinterFileSlicerSettings`](#octoprint_printjobhistoryextendedtesttest_printerfileslicersettings) · [`octoprint_PrintJobHistoryExtended.test.test_ResetAbleLogFileHandler`](#octoprint_printjobhistoryextendedtesttest_resetablelogfilehandler) · [`octoprint_PrintJobHistoryExtended.test.test_SelectionErrorDisclosure`](#octoprint_printjobhistoryextendedtesttest_selectionerrordisclosure) · [`octoprint_PrintJobHistoryExtended.test.test_SlicerSettingsParser`](#octoprint_printjobhistoryextendedtesttest_slicersettingsparser) · [`octoprint_PrintJobHistoryExtended.test.test_SnapshotRoutes`](#octoprint_printjobhistoryextendedtesttest_snapshotroutes) · [`octoprint_PrintJobHistoryExtended.test.test_SpoolManagerUsage`](#octoprint_printjobhistoryextendedtesttest_spoolmanagerusage) · [`octoprint_PrintJobHistoryExtended.test.test_StatisticFilament`](#octoprint_printjobhistoryextendedtesttest_statisticfilament) · [`octoprint_PrintJobHistoryExtended.test.test_StringUtils`](#octoprint_printjobhistoryextendedtesttest_stringutils) · [`octoprint_PrintJobHistoryExtended.test.test_StringUtilsConversions`](#octoprint_printjobhistoryextendedtesttest_stringutilsconversions) · [`octoprint_PrintJobHistoryExtended.test.test_TemplateAutoescape`](#octoprint_printjobhistoryextendedtesttest_templateautoescape) · [`octoprint_PrintJobHistoryExtended.test.test_UploadPaths`](#octoprint_printjobhistoryextendedtesttest_uploadpaths)
+**Python:** [`octoprint_PrintJobHistoryExtended.CameraManager`](#octoprint_printjobhistoryextendedcameramanager) · [`octoprint_PrintJobHistoryExtended.DatabaseManager`](#octoprint_printjobhistoryextendeddatabasemanager) · [`octoprint_PrintJobHistoryExtended.WrappedLoggingHandler`](#octoprint_printjobhistoryextendedwrappedlogginghandler) · [`octoprint_PrintJobHistoryExtended`](#octoprint_printjobhistoryextended) · [`octoprint_PrintJobHistoryExtended.api.PrintJobHistoryExtendedAPI`](#octoprint_printjobhistoryextendedapiprintjobhistoryextendedapi) · [`octoprint_PrintJobHistoryExtended.api.TransformPrintJob2JSON`](#octoprint_printjobhistoryextendedapitransformprintjob2json) · [`octoprint_PrintJobHistoryExtended.api.TransformSlicerSettings2JSON`](#octoprint_printjobhistoryextendedapitransformslicersettings2json) · [`octoprint_PrintJobHistoryExtended.api`](#octoprint_printjobhistoryextendedapi) · [`octoprint_PrintJobHistoryExtended.common.CSVExportImporter`](#octoprint_printjobhistoryextendedcommoncsvexportimporter) · [`octoprint_PrintJobHistoryExtended.common.CameraSettingsMigration`](#octoprint_printjobhistoryextendedcommoncamerasettingsmigration) · [`octoprint_PrintJobHistoryExtended.common.DateTimeUtils`](#octoprint_printjobhistoryextendedcommondatetimeutils) · [`octoprint_PrintJobHistoryExtended.common.NoteSanitizer`](#octoprint_printjobhistoryextendedcommonnotesanitizer) · [`octoprint_PrintJobHistoryExtended.common.PendingDialogStore`](#octoprint_printjobhistoryextendedcommonpendingdialogstore) · [`octoprint_PrintJobHistoryExtended.common.PrintCalendar`](#octoprint_printjobhistoryextendedcommonprintcalendar) · [`octoprint_PrintJobHistoryExtended.common.PrintJobUtils`](#octoprint_printjobhistoryextendedcommonprintjobutils) · [`octoprint_PrintJobHistoryExtended.common.PrinterFileSlicerSettings`](#octoprint_printjobhistoryextendedcommonprinterfileslicersettings) · [`octoprint_PrintJobHistoryExtended.common.ResetAbleLogFileHandler`](#octoprint_printjobhistoryextendedcommonresetablelogfilehandler) · [`octoprint_PrintJobHistoryExtended.common.SettingsKeys`](#octoprint_printjobhistoryextendedcommonsettingskeys) · [`octoprint_PrintJobHistoryExtended.common.SlicerSettingsParser`](#octoprint_printjobhistoryextendedcommonslicersettingsparser) · [`octoprint_PrintJobHistoryExtended.common.StringUtils`](#octoprint_printjobhistoryextendedcommonstringutils) · [`octoprint_PrintJobHistoryExtended.common`](#octoprint_printjobhistoryextendedcommon) · [`octoprint_PrintJobHistoryExtended.models.BaseModel`](#octoprint_printjobhistoryextendedmodelsbasemodel) · [`octoprint_PrintJobHistoryExtended.models.CostModel`](#octoprint_printjobhistoryextendedmodelscostmodel) · [`octoprint_PrintJobHistoryExtended.models.FilamentModel`](#octoprint_printjobhistoryextendedmodelsfilamentmodel) · [`octoprint_PrintJobHistoryExtended.models.PluginMetaDataModel`](#octoprint_printjobhistoryextendedmodelspluginmetadatamodel) · [`octoprint_PrintJobHistoryExtended.models.PrintJobModel`](#octoprint_printjobhistoryextendedmodelsprintjobmodel) · [`octoprint_PrintJobHistoryExtended.models.PrintJobSpoolMapModel`](#octoprint_printjobhistoryextendedmodelsprintjobspoolmapmodel) · [`octoprint_PrintJobHistoryExtended.models.TemperatureModel`](#octoprint_printjobhistoryextendedmodelstemperaturemodel) · [`octoprint_PrintJobHistoryExtended.models`](#octoprint_printjobhistoryextendedmodels) · [`octoprint_PrintJobHistoryExtended.services.PrintJobService`](#octoprint_printjobhistoryextendedservicesprintjobservice) · [`octoprint_PrintJobHistoryExtended.services.SlicerSettingsService`](#octoprint_printjobhistoryextendedservicesslicersettingsservice) · [`octoprint_PrintJobHistoryExtended.services`](#octoprint_printjobhistoryextendedservices)
 
 **JavaScript:** [`octoprint_PrintJobHistoryExtended/static/js/PrintJobHistoryExtended-APIClient.js`](#octoprint_printjobhistoryextendedstaticjsprintjobhistoryextended-apiclientjs) · [`octoprint_PrintJobHistoryExtended/static/js/PrintJobHistoryExtended-Calendar.js`](#octoprint_printjobhistoryextendedstaticjsprintjobhistoryextended-calendarjs) · [`octoprint_PrintJobHistoryExtended/static/js/PrintJobHistoryExtended-CalendarView.js`](#octoprint_printjobhistoryextendedstaticjsprintjobhistoryextended-calendarviewjs) · [`octoprint_PrintJobHistoryExtended/static/js/PrintJobHistoryExtended-ComponentFactory.js`](#octoprint_printjobhistoryextendedstaticjsprintjobhistoryextended-componentfactoryjs) · [`octoprint_PrintJobHistoryExtended/static/js/PrintJobHistoryExtended-EditJobDialog.js`](#octoprint_printjobhistoryextendedstaticjsprintjobhistoryextended-editjobdialogjs) · [`octoprint_PrintJobHistoryExtended/static/js/PrintJobHistoryExtended-ImportDialog.js`](#octoprint_printjobhistoryextendedstaticjsprintjobhistoryextended-importdialogjs) · [`octoprint_PrintJobHistoryExtended/static/js/PrintJobHistoryExtended-LegacyMigration.js`](#octoprint_printjobhistoryextendedstaticjsprintjobhistoryextended-legacymigrationjs) · [`octoprint_PrintJobHistoryExtended/static/js/PrintJobHistoryExtended-MessageConfirmDialog.js`](#octoprint_printjobhistoryextendedstaticjsprintjobhistoryextended-messageconfirmdialogjs) · [`octoprint_PrintJobHistoryExtended/static/js/PrintJobHistoryExtended-PluginCheckDialog.js`](#octoprint_printjobhistoryextendedstaticjsprintjobhistoryextended-plugincheckdialogjs) · [`octoprint_PrintJobHistoryExtended/static/js/PrintJobHistoryExtended-SettingsCompareDialog.js`](#octoprint_printjobhistoryextendedstaticjsprintjobhistoryextended-settingscomparedialogjs) · [`octoprint_PrintJobHistoryExtended/static/js/PrintJobHistoryExtended-StatisticDialog.js`](#octoprint_printjobhistoryextendedstaticjsprintjobhistoryextended-statisticdialogjs) · [`octoprint_PrintJobHistoryExtended/static/js/PrintJobHistoryExtended.js`](#octoprint_printjobhistoryextendedstaticjsprintjobhistoryextendedjs) · [`octoprint_PrintJobHistoryExtended/static/js/ResetSettingsUtilV3.js`](#octoprint_printjobhistoryextendedstaticjsresetsettingsutilv3js) · [`octoprint_PrintJobHistoryExtended/static/js/TableItemHelper.js`](#octoprint_printjobhistoryextendedstaticjstableitemhelperjs)
 
@@ -12,46 +12,51 @@
 
 ### `octoprint_PrintJobHistoryExtended.CameraManager`
 
+Take, store and manage the snapshot images of print jobs.
+
 #### class `CameraManager`
+
+Take snapshots from the webcam or a plugin thumbnail and manage the image files.
 
 <details>
 <summary>Methods (14)</summary>
 
 _staticmethod_ **`buildSnapshotFilename(startDateTime)`**
 
-_No docstring._
+Return the snapshot file name of a print start time.
 
 **`initCamera(pluginDataBaseFolder, pluginBaseFolder)`**
 
-_No docstring._
+Create the snapshot folder in the plugin data folder.
 
 **`getSnapshotFileLocation()`**
 
-_No docstring._
+Return the snapshot folder.
 
 **`isSnapshotPresent(snapshotFilename)`**
 
-_No docstring._
+Return whether a snapshot file exists.
 
 **`buildSnapshotFilenameLocation(snapshotFilename, returnDefaultImage=True)`**
 
-_No docstring._
+Return the path of a snapshot; with ``returnDefaultImage`` the placeholder if
+missing.
 
 **`renameSnapshotFilename(oldStartDateTime, newStartDateTime)`**
 
-_No docstring._
+Rename a snapshot after the print start time changed.
 
 **`deleteSnapshot(snapshotFilename)`**
 
-_No docstring._
+Delete a snapshot file, if it exists.
 
 **`backupAllSnapshots(targetBackupFolder)`**
 
-_No docstring._
+Copy all snapshots into a dated folder below ``targetBackupFolder``.
 
 **`reCreateSnapshotFolder()`**
 
-_No docstring._
+Delete the snapshot folder with all images and create it again.
 
 **`getSnapshotWebcam()`**
 
@@ -70,7 +75,7 @@ whether an image was stored, and hands the same answer to callbackFunction.
 
 **`takeSnapshotAsync(snapshotFilename, sendErrorMessageToClientFunction=None, callbackFunction=None)`**
 
-_No docstring._
+Take a webcam snapshot in a background thread.
 
 **`storeThumbnail(snapshotFilename, imageData)`**
 
@@ -79,13 +84,17 @@ of a print job.
 
 **`takePluginThumbnail(snapshotFilename, thumbnailLocation)`**
 
-_No docstring._
+Store the slicer thumbnail of the print file as snapshot.
 
 </details>
 
 ### `octoprint_PrintJobHistoryExtended.DatabaseManager`
 
+Database access of the plugin: local SQLite or external MySQL.
+
 #### class `DatabaseManager`
+
+Open the database, upgrade its schema and run all print job queries.
 
 <details>
 <summary>Methods (32)</summary>
@@ -97,11 +106,13 @@ automatic upgrade at startup is refused on purpose.
 
 **`createLocalDatabaseBackup()`**
 
-_No docstring._
+Back up the local SQLite database file.
+
+**Returns:** A dict with ``success``, ``backupFileName`` and ``errorMessage``.
 
 **`exportMySQLDatabaseDump()`**
 
-_No docstring._
+Return a dump of the external MySQL database, if one is in use.
 
 **`connectToDatabase(sendErrorPopUp=True)`**
 
@@ -110,7 +121,7 @@ it.
 
 **`closeDatabase()`**
 
-_No docstring._
+Close the database and all pooled connections.
 
 **`releaseThreadConnection()`**
 
@@ -127,27 +138,27 @@ A no-op while a scope is active on this thread or a transaction is open.
 
 **`isExternalDatabase()`**
 
-_No docstring._
+Return whether an external database is in use.
 
 **`isSchemeUpgradeNeeded()`**
 
-_No docstring._
+Return whether the database schema needs an upgrade.
 
 **`getDatabaseSettings()`**
 
-_No docstring._
+Return a copy of the database settings.
 
 **`assignNewDatabaseSettings(databaseSettings)`**
 
-_No docstring._
+Use new database settings; they apply on the next connect.
 
 **`setInstanceName(instanceName)`**
 
-_No docstring._
+Set the name of this OctoPrint instance in a shared database.
 
 **`getInstanceName()`**
 
-_No docstring._
+Return the name of this OctoPrint instance.
 
 **`testDatabaseConnection(databaseSettings)`**
 
@@ -169,15 +180,22 @@ _readSchemeVersionAndJobCount.
 
 **`initDatabase(databasePath, sendErrorMessageToClient, databaseSettings=None)`**
 
-_No docstring._
+Open the database and create or upgrade its schema.
+
+**Parameters**
+
+- `databasePath`: Folder of the local database file.
+- `sendErrorMessageToClient`: Callback that shows errors in the UI.
+- `databaseSettings`: Connection settings; None for the local database.
 
 **`showSQLLogging(enabled)`**
 
-_No docstring._
+Switch the logging of peewee's SQL statements on or off.
 
 **`backupDatabaseFile(backupFolder)`**
 
-_No docstring._
+Copy the local database file to a backup folder; skipped for external
+databases.
 
 **`copyPrintJobDataToExternalDatabase(databaseSettings)`**
 
@@ -189,35 +207,35 @@ note on _copyPrintJobDataToExternalDatabase.
 
 **`getDatabase()`**
 
-_No docstring._
+Return the peewee database object.
 
 **`getDatabaseFileLocation()`**
 
-_No docstring._
+Return the path of the local database file.
 
 **`reCreateDatabase()`**
 
-_No docstring._
+Drop all tables and create them again.
 
 **`insertPrintJob(printJobModel)`**
 
-_No docstring._
+Insert a new print job with its filament, costs and temperatures.
 
 **`updatePrintJob(printJobModel, rollbackHandler=None, withTemperatures=False)`**
 
-_No docstring._
+Update a print job, optionally with its temperatures.
 
 **`calculatePrintJobsStatisticByQuery(tableQuery)`**
 
-_No docstring._
+Return the statistics of the print jobs matching the table query.
 
 **`countPrintJobsByQuery(tableQuery)`**
 
-_No docstring._
+Return the number of print jobs matching the table query.
 
 **`loadPrintJobsByQuery(tableQuery)`**
 
-_No docstring._
+Return one page of print jobs matching the table query.
 
 **`loadCalendarJobs(startDay, endDay, instanceName)`**
 
@@ -233,19 +251,19 @@ Distinct instance names present in the database, for the filter UI.
 
 **`loadSelectedPrintJobs(selectedDatabaseIds)`**
 
-_No docstring._
+Return the print jobs with the given comma-separated ids.
 
 **`loadAllPrintJobs()`**
 
-_No docstring._
+Return all print jobs, newest first.
 
 **`loadPrintJob(databaseId)`**
 
-_No docstring._
+Return a print job by id, or None if the id is invalid or unknown.
 
 **`deletePrintJob(databaseId)`**
 
-_No docstring._
+Delete a print job with its related rows.
 
 </details>
 
@@ -265,31 +283,42 @@ everything twice. Imported jobs carry only the "total", which is then used.
 
 ### `octoprint_PrintJobHistoryExtended.WrappedLoggingHandler`
 
+Logging handler that forwards records to another logger.
+
 #### class `WrappedLoggingHandler`
 
 Bases: `StreamHandler`
+
+Stream handler that logs every record as debug message to a wrapped logger.
 
 <details>
 <summary>Methods (1)</summary>
 
 **`emit(record)`**
 
-_No docstring._
+Log the formatted record to the wrapped logger at debug level.
 
 </details>
 
 ### `octoprint_PrintJobHistoryExtended`
 
+OctoPrint-PrintJobHistoryExtended: record every print job with its details.
+
+Stores file, duration, filament, costs, temperatures, slicer settings and a
+snapshot per job, and offers statistics, a calendar, reports and exports.
+
 #### class `PrintJobHistoryExtendedPlugin`
 
 Bases: `PrintJobHistoryExtendedAPI`, `octoprint.plugin.SettingsPlugin`, `octoprint.plugin.AssetPlugin`, `octoprint.plugin.TemplatePlugin`, `octoprint.plugin.StartupPlugin`, `octoprint.plugin.EventHandlerPlugin`, `octoprint.plugin.SimpleApiPlugin`
+
+OctoPrint plugin that records the print job history.
 
 <details>
 <summary>Methods (19)</summary>
 
 **`initialize()`**
 
-_No docstring._
+Open the database and set up the camera and dialog store after injection.
 
 **`myInfoLogger(message)`**
 
@@ -297,71 +326,72 @@ Automatically log the current function details.
 
 **`on_after_startup()`**
 
-_No docstring._
+Clear the restart flag and look up the companion plugins after startup.
 
 **`on_receivedActionHook(comm, line, action, *args, **kwargs)`**
 
-_No docstring._
+Action command hook: ``pjhTakeSnapshot`` takes a snapshot, if enabled.
 
 **`additional_permissions_hook()`**
 
-_No docstring._
+Register the plugin's view, edit and delete permissions.
 
 **`on_event(event, payload)`**
 
-_No docstring._
+Track the print job lifecycle and related events.
 
 **`on_settings_save(data)`**
 
-_No docstring._
+Save the settings and reconnect when the database settings changed.
 
 **`get_settings_restricted_paths()`**
 
-_No docstring._
+Restrict the database password to admins.
 
 **`is_api_protected()`**
 
-_No docstring._
+Restrict the simple API to logged-in users.
 
 **`on_api_get(request)`**
 
-_No docstring._
+Return the default settings for the reset button; requires settings
+permission.
 
 **`get_settings_defaults()`**
 
-_No docstring._
+Return the default plugin settings.
 
 **`get_settings_version()`**
 
-_No docstring._
+Return the current settings schema version.
 
 **`on_settings_migrate(target, current)`**
 
-_No docstring._
+Migrate the settings; version 1 moves the camera settings to the new keys.
 
 **`get_template_configs()`**
 
-_No docstring._
+Register the plugin's tab and settings templates.
 
 **`is_template_autoescaped()`**
 
-_No docstring._
+Enable autoescaping for the plugin's templates.
 
 **`get_template_vars()`**
 
-_No docstring._
+Expose the legacy migration state and other values to the templates.
 
 **`get_assets()`**
 
-_No docstring._
+Return the plugin's JavaScript and CSS assets.
 
 **`get_update_information()`**
 
-_No docstring._
+Provide the softwareupdate check configuration for this plugin.
 
 **`bodysize_hook(current_max_body_sizes, *args, **kwargs)`**
 
-_No docstring._
+Allow uploads of up to 20 MB on the plugin's upload routes.
 
 </details>
 
@@ -377,21 +407,23 @@ configured for those loggers.
 
 **`resetTechnicalLog()`**
 
-_No docstring._
+Clear the collected technical log.
 
 **`getTechnicalLog()`**
 
-_No docstring._
+Return the collected technical log.
 
 **`handle(record)`**
 
-_No docstring._
+Append the plugin's log records to the technical log.
 
 </details>
 
 #### class `MyQueueHandler`
 
 Bases: `logging.handlers.QueueHandler`
+
+Queue handler that hands the records on unchanged.
 
 <details>
 <summary>Methods (1)</summary>
@@ -408,16 +440,24 @@ implementations.
 
 ### `octoprint_PrintJobHistoryExtended.api.PrintJobHistoryExtendedAPI`
 
+Blueprint API mixin: print jobs, statistics, calendar, snapshots, database,
+CSV import/export, reports and the legacy migration.
+
+Read routes need the view permission, changes the edit, delete or settings
+permission.
+
 #### class `PrintJobHistoryExtendedAPI`
 
 Bases: `octoprint.plugin.BlueprintPlugin`
+
+Blueprint routes of the plugin, mixed into the plugin class.
 
 <details>
 <summary>Methods (44)</summary>
 
 **`is_blueprint_csrf_protected()`**
 
-_No docstring._
+Enable CSRF protection for the blueprint routes.
 
 **`get_blueprint()`**
 
@@ -432,203 +472,256 @@ show up as a log line instead of as HTTP 500s weeks later.
 
 Route: `PUT /confirmMessageDialog`
 
-_No docstring._
+Clear the pending message dialog so it is not shown again.
 
 **`put_confirmPrintJobDialog()`**
 
 Route: `PUT /confirmPrintJobDialog`
 
-_No docstring._
+Clear the pending print job dialog so it is not shown again on the next page
+load.
 
 **`put_pluginDependencyCheck()`**
 
 Route: `PUT /deactivatePluginCheck`
 
-_No docstring._
+Turn off the plugin dependency check; requires the settings permission.
 
 **`get_statisticByQuery()`**
 
 Route: `GET /loadStatisticByQuery`
 
-_No docstring._
+Return the statistics of the print jobs matching the query parameters.
 
 **`get_compareSlicerSettings()`**
 
 Route: `GET /compareSlicerSettings/`
 
-_No docstring._
+Compare the slicer settings of the given print jobs.
 
 **`get_printjobhistoryextendedByQuery()`**
 
 Route: `GET /loadPrintJobHistoryByQuery`
 
-_No docstring._
+Return a page of print jobs matching the filter and sort query parameters.
 
 **`get_printCalendar()`**
 
 Route: `GET /loadPrintCalendar`
 
-_No docstring._
+Return the print calendar data of the requested period.
 
 **`get_printJob(databaseId)`**
 
 Route: `GET /loadPrintJob/<int:databaseId>`
 
-_No docstring._
+Return one print job as JSON.
+
+**Parameters**
+
+- `databaseId`: Id of the print job.
 
 **`get_printjob_reprintable(databaseId)`**
 
 Route: `GET /printJobReprintable/<int:databaseId>`
 
-_No docstring._
+Return whether the print job's file still exists and can be printed again.
+
+**Parameters**
+
+- `databaseId`: Id of the print job.
 
 **`put_select_printjob(databaseId)`**
 
 Route: `PUT /selectPrintJobForPrint/<int:databaseId>`
 
-_No docstring._
+Select the print job's file for printing; 404 if the job is gone.
+
+**Parameters**
+
+- `databaseId`: Id of the print job.
 
 **`delete_printjob(databaseId)`**
 
 Route: `DELETE /removePrintJob/<int:databaseId>`
 
-_No docstring._
+Delete a print job with its snapshot; requires the delete permission.
+
+**Parameters**
+
+- `databaseId`: Id of the print job.
 
 **`put_printjob(databaseId)`**
 
 Route: `PUT /storePrintJob/<databaseId>`
 
-_No docstring._
+Update a print job from the request body; requires the edit permission.
+
+**Parameters**
+
+- `databaseId`: Id of the print job.
 
 **`put_forceCloseEditDialog()`**
 
 Route: `PUT /forceCloseEditDialog`
 
-_No docstring._
+Tell all browsers to close the print job edit dialog.
 
 **`get_snapshot(snapshotFilename)`**
 
 Route: `GET /printJobSnapshot/<string:snapshotFilename>`
 
-_No docstring._
+Return a snapshot image.
+
+**Parameters**
+
+- `snapshotFilename`: Name of the snapshot.
 
 **`put_snapshot(snapshotFilename)`**
 
 Route: `PUT /takeSnapshot/<string:snapshotFilename>`
 
-_No docstring._
+Take a new snapshot with the camera.
+
+**Parameters**
+
+- `snapshotFilename`: Name of the snapshot.
 
 **`post_snapshot(snapshotFilename)`**
 
 Route: `POST /upload/snapshot/<string:snapshotFilename>`
 
-_No docstring._
+Store an uploaded image as snapshot.
+
+**Parameters**
+
+- `snapshotFilename`: Name of the snapshot.
 
 **`delete_snapshot(snapshotFilename)`**
 
 Route: `DELETE /deleteSnapshotImage/<string:snapshotFilename>`
 
-_No docstring._
+Delete a snapshot image; requires the delete permission.
+
+**Parameters**
+
+- `snapshotFilename`: Name of the snapshot.
 
 **`get_download_database()`**
 
 Route: `GET /downloadDatabase`
 
-_No docstring._
+Download the local SQLite database file; requires the settings permission.
 
 **`delete_database()`**
 
 Route: `DELETE /deleteDatabase`
 
-_No docstring._
+Delete and recreate the database; requires the settings permission.
 
 **`put_test_database_connection()`**
 
 Route: `PUT /testDatabaseConnection`
 
-_No docstring._
+Test the given external database connection settings.
 
 **`get_database_metadata()`**
 
 Route: `GET /loadDatabaseMetaData`
 
-_No docstring._
+Return the database metadata; requires the settings permission.
 
 **`post_copy_database()`**
 
 Route: `POST /copyDatabase`
 
-_No docstring._
+Copy the print job data to the external database given in the request.
 
 **`put_upgrade_database_scheme()`**
 
 Route: `PUT /upgradeDatabaseScheme`
 
-_No docstring._
+Upgrade the database schema to the current version.
 
 **`put_create_database_backup()`**
 
 Route: `PUT /createDatabaseBackup`
 
-_No docstring._
+Create a backup of the local database.
 
 **`get_download_database_backup(backupFileName)`**
 
 Route: `GET /downloadDatabaseBackup/<string:backupFileName>`
 
-_No docstring._
+Download a database backup file; the name may not leave the backup folder.
+
+**Parameters**
+
+- `backupFileName`: Name of the backup file.
 
 **`get_export_database_dump()`**
 
 Route: `GET /exportDatabaseDump`
 
-_No docstring._
+Download a dump of the external MySQL database.
 
 **`get_known_instances()`**
 
 Route: `GET /loadKnownInstances`
 
-_No docstring._
+Return the instance names in the database and the current instance's name.
 
 **`get_exportPrintJobHistoryData(exportType)`**
 
 Route: `GET /exportPrintJobHistory/<string:exportType>`
 
-_No docstring._
+Export the print jobs matching the query as file.
+
+**Parameters**
+
+- `exportType`: Export format such as CSV.
 
 **`get_sampleCSV()`**
 
 Route: `GET /sampleCSV`
 
-_No docstring._
+Download a sample CSV file for the import.
 
 **`post_csvUpload()`**
 
 Route: `POST /importCSV`
 
-_No docstring._
+Import print jobs from an uploaded CSV file.
 
 **`exportPrintHistoryData()`**
 
-_No docstring._
+Read the jobs of the old PrintHistory plugin's database (route disabled).
 
 **`get_createSinglePrintJobReport(databaseId)`**
 
 Route: `GET /singlePrintJobReport/<databaseId>`
 
-_No docstring._
+Render the report of one print job from the report template.
+
+**Parameters**
+
+- `databaseId`: Id of the print job.
 
 **`get_createMultiPrintJobReport()`**
 
 Route: `GET /multiPrintJobReport`
 
-_No docstring._
+Render the report of several print jobs from the report template.
 
 **`post_uploadPrintJobReportTemplate(reportType)`**
 
 Route: `POST /uploadPrintJobReport/<reportType>`
 
-_No docstring._
+Upload a custom report template.
+
+**Parameters**
+
+- `reportType`: Report kind (single or multi job).
 
 **`get_download_printJobReportTemplate(reportType)`**
 
@@ -645,43 +738,51 @@ Route: `GET /downloadPrintJobReportTemplate/<reportType>`
 
 Route: `PUT /resetPrintJobReportTemplate/<reportType>`
 
-_No docstring._
+Reset a report template to the default.
+
+**Parameters**
+
+- `reportType`: Report kind (single or multi job).
 
 **`get_legacyMigrationStatus()`**
 
 Route: `GET /legacyMigrationStatus`
 
-_No docstring._
+Return the state of the migration from the legacy PrintJobHistory plugin.
 
 **`get_legacyDatabasePreview()`**
 
 Route: `GET /legacyDatabasePreview`
 
-_No docstring._
+Return a preview of the legacy plugin's database.
 
 **`get_legacySettingsComparison()`**
 
 Route: `GET /legacySettingsComparison`
 
-_No docstring._
+Compare the legacy plugin's settings with the current ones.
 
 **`put_migrateFromLegacy()`**
 
 Route: `PUT /migrateFromLegacy`
 
-_No docstring._
+Migrate the data from the legacy plugin's database.
 
 **`put_applyLegacySettings()`**
 
 Route: `PUT /applyLegacySettings`
 
-_No docstring._
+Apply the selected settings of the legacy plugin.
 
 **`put_undoLegacyMigration(undoKind)`**
 
 Route: `PUT /undoLegacyMigration/<undoKind>`
 
-_No docstring._
+Undo the legacy migration of the database or the settings.
+
+**Parameters**
+
+- `undoKind`: ``database`` or ``settings``.
 
 </details>
 
@@ -698,6 +799,8 @@ Return path resolved to an absolute path if it lies inside folder, else None.
 
 ### `octoprint_PrintJobHistoryExtended.api.TransformPrintJob2JSON`
 
+Convert print job models to JSON-ready dicts for the UI and exports.
+
 #### Functions
 
 <details>
@@ -705,19 +808,27 @@ Return path resolved to an absolute path if it lies inside folder, else None.
 
 **`transformPrintJobModel(job, fileManager, deleteDateTimeFromDict=True)`**
 
-_No docstring._
+Return a print job model as JSON-ready dict, notes cleaned.
+
+**Parameters**
+
+- `job`: Print job model.
+- `fileManager`: OctoPrint's file manager, to check the file.
+- `deleteDateTimeFromDict`: Drop the datetime fields.
 
 **`transformAllPrintJobModels(allJobsModels, fileManager, deleteDateTimeFromDict=True)`**
 
-_No docstring._
+Return a list of print job models as JSON-ready dicts.
 
 **`convertMM2M(value)`**
 
-_No docstring._
+Convert millimetres to metres; an empty string for no float value.
 
 </details>
 
 ### `octoprint_PrintJobHistoryExtended.api.TransformSlicerSettings2JSON`
+
+Convert slicer settings compare results to JSON.
 
 #### Functions
 
@@ -726,129 +837,169 @@ _No docstring._
 
 **`transformSlicerSettingsCompareResult(compareResult)`**
 
-_No docstring._
+Return a slicer settings compare result as JSON string.
 
 </details>
 
+### `octoprint_PrintJobHistoryExtended.api`
+
+Blueprint API of the plugin and the JSON transformations it uses.
+
 ### `octoprint_PrintJobHistoryExtended.common.CSVExportImporter`
 
+Export print jobs to CSV and import them back.
+
+Each column has a formatter/parser that turns a model field into CSV text and
+parses it back into the model.
+
 #### class `CSVColumn`
+
+A CSV column: model field, label, description and its formatter/parser.
 
 <details>
 <summary>Methods (2)</summary>
 
 **`getCSV(printJobModel)`**
 
-_No docstring._
+Return the column value of a print job as CSV text.
 
 **`parseAndAssignFieldValue(fieldValue, printJobModel, errorCollection, lineNumber)`**
 
-_No docstring._
+Parse a CSV value and assign it to the print job; errors go to the
+collection.
 
 </details>
 
 #### class `DefaultCSVFormattorParser`
 
+Formatter/parser for plain text and number fields.
+
 <details>
 <summary>Methods (2)</summary>
 
 **`formatValue(printJob, fieldName)`**
 
-_No docstring._
+Return the field of a print job as CSV text, or "-" if it is missing.
 
 **`parseAndAssignFieldValue(fieldLabel, fieldName, fieldValue, printJobModel, errorCollection, lineNumber)`**
 
-_No docstring._
+Parse a CSV value and set the field of the print job.
+
+Parse errors are added to ``errorCollection`` with the line number.
 
 </details>
 
 #### class `PrintStatusCSVFormattorParser`
 
+Formatter/parser for the print status field.
+
 <details>
 <summary>Methods (2)</summary>
 
 **`formatValue(printJob, fieldName)`**
 
-_No docstring._
+Return the field of a print job as CSV text, or "-" if it is missing.
 
 **`parseAndAssignFieldValue(fieldLabel, fieldName, fieldValue, printJobModel, errorCollection, lineNumber)`**
 
-_No docstring._
+Parse a CSV value and set the field of the print job.
+
+Parse errors are added to ``errorCollection`` with the line number.
 
 </details>
 
 #### class `DateTimeCSVFormattorParser`
 
+Formatter/parser for date and time fields.
+
 <details>
 <summary>Methods (2)</summary>
 
 **`formatValue(printJob, fieldName)`**
 
-_No docstring._
+Return the field of a print job as CSV text, or "-" if it is missing.
 
 **`parseAndAssignFieldValue(fieldLabel, fieldName, fieldValue, printJobModel, errorCollection, lineNumber)`**
 
-_No docstring._
+Parse a CSV value and set the field of the print job.
+
+Parse errors are added to ``errorCollection`` with the line number.
 
 </details>
 
 #### class `DurationCSVFormattorParser`
 
+Formatter/parser for durations.
+
 <details>
 <summary>Methods (2)</summary>
 
 **`formatValue(printJob, fieldName)`**
 
-_No docstring._
+Return the field of a print job as CSV text, or "-" if it is missing.
 
 **`parseAndAssignFieldValue(fieldLabel, fieldName, fieldValue, printJobModel, errorCollection, lineNumber)`**
 
-_No docstring._
+Parse a CSV value and set the field of the print job.
+
+Parse errors are added to ``errorCollection`` with the line number.
 
 </details>
 
 #### class `TemperaturCSVFormattorParser`
 
+Formatter/parser for the bed and tool temperatures (``sensor:value`` pairs).
+
 <details>
 <summary>Methods (2)</summary>
 
 **`formatValue(printJob, fieldName)`**
 
-_No docstring._
+Return the field of a print job as CSV text, or "-" if it is missing.
 
 **`parseAndAssignFieldValue(fieldLabel, fieldName, fieldValue, printJobModel, errorCollection, lineNumber)`**
 
-_No docstring._
+Parse a CSV value and set the field of the print job.
+
+Parse errors are added to ``errorCollection`` with the line number.
 
 </details>
 
 #### class `FilamentCSVFormattorParser`
 
+Formatter/parser for filament fields of the total filament model.
+
 <details>
 <summary>Methods (2)</summary>
 
 **`formatValue(printJob, fieldName)`**
 
-_No docstring._
+Return the field of a print job as CSV text, or "-" if it is missing.
 
 **`parseAndAssignFieldValue(fieldLabel, fieldName, fieldValue, printJobModel, errorCollection, lineNumber)`**
 
-_No docstring._
+Parse a CSV value and set the field of the print job.
+
+Parse errors are added to ``errorCollection`` with the line number.
 
 </details>
 
 #### class `CostsCSVFormattorParser`
 
+Formatter/parser for cost fields.
+
 <details>
 <summary>Methods (2)</summary>
 
 **`formatValue(printJob, fieldName)`**
 
-_No docstring._
+Return the field of a print job as CSV text, or "-" if it is missing.
 
 **`parseAndAssignFieldValue(fieldLabel, fieldName, fieldValue, printJobModel, errorCollection, lineNumber)`**
 
-_No docstring._
+Parse a CSV value and set the field of the print job.
+
+Parse errors are added to ``errorCollection`` with the line number.
 
 </details>
 
@@ -859,15 +1010,25 @@ _No docstring._
 
 **`transform2CSV(allJobsDict)`**
 
-_No docstring._
+Return the given print jobs as CSV text, header line first.
 
 **`parseCSV(csvFile4Import, updateParsingStatus, errorCollection, logger, deleteAfterParsing=True)`**
 
-_No docstring._
+Parse a CSV file into print job models.
+
+**Parameters**
+
+- `csvFile4Import`: Path of the CSV file.
+- `updateParsingStatus`: Callback that reports the progress.
+- `errorCollection`: List that collects parse errors.
+- `logger`: Logger.
+- `deleteAfterParsing`: Delete the file when done.
 
 </details>
 
 ### `octoprint_PrintJobHistoryExtended.common.CameraSettingsMigration`
+
+Migrate the old camera snapshot settings to the current keys.
 
 #### Functions
 
@@ -890,6 +1051,8 @@ the thumbnail switched on, the preference decided.
 
 ### `octoprint_PrintJobHistoryExtended.common.DateTimeUtils`
 
+Date and time helpers.
+
 #### Functions
 
 <details>
@@ -897,7 +1060,7 @@ the thumbnail switched on, the preference decided.
 
 **`calcDurationInSeconds(endDateTime, startDateTime)`**
 
-_No docstring._
+Return the seconds between two datetimes.
 
 </details>
 
@@ -934,6 +1097,8 @@ next reconnect.
 
 #### class `PendingDialogStore`
 
+Remember the print job whose dialog is still to be shown, across restarts.
+
 <details>
 <summary>Methods (3)</summary>
 
@@ -943,11 +1108,11 @@ The id of the job waiting for its dialog, or None.
 
 **`set(databaseId)`**
 
-_No docstring._
+Store the id of the job whose dialog is pending.
 
 **`clear()`**
 
-_No docstring._
+Forget the pending dialog.
 
 </details>
 
@@ -969,7 +1134,7 @@ The date of a "YYYY-MM-DD" text; ValueError for anything else.
 
 **`dayKey(value)`**
 
-_No docstring._
+Return the calendar day key of a datetime.
 
 **`dayRange(startDay, endDay)`**
 
@@ -990,7 +1155,7 @@ What the calendar needs of one job: no notes, images or slicer settings.
 
 **`emptySummary()`**
 
-_No docstring._
+Return a day summary with all counts and the duration at zero.
 
 **`daySummaries(jobs, weights)`**
 
@@ -1006,6 +1171,8 @@ The summaries of all days added up.
 
 ### `octoprint_PrintJobHistoryExtended.common.PrintJobUtils`
 
+Helpers to locate a print job's file and check whether it can be printed again.
+
 #### Functions
 
 <details>
@@ -1013,23 +1180,27 @@ The summaries of all days added up.
 
 **`isPlaceholderFilePath(filePath)`**
 
-_No docstring._
+Return whether the file path is empty or the placeholder for an unknown file.
 
 **`fileOriginOrLocal(fileOrigin)`**
 
-_No docstring._
+Return the file origin, or local storage when it is not set.
 
 **`isPrinterHosted(fileOrigin)`**
 
-_No docstring._
+Return whether the file lives on the printer rather than in local storage.
 
 **`isPrintJobReprintable(fileManager, fileOrigin, filePathName, fileName, logger=None)`**
 
-_No docstring._
+Check whether a print job's file still exists and can be selected for printing.
+
+**Returns:** A dict with ``isRePrintable``, the full file location and a reason.
 
 </details>
 
 ### `octoprint_PrintJobHistoryExtended.common.PrinterFileSlicerSettings`
+
+Read slicer settings from files stored on the printer, including 3MF archives.
 
 #### Functions
 
@@ -1038,94 +1209,114 @@ _No docstring._
 
 **`resolvePrinterFilePath(fileExists, path)`**
 
-_No docstring._
+Return the existing path of a printer file, trying 3MF suffixes too, or None.
 
 **`selectPlateGcode(memberNames, plate)`**
 
-_No docstring._
+Return the archive member with the G-code of a plate, or the only one, or None.
 
 **`readSlicerSettingsFromStream(stream, plate, slicerSettingsExpressions, logger)`**
 
-_No docstring._
+Return the slicer settings text of a G-code or 3MF stream, or None.
 
 </details>
 
 ### `octoprint_PrintJobHistoryExtended.common.ResetAbleLogFileHandler`
 
+Log file handler for the technical log of a single print.
+
 #### class `ResetAbleLogFileHandler`
 
 Bases: `logging.FileHandler`
+
+File handler that captures one logger's records while logging is started.
 
 <details>
 <summary>Methods (5)</summary>
 
 **`emit(record)`**
 
-_No docstring._
+Write the record if logging is started and it comes from the captured
+logger.
 
 **`startLogging()`**
 
-_No docstring._
+Start capturing records.
 
 **`stopLogging()`**
 
-_No docstring._
+Stop capturing records.
 
 **`resetLog()`**
 
-_No docstring._
+Delete the log file to start the log over.
 
 **`readLogContent()`**
 
-_No docstring._
+Return the content of the log file, or an empty string if there is none.
 
 </details>
 
 ### `octoprint_PrintJobHistoryExtended.common.SettingsKeys`
 
+Keys of the plugin settings and their fixed values.
+
 #### class `SettingsKeys`
+
+Constants for the plugin's settings keys and values.
 
 ### `octoprint_PrintJobHistoryExtended.common.SlicerSettingsParser`
 
+Extract slicer settings from the comments of a G-code file.
+
 #### class `SlicerSettings`
+
+Extracted slicer settings, as text and as key/value dict.
 
 <details>
 <summary>Methods (3)</summary>
 
 **`isKeyAlreadyExtracted(key)`**
 
-_No docstring._
+Return whether a setting key was already extracted.
 
 **`addKeyValueSetting(key, value)`**
 
-_No docstring._
+Store a setting value.
 
 **`addKeyValueSettingsAsText(settingsText)`**
 
-_No docstring._
+Append text to the settings text.
 
 </details>
 
 #### class `SlicerSettingsParser`
+
+Parse slicer settings from the head and tail comments of a G-code file.
 
 <details>
 <summary>Methods (3)</summary>
 
 **`extractSlicerSettings(gcodeFilePath, slicerSettingsExpressions)`**
 
-_No docstring._
+Extract the slicer settings matching the expressions from a G-code file.
 
 **`extractSlicerSettingsFromHandle(fileHandle, slicerSettingsExpressions)`**
 
-_No docstring._
+Extract the slicer settings matching the expressions from an open G-code
+file.
 
 **`nextReversedLine(fileHandle, lastTopFilePosition)`**
 
-_No docstring._
+Read the line before the current position, for reading the file backwards.
+
+**Returns:** The line as bytes; empty at the start or at ``lastTopFilePosition``.
 
 </details>
 
 ### `octoprint_PrintJobHistoryExtended.common.StringUtils`
+
+String, number and duration conversion helpers.
 
 #### Functions
 
@@ -1134,55 +1325,63 @@ _No docstring._
 
 **`multiple_replace(text, adict)`**
 
-_No docstring._
+Replace every key of ``adict`` found in ``text`` with its value in one pass.
 
 **`secondsToText(secs)`**
 
-_No docstring._
+Return a number of seconds as compact text such as ``1d2h3m4s``.
 
 **`durationToSeconds(duration)`**
 
-_No docstring._
+Parse a duration such as ``1d2h3m4s`` into seconds, or None if it does not
+match.
 
 **`formatTimeDelta(tdelta, fmt='{D:02}d {H:02}h {M:02}m {S:02}s', inputtype='timedelta')`**
 
-_No docstring._
+Format a timedelta with the ``{D}``, ``{H}``, ``{M}`` and ``{S}`` fields of
+``fmt``.
+
+Returns an empty string if ``tdelta`` is not a timedelta.
 
 **`compactTimeDeltaFormatter(tdelta, inputtype='timedelta')`**
 
-_No docstring._
+Format a timedelta compactly, leaving out leading zero units.
+
+Returns an empty string if ``tdelta`` is not a timedelta.
 
 **`transformToDateTimeOrNone(dateTimeString)`**
 
-_No docstring._
+Parse ``dd.mm.yyyy`` or ``dd.mm.yyyy HH:MM`` into a datetime, or None if empty.
 
 **`formatFloatSave(pattern, value, defaultString)`**
 
-_No docstring._
+Format a float with ``pattern``; ``defaultString`` for anything else.
 
 **`isEmpty(value)`**
 
-_No docstring._
+Return whether a value is None or only whitespace.
 
 **`isNotEmpty(value)`**
 
-_No docstring._
+Return whether a value has non-whitespace content.
 
 **`transformToFloatOrNone(floatValue)`**
 
-_No docstring._
+Return the value as float, or None if it is empty or not a number.
 
 **`transformToFloatOrZero(floatValue)`**
 
-_No docstring._
+Return the value as float, or 0.0 if it is empty or not a number.
 
 **`transformToIntOrNone(intValue)`**
 
-_No docstring._
+Return the value as int, or None if it is empty or not a number.
 
 **`shortenInTheMiddle(text, maxBytes, noteTemplate='[... {omitted} bytes left out ...]\n')`**
 
-_No docstring._
+Cut a text to at most ``maxBytes`` UTF-8 bytes by leaving out its middle.
+
+The left-out part is replaced by ``noteTemplate`` with the number of bytes.
 
 **`get_formatted_size(num)`**
 
@@ -1212,15 +1411,23 @@ Make sure ``s_or_u`` is a 'str'.
 
 **`printMethodeFromClass(myclass)`**
 
-_No docstring._
+Print the names of the methods of a class (debugging aid).
 
 </details>
 
+### `octoprint_PrintJobHistoryExtended.common`
+
+Shared helpers: CSV import/export, parsing, formatting and settings keys.
+
 ### `octoprint_PrintJobHistoryExtended.models.BaseModel`
+
+Base class of the plugin's database models.
 
 #### class `BaseModel`
 
 Bases: `Model`
+
+Base model with an auto id and a creation time; tables get the ``pjh_`` prefix.
 
 #### Functions
 
@@ -1229,15 +1436,19 @@ Bases: `Model`
 
 **`make_table_name(model_class)`**
 
-_No docstring._
+Return the table name of a model: ``pjh_`` plus the lower-case class name.
 
 </details>
 
 ### `octoprint_PrintJobHistoryExtended.models.CostModel`
 
+Database model of the costs of a print job.
+
 #### class `CostModel`
 
 Bases: `BaseModel`
+
+Costs of a print job: filament, electricity, printer wear and other costs.
 
 #### Functions
 
@@ -1257,3403 +1468,146 @@ zero.
 
 ### `octoprint_PrintJobHistoryExtended.models.FilamentModel`
 
+Database model of the filament use of a print job.
+
 #### class `FilamentModel`
 
 Bases: `BaseModel`
 
+Filament used by one tool of a print job, or the total (tool id ``total``).
+
 ### `octoprint_PrintJobHistoryExtended.models.PluginMetaDataModel`
+
+Database model of the plugin's metadata, such as the schema version.
 
 #### class `PluginMetaDataModel`
 
 Bases: `BaseModel`
 
+A key/value pair of plugin metadata, such as plugin and schema version.
+
 ### `octoprint_PrintJobHistoryExtended.models.PrintJobModel`
+
+Database model of a print job.
 
 #### class `PrintJobModel`
 
 Bases: `BaseModel`
+
+A print job: file, user, times, status, notes, snapshot and settings.
+
+Filament, costs and temperatures are separate models linked to it.
 
 <details>
 <summary>Methods (7)</summary>
 
 **`getCosts()`**
 
-_No docstring._
+Return the cost model, loading it from the database if needed.
 
 **`setCosts(costModel)`**
 
-_No docstring._
+Link a cost model to this print job.
 
 **`addFilamentModel(filamentModel)`**
 
-_No docstring._
+Link a filament model to this print job, keyed by its tool id.
 
 **`getFilamentModels(withoutTotal=False)`**
 
-_No docstring._
+Return the filament models; with ``withoutTotal`` without the total.
 
 **`getFilamentModelByToolId(toolId)`**
 
-_No docstring._
+Return the filament model of a tool id, or None.
 
 **`addTemperatureModel(temperatureModel)`**
 
-_No docstring._
+Link a temperature model to this print job.
 
 **`getTemperatureModels()`**
 
-_No docstring._
+Return the temperature models, loaded once from the database.
 
 </details>
 
 ### `octoprint_PrintJobHistoryExtended.models.PrintJobSpoolMapModel`
 
+Database model linking print jobs to SpoolManager spools.
+
 #### class `PrintJobSpoolMapModel`
 
 Bases: `BaseModel`
 
+Link of a print job to a SpoolManager spool it used.
+
 ### `octoprint_PrintJobHistoryExtended.models.TemperatureModel`
+
+Database model of the temperatures of a print job.
 
 #### class `TemperatureModel`
 
 Bases: `BaseModel`
 
+Print temperature of one sensor of a print job (the target held longest).
+
+### `octoprint_PrintJobHistoryExtended.models`
+
+Peewee database models of the plugin.
+
 ### `octoprint_PrintJobHistoryExtended.services.PrintJobService`
 
+Create, save and load print jobs.
+
 #### class `PrintJobService`
+
+Create, save and load print jobs through the database manager.
 
 <details>
 <summary>Methods (3)</summary>
 
 **`createWithDefaults()`**
 
-_No docstring._
+Return a new print job with an empty total filament model.
 
 **`savePrintJob(printJobModel)`**
 
-_No docstring._
+Insert a new print job or update an existing one.
 
 **`loadPrintJob(databaseId)`**
 
-_No docstring._
+Return a print job by id, or None.
 
 </details>
 
 ### `octoprint_PrintJobHistoryExtended.services.SlicerSettingsService`
 
+Compare the slicer settings of print jobs.
+
 #### class `SlicerSettingsService`
+
+Compare the slicer settings of several print jobs and mark the differences.
 
 <details>
 <summary>Methods (3)</summary>
 
 **`compareSlicerSettings(slicerSettingsJobList, slicerSettingsExpressions)`**
 
-_No docstring._
+Compare the slicer settings of the given jobs, limited to the expressions.
 
 **`parseKeyValues(jobSettings, allKeys)`**
 
-_No docstring._
+Parse ``key = value`` lines of a job's settings and collect all keys.
 
 **`markDiff(allKeys, slicerSettingsJobList)`**
 
-_No docstring._
+Build the compare result: every key with the values per job and a diff flag.
 
 </details>
 
-### `octoprint_PrintJobHistoryExtended.test.conftest`
+### `octoprint_PrintJobHistoryExtended.services`
 
-A real plugin instance on a throw-away database, for tests of the API and the
-plugin.
-
-#### class `FakeSettings`
-
-Dict-backed stand-in for OctoPrint's plugin settings, nested paths included.
-
-<details>
-<summary>Methods (9)</summary>
-
-**`get(path, *args, **kwargs)`**
-
-_No docstring._
-
-**`set(path, value, *args, **kwargs)`**
-
-_No docstring._
-
-**`get_boolean(path, *args, **kwargs)`**
-
-_No docstring._
-
-**`get_int(path, *args, **kwargs)`**
-
-_No docstring._
-
-**`set_boolean(path, value, *args, **kwargs)`**
-
-_No docstring._
-
-**`remove(path, *args, **kwargs)`**
-
-_No docstring._
-
-**`save(*args, **kwargs)`**
-
-_No docstring._
-
-**`global_get(path, *args, **kwargs)`**
-
-_No docstring._
-
-**`getBaseFolder(name, *args, **kwargs)`**
-
-_No docstring._
-
-</details>
-
-#### Functions
-
-<details>
-<summary>Functions (6)</summary>
-
-**`plugin(tmp_path)`**
-
-_No docstring._
-
-**`request_context()`**
-
-Run route handlers inside a Flask request built from method, path, query and
-json.
-
-**`route(handler)`**
-
-The handler without its permission decorators.
-
-**`response_json(response)`**
-
-_No docstring._
-
-**`store_job(plugin)`**
-
-Store a print job in the plugin's database; returns its id.
-
-**`store_print_job(plugin, fileName='Benchy.gcode', start='12.03.2024 14:45', end='12.03.2024 16:15', status='success', tools=('tool0',), temperatures=(('bed', 60.0),))`**
-
-Persist a print job with a total and per-tool filament entry; returns its id.
-
-</details>
-
-### `octoprint_PrintJobHistoryExtended.test.test_ApiDatabaseRoutes`
-
-Database, export/import and report routes of the API, against a real plugin.
-
-#### class `RecordingThread`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`start()`**
-
-_No docstring._
-
-</details>
-
-#### Functions
-
-<details>
-<summary>Functions (31)</summary>
-
-**`call(plugin, handler, *args)`**
-
-_No docstring._
-
-**`body(response)`**
-
-_No docstring._
-
-**`text(response)`**
-
-_No docstring._
-
-**`status(response)`**
-
-_No docstring._
-
-**`sent(plugin)`**
-
-_No docstring._
-
-**`allowed()`**
-
-_No docstring._
-
-**`test_routes_refuse_without_permission(plugin, request_context, allowed, handler, args)`**
-
-_No docstring._
-
-**`test_connection_test_reports_errors(plugin, request_context, allowed)`**
-
-_No docstring._
-
-**`test_connection_test_reports_the_metadata(plugin, request_context, allowed)`**
-
-_No docstring._
-
-**`test_local_metadata_and_scheme_upgrade(plugin, request_context, allowed, store_job)`**
-
-_No docstring._
-
-**`test_copy_to_external_database(plugin, request_context, allowed)`**
-
-_No docstring._
-
-**`test_backup_and_download_it(plugin, request_context, allowed, store_job)`**
-
-_No docstring._
-
-**`test_mysql_dump_export(plugin, request_context, allowed)`**
-
-_No docstring._
-
-**`test_known_instances(plugin, request_context, allowed, store_job)`**
-
-_No docstring._
-
-**`test_csv_export_variants(plugin, request_context, allowed, store_job)`**
-
-_No docstring._
-
-**`test_legacy_print_history_export(plugin, request_context, allowed)`**
-
-_No docstring._
-
-**`test_sample_csv(plugin, request_context, allowed)`**
-
-_No docstring._
-
-**`test_csv_upload_starts_the_import(plugin, request_context, allowed, tmp_path)`**
-
-_No docstring._
-
-**`export_csv(plugin, path)`**
-
-_No docstring._
-
-**`run_import(plugin, path, mode)`**
-
-_No docstring._
-
-**`test_csv_round_trip_import(plugin, store_job, tmp_path, mode, expected_jobs, wording)`**
-
-_No docstring._
-
-**`test_csv_import_without_rows(plugin, store_job, tmp_path)`**
-
-_No docstring._
-
-**`test_csv_import_stops_on_parse_errors(plugin, tmp_path)`**
-
-_No docstring._
-
-**`test_single_report(plugin, request_context, allowed, store_job)`**
-
-_No docstring._
-
-**`test_multi_report(plugin, request_context, allowed, store_job)`**
-
-_No docstring._
-
-**`test_custom_report_template(plugin, request_context, allowed, tmp_path, reportType, key)`**
-
-_No docstring._
-
-**`test_report_template_upload_failure(plugin, request_context, allowed, tmp_path)`**
-
-_No docstring._
-
-**`test_report_template_without_upload(plugin, request_context, allowed)`**
-
-_No docstring._
-
-**`test_missing_custom_template_falls_back_to_a_hint(plugin, request_context, allowed)`**
-
-_No docstring._
-
-**`test_statistic_without_jobs(plugin)`**
-
-_No docstring._
-
-**`test_statistic_counts_a_job_without_duration_as_zero(plugin, store_job)`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_PrintJobHistoryExtended.test.test_ApiPrintJobRoutes`
-
-Print job routes of the API, run against a real plugin and database.
-
-#### Functions
-
-<details>
-<summary>Functions (33)</summary>
-
-**`call(plugin, handler, *args)`**
-
-_No docstring._
-
-**`body(response)`**
-
-_No docstring._
-
-**`status(response)`**
-
-_No docstring._
-
-**`sent(plugin)`**
-
-_No docstring._
-
-**`allowed()`**
-
-_No docstring._
-
-**`deny_everything(permissions)`**
-
-_No docstring._
-
-**`test_routes_refuse_without_permission(plugin, request_context, allowed, handler, args, method)`**
-
-_No docstring._
-
-**`test_viewers_with_only_a_write_permission_may_read(plugin, request_context, allowed)`**
-
-_No docstring._
-
-**`test_confirm_dialogs_and_dependency_check(plugin, request_context, allowed)`**
-
-_No docstring._
-
-**`test_query_returns_the_page_and_the_total(plugin, request_context, allowed, store_job)`**
-
-_No docstring._
-
-**`test_statistic_by_query(plugin, request_context, allowed, store_job)`**
-
-_No docstring._
-
-**`test_compare_slicer_settings(plugin, request_context, allowed, store_job)`**
-
-_No docstring._
-
-**`test_compare_without_selection_returns_nothing(plugin, request_context, allowed)`**
-
-_No docstring._
-
-**`test_print_calendar(plugin, request_context, allowed, store_job)`**
-
-_No docstring._
-
-**`test_print_calendar_rejects_bad_ranges(plugin, request_context, allowed, query)`**
-
-_No docstring._
-
-**`test_load_single_job(plugin, request_context, allowed, store_job)`**
-
-_No docstring._
-
-**`test_reprintable_answers(plugin, request_context, allowed, store_job)`**
-
-_No docstring._
-
-**`test_select_job_for_printing(plugin, request_context, allowed, store_job)`**
-
-_No docstring._
-
-**`test_select_job_failures(plugin, request_context, allowed, store_job, resolution, reason, code)`**
-
-_No docstring._
-
-**`test_select_job_when_the_printer_refuses(plugin, request_context, allowed, store_job)`**
-
-_No docstring._
-
-**`test_select_deleted_job(plugin, request_context, allowed)`**
-
-_No docstring._
-
-**`test_delete_one_and_several_jobs(plugin, request_context, allowed, store_job)`**
-
-_No docstring._
-
-**`edit(**values)`**
-
-_No docstring._
-
-**`test_store_new_job(plugin, request_context, allowed)`**
-
-_No docstring._
-
-**`test_update_job_renames_the_snapshot_with_the_start_time(plugin, request_context, allowed, store_job)`**
-
-_No docstring._
-
-**`test_update_job_reports_a_failed_snapshot_rename(plugin, request_context, allowed, store_job)`**
-
-_No docstring._
-
-**`test_force_close_edit_dialog(plugin, request_context, allowed)`**
-
-_No docstring._
-
-**`test_snapshot_routes(plugin, request_context, allowed, tmp_path)`**
-
-_No docstring._
-
-**`test_snapshot_upload_cannot_leave_the_snapshot_folder(plugin, request_context, allowed, tmp_path)`**
-
-_No docstring._
-
-**`test_snapshot_upload_ignores_paths_outside_the_temp_folder(plugin, request_context, allowed)`**
-
-_No docstring._
-
-**`test_download_and_recreate_the_database(plugin, request_context, allowed, store_job)`**
-
-_No docstring._
-
-**`test_no_download_from_an_external_database(plugin, request_context, allowed)`**
-
-_No docstring._
-
-**`test_unknown_routes_are_not_reached(plugin)`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_PrintJobHistoryExtended.test.test_CSVCostColumns`
-
-Tests for the cost columns of the CSV export and import.
-
-#### class `FakePrintJob`
-
-<details>
-<summary>Methods (2)</summary>
-
-**`getCosts()`**
-
-_No docstring._
-
-**`setCosts(costs)`**
-
-_No docstring._
-
-</details>
-
-#### class `CostColumnsTest`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (2)</summary>
-
-**`test_sparePartsColumnSitsBeforeOtherCost()`**
-
-_No docstring._
-
-**`test_sparePartsCostIsExportedAndImported()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_PrintJobHistoryExtended.test.test_CSVTemperatureFormat`
-
-Tests for reading the temperature column of a CSV import.
-
-#### class `FakePrintJob`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`addTemperatureModel(model)`**
-
-_No docstring._
-
-</details>
-
-#### class `TemperatureCSVFormatTest`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (9)</summary>
-
-**`test_moduleCompilesWithoutSyntaxWarnings()`**
-
-_No docstring._
-
-**`test_bedAndToolTemperatureAreRead()`**
-
-_No docstring._
-
-**`read(value)`**
-
-_No docstring._
-
-**`test_bedOnlyAsExportedIsRead()`**
-
-_No docstring._
-
-**`test_everySensorInAnyOrderIsRead()`**
-
-_No docstring._
-
-**`test_unknownTemperatureIsKept()`**
-
-_No docstring._
-
-**`test_oneBrokenPairRejectsTheWholeValue()`**
-
-_No docstring._
-
-**`test_exportedTemperaturesReadBack()`**
-
-_No docstring._
-
-**`test_otherFormatIsReported()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_PrintJobHistoryExtended.test.test_CameraSettingsMigration`
-
-Tests for collapsing the old camera switches into the one image source setting.
-
-The plugin class cannot be instantiated without a running OctoPrint, so the migration is
-exercised on an instance created without __init__ that provides only what it touches.
-
-#### class `FakeSettings`
-
-Stored values plus the defaults of the current release, like OctoPrint's.
-
-<details>
-<summary>Methods (3)</summary>
-
-**`get(path)`**
-
-_No docstring._
-
-**`set(path, value)`**
-
-_No docstring._
-
-**`remove(path)`**
-
-_No docstring._
-
-</details>
-
-#### class `TranslateCameraSettingsTest`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (10)</summary>
-
-**`test_settingsWithoutOldCameraKeysComeBackUntouched()`**
-
-_No docstring._
-
-**`test_untouchedSwitchesCountWithTheirOldDefaults()`**
-
-_No docstring._
-
-**`test_onlyTheThumbnailSwitchedOn()`**
-
-_No docstring._
-
-**`test_onlyTheCameraSwitchedOn()`**
-
-_No docstring._
-
-**`test_everythingSwitchedOff()`**
-
-_No docstring._
-
-**`test_hookUsersKeepTheirM118Switch()`**
-
-_No docstring._
-
-**`test_deprecatedGcodeTriggerBecomesTheCamera()`**
-
-_No docstring._
-
-**`test_handEditedStringsAreNotTruthy()`**
-
-_No docstring._
-
-**`test_anImageSourceAlreadyPresentWins()`**
-
-_No docstring._
-
-**`test_otherSettingsAndTheInputSurvive()`**
-
-_No docstring._
-
-</details>
-
-#### class `SettingsMigrationTest`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (5)</summary>
-
-**`test_storedCameraSwitchesAreReplacedByTheImageSource()`**
-
-_No docstring._
-
-**`test_installWithoutOldCameraSwitchesKeepsTheDefault()`**
-
-_No docstring._
-
-**`test_storedM118SwitchIsKept()`**
-
-_No docstring._
-
-**`test_m118WithThePreferredThumbnailStaysWithTheThumbnail()`**
-
-_No docstring._
-
-**`test_alreadyMigratedSettingsAreLeftAlone()`**
-
-_No docstring._
-
-</details>
-
-#### Functions
-
-<details>
-<summary>Functions (1)</summary>
-
-**`createPlugin(stored=None)`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_PrintJobHistoryExtended.test.test_DatabaseManager`
-
-#### class `TestDatabase`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (11)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`tearDown()`**
-
-_No docstring._
-
-**`init_database()`**
-
-_No docstring._
-
-**`test_queryJobs()`**
-
-_No docstring._
-
-**`test_statistics()`**
-
-_No docstring._
-
-**`test_loadSelected()`**
-
-_No docstring._
-
-**`test_compareJobSettings()`**
-
-_No docstring._
-
-**`test_deletePrintJob()`**
-
-_No docstring._
-
-**`test_csvExportPrinjob()`**
-
-_No docstring._
-
-**`test_costsAreStoredWithTheJob()`**
-
-_No docstring._
-
-**`test_loadPrintJobWithAssociations()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_PrintJobHistoryExtended.test.test_LegacyMigration`
-
-Tests for adopting the data of a previous "PrintJobHistory" install.
-
-The plugin class cannot be instantiated without a running OctoPrint, so the migration
-methods are exercised on a stand-in that provides only what they touch: a data folder, a
-settings namespace and a logger.
-
-#### class `FakeSettings`
-
-<details>
-<summary>Methods (5)</summary>
-
-**`getBaseFolder(name)`**
-
-_No docstring._
-
-**`global_get(path)`**
-
-_No docstring._
-
-**`get(path)`**
-
-_No docstring._
-
-**`set(path, value)`**
-
-_No docstring._
-
-**`save()`**
-
-_No docstring._
-
-</details>
-
-#### class `FakeLogger`
-
-<details>
-<summary>Methods (4)</summary>
-
-**`info(*a, **k)`**
-
-_No docstring._
-
-**`warning(*a, **k)`**
-
-_No docstring._
-
-**`error(*a, **k)`**
-
-_No docstring._
-
-**`exception(*a, **k)`**
-
-_No docstring._
-
-</details>
-
-#### class `LegacyMigrationTest`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (32)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`tearDown()`**
-
-_No docstring._
-
-**`legacyDatabase(jobCount=3)`**
-
-_No docstring._
-
-**`test_nothingToMigrateWhenNoLegacyFolder()`**
-
-_No docstring._
-
-**`test_availableWhenLegacyDatabaseExists()`**
-
-_No docstring._
-
-**`test_availableWhenOnlyLegacySettingsExist()`**
-
-_No docstring._
-
-**`test_migrationCopiesDatabaseUnderNewName()`**
-
-_No docstring._
-
-**`test_migrationCopiesSnapshotFolder()`**
-
-_No docstring._
-
-**`test_fileNamesRestrictsWhatIsCopied()`**
-
-_No docstring._
-
-**`test_refusesToReplaceDatabaseThatHoldsJobs()`**
-
-_No docstring._
-
-**`test_emptyOwnDatabaseIsNotAConflict()`**
-
-The plugin creates an empty database on first start - that must not warn.
-
-**`test_overwriteExistingProceedsAndKeepsReplacedFile()`**
-
-_No docstring._
-
-**`test_settingsAreMigratedButPathKeysAreNot()`**
-
-_No docstring._
-
-**`test_applyLegacySettingsOnlyWritesSelectedKeys()`**
-
-_No docstring._
-
-**`test_oldCameraSwitchesArriveAsImageSource()`**
-
-_No docstring._
-
-**`test_comparisonOffersTheImageSourceInsteadOfTheOldCameraSwitches()`**
-
-_No docstring._
-
-**`test_applyingTheTranslatedImageSource()`**
-
-_No docstring._
-
-**`test_settingsVersionOfThePreviousInstallIsNotCopied()`**
-
-_No docstring._
-
-**`test_undoRestoresReplacedDatabase()`**
-
-_No docstring._
-
-**`test_undoRemovesSettingsThatHadNoValueBefore()`**
-
-_No docstring._
-
-**`test_undoWithoutRecordFails()`**
-
-_No docstring._
-
-**`test_bannerRetiresAfterMigrationAndReturnsAfterUndo()`**
-
-_No docstring._
-
-**`test_secondMigrationIsRefusedAfterTheFirstOne()`**
-
-Without this the second run copies over the already migrated database. The
-conflict guard below cannot catch it: the plugin holds its database open until it
-restarts, so the freshly copied jobs are not visible to it yet.
-
-**`test_undoLiftsTheAlreadyMigratedBlock()`**
-
-After an undo the "already migrated" block is gone. What may still stand in the
-way is the ordinary conflict guard - if the undo left a database holding jobs
-behind, replacing it stays the user's decision.
-
-**`test_undoingOnlyTheDataUnblocksMigrationEvenWithMigratedSettings()`**
-
-Undoing the data while keeping the migrated settings is a legitimate state. The
-remaining settings record must not keep the migration barred.
-
-**`test_migrationIsPossibleAgainAfterUndoIntoEmptyInstall()`**
-
-The undo put the previous (empty) database back, so a rerun just works.
-
-**`test_migrationAsksForRestartAndStartupClearsIt()`**
-
-_No docstring._
-
-**`test_settingsOnlyMigrationDoesNotAskForRestart()`**
-
-Settings are read live - only a swapped database file needs the restart.
-
-**`test_undoAsksForRestartToo()`**
-
-_No docstring._
-
-**`test_previewReportsJobCountAndSchemeWithoutTouchingTheFile()`**
-
-_No docstring._
-
-**`test_previewOfUnreadableFileIsNotAnError()`**
-
-_No docstring._
-
-**`test_databaseAndSnapshotsArePreselectedBackupsAreNot()`**
-
-_No docstring._
-
-</details>
-
-#### Functions
-
-<details>
-<summary>Functions (1)</summary>
-
-**`createDatabase(path, jobCount)`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_PrintJobHistoryExtended.test.test_MaintenanceReport`
-
-Tests for keeping MaintenanceManagerProPlus's maintenance report with the print job.
-
-The plugin class cannot be instantiated without a running OctoPrint, so the methods are
-exercised on an instance created without __init__ that provides only what they touch.
-
-#### class `MaintenanceReportTestCase`
-
-Bases: `DatabaseTestCase`
-
-<details>
-<summary>Methods (4)</summary>
-
-**`test_reportIsStoredWithTheWaitingJob()`**
-
-_No docstring._
-
-**`test_reportForAnotherFileIsIgnored()`**
-
-_No docstring._
-
-**`test_reportWithoutWaitingJobIsIgnored()`**
-
-_No docstring._
-
-**`test_unsupportedOrMissingReportIsIgnored()`**
-
-_No docstring._
-
-</details>
-
-#### class `SparePartsCostTestCase`
-
-Bases: `DatabaseTestCase`
-
-<details>
-<summary>Methods (5)</summary>
-
-**`reportWithCost(partsCost)`**
-
-_No docstring._
-
-**`test_partsCostBecomesTheSparePartsCostAndCountsInTheTotal()`**
-
-_No docstring._
-
-**`test_aJobWithoutCostsGetsThem()`**
-
-_No docstring._
-
-**`test_aReportWithoutPartsCostLeavesTheCosts()`**
-
-_No docstring._
-
-**`test_aRecalculationKeepsSparePartsAndOtherCostInTheTotal()`**
-
-_No docstring._
-
-</details>
-
-#### class `UpgradeFrom11To12TestCase`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (5)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`tearDown()`**
-
-_No docstring._
-
-**`columnNames()`**
-
-_No docstring._
-
-**`test_addsTheColumnAndTheVersion()`**
-
-_No docstring._
-
-**`test_aSecondRunChangesNothing()`**
-
-_No docstring._
-
-</details>
-
-#### class `UpgradeFrom10To11TestCase`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (5)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`tearDown()`**
-
-_No docstring._
-
-**`columnNames()`**
-
-_No docstring._
-
-**`test_addsTheColumnAndTheVersion()`**
-
-_No docstring._
-
-**`test_aSecondRunChangesNothing()`**
-
-_No docstring._
-
-</details>
-
-#### Functions
-
-<details>
-<summary>Functions (1)</summary>
-
-**`maintenanceReport(path='cover.gcode', apiVersion=1)`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_PrintJobHistoryExtended.test.test_NoteSanitizer`
-
-Tests for cleaning the note HTML of a print job: only the editor's formatting is stored
-and sent to the browser - never a script, an event handler or a javascript: link.
-
-#### class `TestSanitizeNoteHtml`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (5)</summary>
-
-**`test_the_editor_formatting_is_kept()`**
-
-_No docstring._
-
-**`test_scripts_handlers_and_other_tags_go()`**
-
-_No docstring._
-
-**`test_unsafe_links_become_text()`**
-
-_No docstring._
-
-**`test_links_get_a_scheme()`**
-
-_No docstring._
-
-**`test_empty_values()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestNoteHtmlOnTheWay`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`test_saving_cleans_the_note()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_PrintJobHistoryExtended.test.test_PendingPrintJobDialog`
-
-Tests for the print job whose edit dialog is still to be shown after a print.
-
-Its id used to live in config.yaml, written after every print and cleared again through
-the settings API when the dialog was closed. Each write changed OctoPrint's config hash,
-so open browsers asked for a page reload on their next reconnect (OllisGit #200).
-
-#### class `FakeSettings`
-
-Just enough of OctoPrint's PluginSettings: a flat dict with get/remove.
-
-<details>
-<summary>Methods (2)</summary>
-
-**`get(path)`**
-
-_No docstring._
-
-**`remove(path)`**
-
-_No docstring._
-
-</details>
-
-#### class `TempFolderTestCase`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (2)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`tearDown()`**
-
-_No docstring._
-
-</details>
-
-#### class `StoreTestCase`
-
-Bases: `TempFolderTestCase`
-
-<details>
-<summary>Methods (4)</summary>
-
-**`test_emptyStoreHasNoJob()`**
-
-_No docstring._
-
-**`test_setGetClear()`**
-
-_No docstring._
-
-**`test_clearWithoutFileIsFine()`**
-
-_No docstring._
-
-**`test_brokenFileReadsAsNoJob()`**
-
-_No docstring._
-
-</details>
-
-#### class `LegacySettingTestCase`
-
-Bases: `TempFolderTestCase`
-
-<details>
-<summary>Methods (2)</summary>
-
-**`test_idFromConfigYamlIsMovedToTheStore()`**
-
-_No docstring._
-
-**`test_emptyLegacyValueLeavesTheStoreAlone()`**
-
-_No docstring._
-
-</details>
-
-#### class `DialogModeTestCase`
-
-Bases: `TempFolderTestCase`
-
-<details>
-<summary>Methods (3)</summary>
-
-**`itemFor(mode, status)`**
-
-_No docstring._
-
-**`test_modes()`**
-
-_No docstring._
-
-**`test_deletedJobIsNotShown()`**
-
-_No docstring._
-
-</details>
-
-#### class `SettingsDefaultsTestCase`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`test_pendingIdIsNoLongerASetting()`**
-
-_No docstring._
-
-</details>
-
-#### Functions
-
-<details>
-<summary>Functions (1)</summary>
-
-**`createPlugin(dataFolder, settingsValues=None)`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_PrintJobHistoryExtended.test.test_Permissions`
-
-Tests for the plugin's access permissions.
-
-The plugin used to declare only EDIT_JOB and DELETE_JOB, so an admin had no way to grant
-read-only access to the history (OllisGit #220) while, the other way round, every read
-route was reachable by any logged-in account regardless of group. A VIEW permission plus
-an explicit check on every route closes both halves, and these tests pin the parts of that
-which are easy to undo by accident.
-
-#### class `TestPermissionDeclarations`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (7)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`test_declares_view_edit_and_delete()`**
-
-_No docstring._
-
-**`test_view_is_granted_to_admins_and_users_by_default()`**
-
-_No docstring._
-
-**`test_view_declares_exactly_one_role()`**
-
-Do not add a second role to VIEW.
-
-OctoPrint satisfies a permission only for an identity carrying *every* need it
-declares, so two roles are ANDed, not ORed - verified against the running
-instance, where a VIEW of [view_job, print_operator] was allowed for neither a
-view_job holder nor a print_operator holder. The same reason rules out expressing
-"EDIT_JOB implies VIEW" through roles or through a "permissions" key, which only
-widens EDIT_JOB's own need set. Read access for a write-permission holder is
-handled in the API instead, by _canViewHistory.
-
-**`test_write_permissions_do_not_try_to_imply_view()`**
-
-_No docstring._
-
-**`test_view_is_not_dangerous()`**
-
-Do not mark VIEW dangerous.
-
-OctoPrint filters dangerous permissions out when they are added to the guests
-group, so the flag would make read-only sharing ungrantable - the very thing the
-permission was added for (OllisGit #220).
-
-**`test_every_permission_has_a_name_and_description()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestRouteGuards`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (5)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`test_no_route_is_unguarded()`**
-
-_No docstring._
-
-**`test_every_route_is_guarded_as_expected()`**
-
-_No docstring._
-
-**`test_read_routes_accept_view_or_a_write_permission()`**
-
-A holder of EDIT_JOB or DELETE_JOB must keep read access.
-
-There is no implication between OctoPrint permissions, so an admin who grants only
-a write permission - or takes VIEW off a group that has EDIT_JOB - would otherwise
-lock that user out of the very table they are allowed to edit.
-
-**`test_the_read_routes_that_were_open_are_closed()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestFrontendGating`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (5)</summary>
-
-**`test_tab_config_carries_no_data_bind()`**
-
-The tab config must not gate the tab.
-
-OctoPrint merges a tab config's data_bind into the same data-bind attribute as
-allowBindings on the tab's outer div, and that pair governs whether knockout
-descends into the subtree. A "visible" binding there left the dialogs - which sit
-in that subtree - entirely unbound: every permission binding and every click
-handler inside them stopped working, with no error, so a read-only user saw a Save
-button and could not close the dialog. The gating lives in the tab template
-instead.
-
-**`test_tab_div_gates_itself_on_a_read_permission()`**
-
-_No docstring._
-
-**`test_tab_template_gates_its_read_only_controls()`**
-
-_No docstring._
-
-**`test_templates_never_reach_into_webcam_settings_directly()`**
-
-Go through the dialog's accessors, not through webCamSettings itself.
-
-OctoPrint withholds the webcam settings from a user without SETTINGS, so the
-object is null for them and a binding like webCamSettings.streamUrl throws while
-knockout is walking the dialog. Knockout then silently abandons the rest of that
-subtree: the modal footer stopped being bound altogether, so a read-only user saw
-a Save button that should have been hidden and a Close button that did nothing.
-
-**`test_select_for_printing_is_gated_on_edit()`**
-
-The button 403ed for a user without EDIT_JOB because nothing hid it.
-
-</details>
-
-#### Functions
-
-<details>
-<summary>Functions (3)</summary>
-
-**`collectRoutePermissions()`**
-
-Route rule -&gt; the permissions its view function checks.
-
-Read off the syntax tree rather than by importing: the API class cannot be
-instantiated without a running OctoPrint. The flip side is that this proves a check is
-*written* in the view, not that it runs before the side effect - read the diff for
-that.
-
-**`createPlugin()`**
-
-_No docstring._
-
-**`readTemplate(fileName)`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_PrintJobHistoryExtended.test.test_PluginDependencyVersions`
-
-Tests for the third-party plugin version floors in SettingsKeys.
-
-The SpoolManagerExtended floor is the interesting one: the job-usage API this plugin
-relies on only exists from SpoolManagerExtended 2.0.0 onwards, and that line has been
-shipping as alpha and dev builds throughout. The floor therefore has to let every
-2.0.0 prerelease through while still keeping the 1.x series out - a bare "2.0.0" would
-reject them all, because a prerelease sorts BELOW its own final release.
-
-The plugin class cannot be instantiated without a running OctoPrint, so the version
-comparison is exercised on an instance created without __init__.
-
-#### class `TestPluginDependencyVersions`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (5)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`test_spoolmanager_floor_accepts_every_2_0_0_build()`**
-
-_No docstring._
-
-**`test_spoolmanager_floor_rejects_the_1_x_series()`**
-
-_No docstring._
-
-**`test_spoolmanager_is_advertised_as_a_plain_release()`**
-
-_No docstring._
-
-**`test_every_declared_floor_is_comparable()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_PrintJobHistoryExtended.test.test_PrintCalendar`
-
-The print calendar: day aggregation, the database query and the two routes.
-
-#### class `TestPrintCalendarFunctions`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (7)</summary>
-
-**`test_a_day_is_read_from_yyyy_mm_dd_only()`**
-
-_No docstring._
-
-**`test_the_range_runs_from_midnight_to_the_midnight_after_the_last_day()`**
-
-_No docstring._
-
-**`test_the_span_is_checked()`**
-
-_No docstring._
-
-**`test_unknown_states_count_as_failed_like_in_the_table()`**
-
-_No docstring._
-
-**`test_a_job_entry_carries_only_what_the_calendar_shows()`**
-
-_No docstring._
-
-**`test_days_add_up_their_prints_and_the_totals_add_up_the_days()`**
-
-_No docstring._
-
-**`test_no_prints_make_empty_totals()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestPrintCalendarDatabase`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (8)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`tearDown()`**
-
-_No docstring._
-
-**`insert(start, instanceName='K9', status='success', weights=None)`**
-
-_No docstring._
-
-**`load(startDay, endDay, instanceName='all')`**
-
-_No docstring._
-
-**`test_both_midnights_belong_to_their_own_day()`**
-
-_No docstring._
-
-**`test_the_instance_filter_applies_and_all_shows_every_instance()`**
-
-_No docstring._
-
-**`test_the_filament_of_a_job_is_counted_once()`**
-
-_No docstring._
-
-**`test_the_job_table_date_filter_includes_midnight_too()`**
-
-_No docstring._
-
-</details>
-
-#### class `FakeDatabaseManager`
-
-<details>
-<summary>Methods (2)</summary>
-
-**`loadCalendarJobs(startDay, endDay, instanceName)`**
-
-_No docstring._
-
-**`loadSelectedPrintJobs(databaseIds)`**
-
-_No docstring._
-
-</details>
-
-#### class `TestPrintCalendarRoutes`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (7)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`calendar(query)`**
-
-_No docstring._
-
-**`test_the_month_view_gets_jobs_days_and_totals()`**
-
-_No docstring._
-
-**`test_the_year_view_gets_the_days_without_jobs()`**
-
-_No docstring._
-
-**`test_bad_requests_are_refused()`**
-
-_No docstring._
-
-**`test_reading_needs_the_view_permission()`**
-
-_No docstring._
-
-**`test_a_missing_job_is_not_found()`**
-
-_No docstring._
-
-</details>
-
-#### Functions
-
-<details>
-<summary>Functions (1)</summary>
-
-**`job(databaseId, start, status='success', duration=600, instanceName='K9')`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_PrintJobHistoryExtended.test.test_PrintJobEnd`
-
-Tests for the end of a print job when the end event is incomplete, and for saving a job
-the capture could not complete.
-
-K9 (Marlin), 2026-10-03: an emergency stop during a pause made OctoPrint 2.0.0rc5 fire
-PrintFailed with the payload of the Disconnected event ({"connector": "serial"}). The
-capture failed on payload["path"], stored the job without any filament row, and the job
-could then not be saved in the dialog either.
-
-#### class `EndPayloadTestCase`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (5)</summary>
-
-**`test_disconnectPayloadIsCompletedFromTheStart()`**
-
-_No docstring._
-
-**`test_completePayloadIsLeftAsItIs()`**
-
-_No docstring._
-
-**`test_endIsCapturedWithTheCompletedPayloadAndClosesTheJob()`**
-
-_No docstring._
-
-**`test_jobIsClosedEvenWhenTheCaptureFails()`**
-
-_No docstring._
-
-**`test_endWithoutRunningJobCapturesNothing()`**
-
-_No docstring._
-
-</details>
-
-#### class `PauseTestCase`
-
-Bases: `unittest.TestCase`
-
-A paused print: the duration and the printer cost leave the pause out.
-
-<details>
-<summary>Methods (19)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`changeState(stateId, secondsLater=0)`**
-
-_No docstring._
-
-**`captureAfter(seconds)`**
-
-Ends the print this many seconds after its start.
-
-**`test_withoutAPauseTheDurationIsStartToEnd()`**
-
-_No docstring._
-
-**`test_everyPauseIsLeftOut()`**
-
-_No docstring._
-
-**`test_theTimeToCancelIsLeftOut()`**
-
-_No docstring._
-
-**`test_aCancelDuringAPauseLeavesBothOut()`**
-
-_No docstring._
-
-**`test_aCancelThatFailsCountsOn()`**
-
-_No docstring._
-
-**`test_aJobEndingWhilePausedLeavesTheOpenPauseOut()`**
-
-_No docstring._
-
-**`test_costsUseThePrintTimeAndTheWholeWindow()`**
-
-_No docstring._
-
-**`test_jobWithoutDurationFallsBackToStartAndEnd()`**
-
-_No docstring._
-
-**`test_aStartWhilePausedIsTheResumeOfTheJob()`**
-
-_No docstring._
-
-**`test_everyEventTwiceKeepsTheJob()`**
-
-_No docstring._
-
-**`test_aPrintStartedAtThePrinterTakesItsFileWhenItGoesOn()`**
-
-_No docstring._
-
-**`test_everyOtherStartIsANewJob()`**
-
-_No docstring._
-
-**`test_aCancelDuringAPauseThatNoEventReportsEndsTheJob()`**
-
-_No docstring._
-
-**`test_aReportedCancelDuringAPauseIsCapturedOnce()`**
-
-_No docstring._
-
-**`test_anIdlePrinterWithoutAPauseEndsNothing()`**
-
-_No docstring._
-
-**`test_aPauseWithoutRunningJobIsIgnored()`**
-
-_No docstring._
-
-</details>
-
-#### class `LayerInfoTestCase`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (2)</summary>
-
-**`test_layerReportWithoutRunningJobIsIgnored()`**
-
-_No docstring._
-
-**`test_layerReportOfTheRunningJobIsKept()`**
-
-_No docstring._
-
-</details>
-
-#### class `SaveEditedPrintJobTestCase`
-
-Bases: `unittest.TestCase`
-
-The dialog's save, against a real (SQLite) DatabaseManager.
-
-<details>
-<summary>Methods (15)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`tearDown()`**
-
-_No docstring._
-
-**`storeJobWithoutFilament()`**
-
-_No docstring._
-
-**`dialogJson(**values)`**
-
-_No docstring._
-
-**`save(databaseId, jsonData)`**
-
-_No docstring._
-
-**`test_jobWithoutFilamentCanBeSaved()`**
-
-_No docstring._
-
-**`test_editedTemperaturesAreStored()`**
-
-_No docstring._
-
-**`test_temperatureMissingFromTheRequestKeepsTheStoredOne()`**
-
-_No docstring._
-
-**`storeCapturedJob()`**
-
-_No docstring._
-
-**`roundedDialogJson(**values)`**
-
-_No docstring._
-
-**`test_untouchedValuesKeepTheirPrecision()`**
-
-_No docstring._
-
-**`test_changedValuesAreTakenOver()`**
-
-_No docstring._
-
-**`test_sparePartsCountInTheTotal()`**
-
-_No docstring._
-
-**`test_untouchedStartTimeIsNoChange()`**
-
-_No docstring._
-
-**`test_otherUpdatesLeaveTheTemperaturesAlone()`**
-
-_No docstring._
-
-</details>
-
-#### class `SdCardFileTestCase`
-
-Bases: `unittest.TestCase`
-
-K9 run 3: a file on the Marlin printer's SD card has metadata, but its
-"analysis" is None.
-
-<details>
-<summary>Methods (3)</summary>
-
-**`test_analysisWithoutValueIsNoAnalysis()`**
-
-_No docstring._
-
-**`test_sdCardPrintKeepsTheSpool()`**
-
-_No docstring._
-
-**`test_toolWithoutLengthIsSkipped()`**
-
-_No docstring._
-
-</details>
-
-#### class `ConnectorPrintJobTestCase`
-
-Bases: `unittest.TestCase`
-
-Total test on all three printers, 2026-10-06: printer-hosted jobs on U1
-(Moonraker) and A1 mini (Bambu).
-
-<details>
-<summary>Methods (20)</summary>
-
-**`test_odometerToolTheJobDoesNotUseGetsNoRow()`**
-
-_No docstring._
-
-**`test_spoolOnAToolTheJobDoesNotUseGetsNoRow()`**
-
-_No docstring._
-
-**`test_everyToolTheJobUsesKeepsItsRow()`**
-
-_No docstring._
-
-**`test_allSpoolsCountWithoutACalculation()`**
-
-_No docstring._
-
-**`test_allSpoolsCountWhenTheCalculationMatchesNoneOfThem()`**
-
-_No docstring._
-
-**`test_extrusionOutsideTheCalculatedToolsKeepsItsSpool()`**
-
-_No docstring._
-
-**`test_reportedToolWithoutUsageGetsNoRow()`**
-
-_No docstring._
-
-**`test_odometerToolThatExtrudedKeepsItsRow()`**
-
-_No docstring._
-
-**`test_calculatedFilamentFromTheStartWhenThePrinterIsGone()`**
-
-_No docstring._
-
-**`test_calculatedFilamentOfTheEndWins()`**
-
-_No docstring._
-
-**`test_fileDataIsRememberedAtTheStart()`**
-
-_No docstring._
-
-**`test_startFallsBackToTheFileAnalysis()`**
-
-_No docstring._
-
-**`test_failingStartReadIsNoError()`**
-
-_No docstring._
-
-**`test_jobOverBeforeTheDelayReadsNothing()`**
-
-_No docstring._
-
-**`test_startReadOnlyForPrinterHostedFilesWithAName()`**
-
-_No docstring._
-
-**`createAdoptedJob()`**
-
-_No docstring._
-
-**`test_fileOfAnAdoptedJobIsTakenFromTheEnd()`**
-
-_No docstring._
-
-**`test_adoptedJobWithoutNameInTheEndUsesThePath()`**
-
-_No docstring._
-
-**`test_endThatDoesNotKnowTheFileEitherChangesNothing()`**
-
-_No docstring._
-
-**`test_knownFileIsNotReplacedByTheEnd()`**
-
-_No docstring._
-
-</details>
-
-#### class `SlicerSettingsTestCase`
-
-Bases: `unittest.TestCase`
-
-Slicer settings of printer-hosted files (Bambu, Moonraker), read at the start.
-
-<details>
-<summary>Methods (9)</summary>
-
-**`test_printerFileIsDownloadedAndParsed()`**
-
-_No docstring._
-
-**`test_reportedPathIsMappedToTheFileOnStorage()`**
-
-_No docstring._
-
-**`test_nothingIsDownloadedWithoutExpressions()`**
-
-_No docstring._
-
-**`test_nothingIsDownloadedFromAStorageThatCannotReadFiles()`**
-
-_No docstring._
-
-**`test_startRemembersTheSlicerSettings()`**
-
-_No docstring._
-
-**`test_failingSlicerReadKeepsTheOtherFileData()`**
-
-_No docstring._
-
-**`test_captureTakesTheSettingsFromTheStart()`**
-
-_No docstring._
-
-**`test_captureOfALocalFileParsesTheFile()`**
-
-_No docstring._
-
-**`test_captureWithoutExpressionsStoresNone()`**
-
-_No docstring._
-
-</details>
-
-#### class `TasmotaSetupTestCase`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (3)</summary>
-
-**`createPlugin(plugIp)`**
-
-_No docstring._
-
-**`test_plugNoLongerConfiguredInTasmotaIsReported()`**
-
-_No docstring._
-
-**`test_configuredPlugWithPollingIsQuiet()`**
-
-_No docstring._
-
-</details>
-
-#### Functions
-
-<details>
-<summary>Functions (5)</summary>
-
-**`createPlugin()`**
-
-_No docstring._
-
-**`createStartedPrintJob()`**
-
-_No docstring._
-
-**`createSpoolManager(jobFilamentUsage=None, extrusionAmount=None, selectedSpools=None)`**
-
-_No docstring._
-
-**`createPluginWithSpoolManager(spoolManager, metadata=None)`**
-
-_No docstring._
-
-**`createPluginForSlicerSettings(expressions=EXPRESSIONS, canReadFiles=True)`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_PrintJobHistoryExtended.test.test_PrintJobImage`
-
-Tests for the image of a finished print job: which source is asked, the fallback between
-webcam and file preview, the M118 trigger, and how CameraManager stores the images.
-
-The plugin class cannot be instantiated without a running OctoPrint, so the methods are
-exercised on an instance created without __init__ that provides only what they touch. The
-background thread's target is called directly.
-
-#### class `FakeSettings`
-
-<details>
-<summary>Methods (2)</summary>
-
-**`get(path)`**
-
-_No docstring._
-
-**`get_boolean(path)`**
-
-_No docstring._
-
-</details>
-
-#### class `FakeHandle`
-
-<details>
-<summary>Methods (2)</summary>
-
-**`read()`**
-
-_No docstring._
-
-**`close()`**
-
-_No docstring._
-
-</details>
-
-#### class `FakeFileManager`
-
-<details>
-<summary>Methods (4)</summary>
-
-**`capabilities(origin)`**
-
-_No docstring._
-
-**`has_thumbnail(origin, path)`**
-
-_No docstring._
-
-**`read_thumbnail(origin, path)`**
-
-_No docstring._
-
-**`get_metadata(origin, path)`**
-
-_No docstring._
-
-</details>
-
-#### class `ImageSourceTest`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (6)</summary>
-
-**`test_webcamFirstWhenItIsTheSource()`**
-
-_No docstring._
-
-**`test_previewStandsInWhenTheWebcamHasNoImage()`**
-
-_No docstring._
-
-**`test_previewFirstWhenItIsTheSource()`**
-
-_No docstring._
-
-**`test_webcamStandsInWhenTheFileHasNoPreview()`**
-
-_No docstring._
-
-**`test_noImageAtAllIsNoError()`**
-
-_No docstring._
-
-**`test_failingSourceDoesNotEscapeTheThread()`**
-
-_No docstring._
-
-</details>
-
-#### class `GrabImageTest`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (6)</summary>
-
-**`grab(plugin)`**
-
-_No docstring._
-
-**`test_noImageWanted()`**
-
-_No docstring._
-
-**`test_runsInItsOwnThread()`**
-
-_No docstring._
-
-**`test_previewReadAtTheStartGoesAlong()`**
-
-_No docstring._
-
-**`test_snapshotTheGcodeAskedForIsKept()`**
-
-_No docstring._
-
-**`test_m118SnapshotDoesNotReplaceThePreview()`**
-
-_No docstring._
-
-</details>
-
-#### class `PreviewImageTest`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (10)</summary>
-
-**`test_storageWithoutThumbnailsIsNotAsked()`**
-
-_No docstring._
-
-**`test_connectorAnswersHasThumbnailWithAList()`**
-
-_No docstring._
-
-**`test_fileWithoutPreview()`**
-
-_No docstring._
-
-**`test_storageDeliversNothing()`**
-
-_No docstring._
-
-**`test_failingDownloadIsNoError()`**
-
-_No docstring._
-
-**`test_thumbnailPluginAsSecondChoice()`**
-
-_No docstring._
-
-**`test_noPreviewAnywhere()`**
-
-_No docstring._
-
-**`test_previewReadAtTheStartNeedsNoPrinter()`**
-
-_No docstring._
-
-**`test_unreadablePreviewFromTheStartFallsBackToTheFile()`**
-
-_No docstring._
-
-**`test_readPreviewImageReturnsTheBytes()`**
-
-_No docstring._
-
-</details>
-
-#### class `M118ActionTest`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (6)</summary>
-
-**`test_ignoredWhenTheFilePreviewIsTheSource()`**
-
-_No docstring._
-
-**`test_ignoredWhenSwitchedOff()`**
-
-_No docstring._
-
-**`test_otherActionsAreNotOurs()`**
-
-_No docstring._
-
-**`test_successfulSnapshotIsRemembered()`**
-
-_No docstring._
-
-**`test_failedSnapshotLeavesItToThePrintEnd()`**
-
-_No docstring._
-
-**`test_lateSnapshotDoesNotCountForTheNextPrint()`**
-
-_No docstring._
-
-</details>
-
-#### class `CameraManagerTest`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (13)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`tearDown()`**
-
-_No docstring._
-
-**`webcam(snapshot, canSnapshot=True, flipH=False, flipV=False, rotate90=False)`**
-
-_No docstring._
-
-**`takeSnapshot(webcam, **kwargs)`**
-
-_No docstring._
-
-**`test_snapshotIsStoredAsDelivered()`**
-
-_No docstring._
-
-**`test_snapshotIsTurnedLikeTheWebcamIsConfigured()`**
-
-_No docstring._
-
-**`test_withoutWebcamNothingIsStored()`**
-
-_No docstring._
-
-**`test_webcamThatCannotTakeSnapshots()`**
-
-_No docstring._
-
-**`test_failingWebcamIsNoError()`**
-
-_No docstring._
-
-**`test_errorPageInsteadOfAnImageIsNotStored()`**
-
-_No docstring._
-
-**`test_previewIsStoredAsPng()`**
-
-_No docstring._
-
-**`test_pluginThumbnailFromItsDataFolder()`**
-
-_No docstring._
-
-**`test_missingPluginThumbnail()`**
-
-_No docstring._
-
-</details>
-
-#### Functions
-
-<details>
-<summary>Functions (4)</summary>
-
-**`createPlugin(settings=None, fileManager=None)`**
-
-_No docstring._
-
-**`imageBytes(format, size=(40, 20))`**
-
-_No docstring._
-
-**`isRed(pixel)`**
-
-_No docstring._
-
-**`isBlue(pixel)`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_PrintJobHistoryExtended.test.test_PrintJobModel`
-
-#### class `PrintJobModelTestCase`
-
-Bases: `unittest.TestCase`
-
-A print job that is still being captured must not touch the database.
-
-The capture used to read the (empty) backrefs of the unsaved job outside any
-connection scope; with a dead MySQL connection that failed with "server has gone
-away" and the print job was never stored.
-
-<details>
-<summary>Methods (4)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`tearDown()`**
-
-_No docstring._
-
-**`test_unsavedJobDoesNotQueryTheDatabase()`**
-
-_No docstring._
-
-**`test_savedJobStillLoadsItsChildren()`**
-
-_No docstring._
-
-</details>
-
-#### class `ReleaseThreadConnectionTestCase`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (6)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`tearDown()`**
-
-_No docstring._
-
-**`test_closesAConnectionHeldOutsideAScope()`**
-
-_No docstring._
-
-**`test_keepsTheConnectionInsideAScope()`**
-
-_No docstring._
-
-**`test_keepsTheConnectionDuringATransaction()`**
-
-_No docstring._
-
-**`test_withoutDatabaseIsANoOp()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_PrintJobHistoryExtended.test.test_PrintJobReport`
-
-Tests for the default print job report templates.
-
-2026-10-06: the multi-job report returned HTTP 500 on every instance, because it always
-loads all jobs and K9 job 146 had been stored without any filament row ("'dict object' has
-no attribute 'total'"). The single report failed the same way for that job, and for every
-job that did not print on tool0 (U1 jobs on T2/T3 have no tool0 row).
-
-#### class `SinglePrintJobReportTestCase`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (4)</summary>
-
-**`test_jobOnAnotherHeadShowsItsSpool()`**
-
-_No docstring._
-
-**`test_everyToolOfAMultiToolJobIsNamed()`**
-
-_No docstring._
-
-**`test_noteTextIsEscaped()`**
-
-_No docstring._
-
-**`test_jobWithoutFilamentRows()`**
-
-_No docstring._
-
-</details>
-
-#### class `MultiPrintJobReportTestCase`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (2)</summary>
-
-**`test_noteTextIsEscaped()`**
-
-_No docstring._
-
-**`test_jobWithoutFilamentRowsDoesNotBreakTheReport()`**
-
-_No docstring._
-
-</details>
-
-#### Functions
-
-<details>
-<summary>Functions (4)</summary>
-
-**`renderReport(reportType, printJobModelAsJson)`**
-
-_No docstring._
-
-**`createToolFilament(toolId, spoolName, material)`**
-
-_No docstring._
-
-**`createTotalFilament()`**
-
-_No docstring._
-
-**`createJob(fileName, filamentModels)`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_PrintJobHistoryExtended.test.test_PrintJobService`
-
-#### class `PrintJobServiceTestCase`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (5)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`tearDown()`**
-
-_No docstring._
-
-**`init_database()`**
-
-_No docstring._
-
-**`test_createPrintJob()`**
-
-_No docstring._
-
-**`test_readFilamentModels()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_PrintJobHistoryExtended.test.test_PrintJobUtils`
-
-Tests for deciding whether a stored print job can be selected for printing again.
-
-The job in the database holds a path, but two different forms of it are needed: the
-storage-relative one, which is the only thing OctoPrint's file manager accepts, and the
-absolute one on disk, which is what a person reads in a tooltip or an error message.
-Mixing the two is what broke "Select for printing" on OctoPrint 2.0: 1.x still resolved an
-absolute path back to its relative form, 2.0 joins it onto the storage root instead and
-ends up with a doubled path that exists nowhere.
-
-#### class `FakeStorageError`
-
-Bases: `Exception`
-
-#### class `FakeFileManager`
-
-The few file manager methods this code uses, with the same path arithmetic as
-OctoPrint's LocalFileStorage, so the tests exercise the real resolution rules.
-
-<details>
-<summary>Methods (2)</summary>
-
-**`path_on_disk(origin, path)`**
-
-_No docstring._
-
-**`path_in_storage(origin, path)`**
-
-_No docstring._
-
-</details>
-
-#### class `PrintJobUtilsTest`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (16)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`tearDown()`**
-
-_No docstring._
-
-**`test_localFileIsReprintable()`**
-
-_No docstring._
-
-**`test_localFileMissing()`**
-
-_No docstring._
-
-**`test_absolutePathInDatabaseIsNormalized()`**
-
-_No docstring._
-
-**`test_leadingSlashIsStripped()`**
-
-_No docstring._
-
-**`test_fileNameIsUsedWhenPathIsEmpty()`**
-
-_No docstring._
-
-**`test_originNoneIsTreatedAsLocal()`**
-
-_No docstring._
-
-**`test_printerHostedJobKeepsThePlainPath()`**
-
-_No docstring._
-
-**`test_printerHostedJobWithFolder()`**
-
-_No docstring._
-
-**`test_placeholderPathIsNotReprintable()`**
-
-_No docstring._
-
-**`test_emptyPathAndNameIsNotReprintable()`**
-
-_No docstring._
-
-**`test_isPlaceholderFilePath()`**
-
-_No docstring._
-
-**`test_pathOnDiskRaisingIsNotAnError()`**
-
-_No docstring._
-
-**`test_pathInStorageRaisingFallsBackToTheStoredPath()`**
-
-_No docstring._
-
-**`test_localPathCandidatesHoldsOnlyTheRecordedPath()`**
-
-_No docstring._
-
-</details>
-
-#### class `SdFlagTest`
-
-Bases: `unittest.TestCase`
-
-The destination the selection goes to. 'sd' is only a way of saying "not the local
-storage"; since OctoPrint 2.0 FileDestinations.SDCARD and .PRINTER are the same value,
-so every printer-hosted job - sd-card, Bambu, Klipper - takes the same branch.
-
-<details>
-<summary>Methods (3)</summary>
-
-**`test_localJobsDoNotGoToThePrinterStorage()`**
-
-_No docstring._
-
-**`test_jobsWithoutOriginAreTreatedAsLocal()`**
-
-_No docstring._
-
-**`test_printerHostedJobsGoToThePrinterStorage()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_PrintJobHistoryExtended.test.test_PrinterFileSlicerSettings`
-
-#### class `UnseekableStream`
-
-Bases: `io.RawIOBase`
-
-A download stream like the Moonraker connector's, without seek().
-
-<details>
-<summary>Methods (3)</summary>
-
-**`readable()`**
-
-_No docstring._
-
-**`readinto(target)`**
-
-_No docstring._
-
-**`seekable()`**
-
-_No docstring._
-
-</details>
-
-#### Functions
-
-<details>
-<summary>Functions (12)</summary>
-
-**`bambuGcode(layerHeight)`**
-
-_No docstring._
-
-**`orcaGcode()`**
-
-_No docstring._
-
-**`build3mf(members)`**
-
-_No docstring._
-
-**`test_resolvePrinterFilePath()`**
-
-_No docstring._
-
-**`test_selectPlateGcode()`**
-
-_No docstring._
-
-**`test_bambu3mfReadsThePrintedPlate()`**
-
-_No docstring._
-
-**`test_3mfWithoutGcodeHasNoSettings()`**
-
-_No docstring._
-
-**`test_plainGcodeFromAnUnseekableStream()`**
-
-_No docstring._
-
-**`test_gcodeWithoutSettings()`**
-
-_No docstring._
-
-**`test_noTempFilesAreLeftBehind()`**
-
-_No docstring._
-
-**`test_parserReadsFromAHandle()`**
-
-_No docstring._
-
-**`test_parserSurvivesInvalidUtf8()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_PrintJobHistoryExtended.test.test_ResetAbleLogFileHandler`
-
-Tests for the per-print technical log handler.
-
-The handler is driven once per print job, in this order (see __init__.py):
-resetLog() and startLogging() when the print starts, stopLogging() and
-readLogContent() when it ends. resetLog() is the very first statement of
-_printJobStarted() and that call is not guarded, so anything it raises aborts
-the print-start handling and the job is never captured - which is why both
-file-touching methods have to tolerate a missing log file.
-
-#### class `ResetAbleLogFileHandlerTest`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (8)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`tearDown()`**
-
-_No docstring._
-
-**`test_everyPrintJobOfASessionIsLogged()`**
-
-_No docstring._
-
-**`test_onlyTheCapturedLoggerIsWrittenAndOnlyWhileLoggingIsStarted()`**
-
-_No docstring._
-
-**`test_resetLogSurvivesAMissingLogFile()`**
-
-_No docstring._
-
-**`test_resetLogSurvivesASecondPrintStartedForTheSamePrint()`**
-
-_No docstring._
-
-**`test_readLogContentReturnsEmptyWhenThereIsNoLogFile()`**
-
-_No docstring._
-
-**`test_loggingContinuesAfterTheLogWasRead()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_PrintJobHistoryExtended.test.test_SelectionErrorDisclosure`
-
-Tests that a failed "select for printing" does not hand the exception text to the client.
-
-Code-scanning alert #4 (py/stack-trace-exposure) flagged the selection route: it was the
-only one of the eleven that is reachable without SETTINGS rights - EDIT_JOB is enough - so
-an operator who is not an admin could read whatever the exception carried. In practice
-that is a filesystem path or a storage-backend internal, not a formatted traceback, but
-neither belongs in a popup. The detail stays in the log, where self._logger.exception
-already put it.
-
-The handler cannot be called without a running OctoPrint, so the two failure paths are
-checked on the source: the client message must not interpolate the exception, and the
-logging call that keeps the detail must still be there.
-
-#### class `TestSelectionErrorDisclosure`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (5)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`test_no_selection_failure_sends_the_exception_to_the_client()`**
-
-_No docstring._
-
-**`test_the_detail_is_still_logged()`**
-
-_No docstring._
-
-**`test_the_reason_codes_the_frontend_branches_on_are_unchanged()`**
-
-_No docstring._
-
-**`test_the_client_is_pointed_at_the_log()`**
-
-_No docstring._
-
-</details>
-
-#### Functions
-
-<details>
-<summary>Functions (2)</summary>
-
-**`readApiSource()`**
-
-_No docstring._
-
-**`selectionHandlerSource(source)`**
-
-put_select_printjob plus the helpers it fails through, up to the next route.
-
-The slice deliberately runs past the handler body to the DELETE JOB route, so that
-_selectionFailed and _buildNotSelectableMessage - which sit between the two and carry
-the actual message building - are covered as well.
-
-</details>
-
-### `octoprint_PrintJobHistoryExtended.test.test_SlicerSettingsParser`
-
-#### Functions
-
-<details>
-<summary>Functions (2)</summary>
-
-**`test_parseSettings()`**
-
-_No docstring._
-
-**`test_slicerexpresions()`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_PrintJobHistoryExtended.test.test_SnapshotRoutes`
-
-Tests that the frontend only requests snapshot routes the plugin actually serves.
-
-"Take picture" used to point the video stream's img at /plugin/.../mysnapshot to freeze
-the picture during the shutter animation, but the UrlProxyHandler serving that route had
-never been enabled. Every click produced a 404 and no freeze, while the snapshot itself
-was taken correctly by the call right after - so nothing looked broken except the log.
-
-#### class `TestSnapshotRoutes`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (3)</summary>
-
-**`test_no_javascript_requests_the_mysnapshot_route()`**
-
-_No docstring._
-
-**`test_the_snapshot_route_the_dialog_uses_is_actually_served()`**
-
-_No docstring._
-
-**`test_the_dead_proxy_handler_is_not_reintroduced()`**
-
-_No docstring._
-
-</details>
-
-#### Functions
-
-<details>
-<summary>Functions (2)</summary>
-
-**`readJs(fileName)`**
-
-_No docstring._
-
-**`servedBlueprintRoutes()`**
-
-The route rules the plugin's API blueprint declares.
-
-</details>
-
-### `octoprint_PrintJobHistoryExtended.test.test_SpoolManagerUsage`
-
-Tests for taking the filament usage and the tool mapping over from SpoolManagerExtended.
-
-The plugin class cannot be instantiated without a running OctoPrint, so the methods are
-exercised on an instance created without __init__ that provides only what they touch.
-
-#### class `FakeSettings`
-
-<details>
-<summary>Methods (1)</summary>
-
-**`get(path)`**
-
-_No docstring._
-
-</details>
-
-#### class `FakeDatabaseManager`
-
-<details>
-<summary>Methods (2)</summary>
-
-**`loadPrintJob(databaseId)`**
-
-_No docstring._
-
-**`updatePrintJob(printJobModel)`**
-
-_No docstring._
-
-</details>
-
-#### class `DatabaseTestCase`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (4)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`tearDown()`**
-
-_No docstring._
-
-**`createStoredPrintJob()`**
-
-_No docstring._
-
-**`waitFor(plugin, printJob)`**
-
-_No docstring._
-
-</details>
-
-#### class `PrintJobUsageReportTestCase`
-
-Bases: `DatabaseTestCase`
-
-<details>
-<summary>Methods (13)</summary>
-
-**`test_reportFillsTheWaitingJob()`**
-
-_No docstring._
-
-**`test_reportForAnotherFileIsIgnored()`**
-
-_No docstring._
-
-**`test_reportForAnotherPrintOfTheSameFileIsIgnored()`**
-
-_No docstring._
-
-**`test_reportWithoutAKnownFileIsTaken()`**
-
-_No docstring._
-
-**`test_reportWithAStartWithinThePrintIsTaken()`**
-
-_No docstring._
-
-**`test_emptyReportChangesNothing()`**
-
-_No docstring._
-
-**`test_reportWithoutWaitingJobIsIgnored()`**
-
-_No docstring._
-
-**`test_perToolEventAndReportConverge()`**
-
-_No docstring._
-
-**`test_reportFillsAJobStoredWithoutFilament()`**
-
-_No docstring._
-
-**`test_spoolChangedDuringTheJobNamesAllSpools()`**
-
-_No docstring._
-
-**`test_singleSpoolKeepsTheCapturedSpool()`**
-
-_No docstring._
-
-**`test_perToolEventIsIgnoredWhenThePeerReportsWholeJobs()`**
-
-_No docstring._
-
-**`test_perToolEventStillFillsTheJobForAnOlderPeer()`**
-
-_No docstring._
-
-</details>
-
-#### class `JobFilamentUsageTestCase`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (5)</summary>
-
-**`test_usesThePhysicalToolsFromSpoolManager()`**
-
-_No docstring._
-
-**`test_olderSpoolManagerFallsBack()`**
-
-_No docstring._
-
-**`test_unknownJobFallsBack()`**
-
-_No docstring._
-
-**`test_failingSpoolManagerFallsBack()`**
-
-_No docstring._
-
-**`test_withoutSpoolManager()`**
-
-_No docstring._
-
-</details>
-
-#### class `TemperatureTestCase`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (12)</summary>
-
-**`createJob(calculatedLengthByTool)`**
-
-_No docstring._
-
-**`storedTemperatures(printJob)`**
-
-_No docstring._
-
-**`printTemperatures(plugin, *samples)`**
-
-_No docstring._
-
-**`test_collectsEveryReportedTool()`**
-
-_No docstring._
-
-**`test_heaterTheConnectorHasNoNameForIsSkipped()`**
-
-_No docstring._
-
-**`test_purgeBeforeThePrintIsNotThePrintTemperature()`**
-
-_No docstring._
-
-**`test_firstLayerTemperatureDoesNotWin()`**
-
-_No docstring._
-
-**`test_onATieTheLaterTargetWins()`**
-
-_No docstring._
-
-**`test_actualOnlyCountsWithoutAnyTarget()`**
-
-_No docstring._
-
-**`test_usedToolThePrinterDoesNotReportIsUnknown()`**
-
-_No docstring._
-
-**`test_hottestUsedToolIsTheNozzleTemperature()`**
-
-_No docstring._
-
-**`test_withoutCalculatedDataTheDefaultToolIsUsed()`**
-
-_No docstring._
-
-</details>
-
-#### Functions
-
-<details>
-<summary>Functions (2)</summary>
-
-**`createPlugin(spoolManager=None)`**
-
-_No docstring._
-
-**`usageReport(tools, job=None, printStatus='success')`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_PrintJobHistoryExtended.test.test_StatisticFilament`
-
-Tests that the statistic counts the filament of recorded and of imported jobs.
-
-Recorded jobs store one filament entry per tool plus a "total"; CSV-imported jobs store
-only the "total". The statistic used to skip every "total", so imported jobs added
-0 m / 0 g and no material or spool.
-
-#### class `TestFilamentsForStatistic`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (3)</summary>
-
-**`test_recorded_jobs_count_their_tools_only()`**
-
-_No docstring._
-
-**`test_imported_jobs_count_their_total()`**
-
-_No docstring._
-
-**`test_a_job_without_filament_counts_nothing()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestStatisticWithImportedJobs`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (4)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`tearDown()`**
-
-_No docstring._
-
-**`insertJob(fileName, start, filaments)`**
-
-_No docstring._
-
-**`test_imported_and_recorded_jobs_are_both_counted()`**
-
-_No docstring._
-
-</details>
-
-#### Functions
-
-<details>
-<summary>Functions (1)</summary>
-
-**`filament(toolId, length=None, weight=None, material=None, spoolName=None)`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_PrintJobHistoryExtended.test.test_StringUtils`
-
-Tests for shortening the technical log so it still fits into the database column.
-
-#### class `ShortenInTheMiddleTest`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (6)</summary>
-
-**`test_textThatFitsIsUnchanged()`**
-
-_No docstring._
-
-**`test_longLogFitsTheLimitAndKeepsBothEnds()`**
-
-_No docstring._
-
-**`test_onlyWholeLinesAreKept()`**
-
-_No docstring._
-
-**`test_noteCountsWhatWasLeftOut()`**
-
-_No docstring._
-
-**`test_limitCountsBytesNotCharacters()`**
-
-_No docstring._
-
-**`test_oneLongLineWithoutLineBreaks()`**
-
-_No docstring._
-
-</details>
-
-#### Functions
-
-<details>
-<summary>Functions (1)</summary>
-
-**`logLines(count, text='Could not read the current temperature')`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_PrintJobHistoryExtended.test.test_StringUtilsConversions`
-
-Formatting and conversion helpers of StringUtils.
-
-#### Functions
-
-<details>
-<summary>Functions (14)</summary>
-
-**`test_multiple_replace()`**
-
-_No docstring._
-
-**`test_seconds_to_text(seconds, text)`**
-
-_No docstring._
-
-**`test_duration_to_seconds(text, seconds)`**
-
-_No docstring._
-
-**`test_duration_round_trip()`**
-
-_No docstring._
-
-**`test_format_time_delta()`**
-
-_No docstring._
-
-**`test_compact_time_delta(delta, text)`**
-
-_No docstring._
-
-**`test_compact_time_delta_needs_a_timedelta()`**
-
-_No docstring._
-
-**`test_date_and_datetime_parsing()`**
-
-_No docstring._
-
-**`test_number_conversions(value, as_float, as_float_or_zero, as_int)`**
-
-_No docstring._
-
-**`test_format_float_save()`**
-
-_No docstring._
-
-**`test_empty_checks()`**
-
-_No docstring._
-
-**`test_formatted_size(size, text)`**
-
-_No docstring._
-
-**`test_byte_and_text_conversions()`**
-
-_No docstring._
-
-**`test_print_methods_of_a_class(capsys)`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_PrintJobHistoryExtended.test.test_TemplateAutoescape`
-
-Tests for declaring the plugin's templates as autoescaped.
-
-OctoPrint 2.0 logs a warning on every start for a plugin that does not override
-is_template_autoescaped(), and OctoPrint 2.1 enforces autoescaping for all plugins. The UI
-templates must render exactly the same with autoescaping on, otherwise the flag would
-change what the user sees.
-
-#### class `TemplateAutoescapeTestCase`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (3)</summary>
-
-**`test_pluginDeclaresItsTemplatesAutoescaped()`**
-
-_No docstring._
-
-**`test_uiTemplatesRenderTheSameWithAutoescape()`**
-
-_No docstring._
-
-**`test_uiTemplatesHaveNoMarkupBypass()`**
-
-_No docstring._
-
-</details>
-
-#### Functions
-
-<details>
-<summary>Functions (1)</summary>
-
-**`renderUiTemplate(templateName, autoescape)`**
-
-_No docstring._
-
-</details>
-
-### `octoprint_PrintJobHistoryExtended.test.test_UploadPaths`
-
-Tests that the upload routes only move files OctoPrint stored and only into their folder.
-
-The routes take the uploaded file's path from a form field and, for snapshots, the target
-name from the URL. Both are checked: the source must lie in the system temp folder, where
-OctoPrint keeps uploads, and the snapshot must stay in the snapshot folder.
-
-#### class `TestResolvedInside`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (7)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`tearDown()`**
-
-_No docstring._
-
-**`test_a_file_in_the_folder_is_accepted()`**
-
-_No docstring._
-
-**`test_parent_references_cannot_leave_the_folder()`**
-
-_No docstring._
-
-**`test_a_folder_sharing_the_name_prefix_is_outside()`**
-
-_No docstring._
-
-**`test_a_symlink_pointing_out_of_the_folder_is_rejected()`**
-
-_No docstring._
-
-**`test_the_folder_itself_is_not_a_file_inside_it()`**
-
-_No docstring._
-
-</details>
-
-#### class `TestUploadedFileLocation`
-
-Bases: `unittest.TestCase`
-
-<details>
-<summary>Methods (5)</summary>
-
-**`setUp()`**
-
-_No docstring._
-
-**`location(form)`**
-
-_No docstring._
-
-**`test_a_file_in_the_temp_folder_is_returned()`**
-
-_No docstring._
-
-**`test_a_path_outside_the_temp_folder_is_ignored()`**
-
-_No docstring._
-
-**`test_a_request_without_upload_is_ignored()`**
-
-_No docstring._
-
-</details>
+Services with the print job and slicer settings logic.
 
 ## JavaScript
 
@@ -4674,7 +1628,27 @@ Builds the plugin's URLs and calls its blueprint routes.
 - `baseUrl` (string): OctoPrint's base URL.
 
 <details>
-<summary>Members (33)</summary>
+<summary>Members (35)</summary>
+
+**`_buildRequestQuery(data)`**
+
+Build a URL query string from a data object; a string is returned as-is.
+
+**Parameters**
+
+- `data` (Object|string): Query values.
+
+**Returns (string):** Query string.
+
+**`_addApiKeyIfNecessary(urlContext)`**
+
+Append the UI API key to a URL, if there is one.
+
+**Parameters**
+
+- `urlContext` (string): URL.
+
+**Returns (string):** URL with the API key.
 
 **`getDownloadDatabaseUrl()`**
 
@@ -4974,7 +1948,17 @@ Author: Ajimaru
 License: AGPLv3
 
 <details>
-<summary>Members (16)</summary>
+<summary>Members (18)</summary>
+
+**`pad(value)`**
+
+Pad a number below ten with a leading zero.
+
+**Parameters**
+
+- `value` (number): Number to pad.
+
+**Returns (string):** Two-digit number.
 
 **`dayKey(date)`**
 
@@ -5039,6 +2023,18 @@ Successful share in whole percent, null without prints.
 
 "1 h 04 min", "26 min"; seconds below a minute count as 0 min.
 
+**`numberText(value, digits, locale)`**
+
+Format a number with a fixed number of decimals, using a cached format.
+
+**Parameters**
+
+- `value` (number): Number.
+- `digits` (number): Number of decimals.
+- `[locale]` (string): Locale tag; underscores are allowed.
+
+**Returns (string):** Formatted number.
+
 **`weightText(grams, locale)`**
 
 Filament in grams up to a kilogram, then in kilograms.
@@ -5069,11 +2065,57 @@ State and actions of the calendar, bound below the plugin's view model as `calen
 - `options.dayDialogSelector` (string): Selector of the day dialog.
 
 <details>
-<summary>Members (10)</summary>
+<summary>Members (23)</summary>
+
+**`firstDay()`**
+
+Return the first day of the week of the current locale.
+
+**Returns (number):** Weekday index.
+
+**`statusText(status)`**
+
+Return the translated text of a print status.
+
+**Parameters**
+
+- `status` (string): Print status.
+
+**Returns (string):** Status text.
+
+**`dayTitle(key)`**
+
+Return the long title of a calendar day.
+
+**Parameters**
+
+- `key` (string): Day key.
+
+**Returns (string):** Title such as "Monday, June 1, 2026".
+
+**`printsText(count)`**
+
+Return the translated number of prints.
+
+**Parameters**
+
+- `count` (number): Number of prints.
+
+**Returns (string):** Text such as "3 prints".
 
 **`summaryItems(total, failedTogether)`**
 
 The figures of the summary line: a bold value and the text after it.
+
+**`chip(job)`**
+
+Build the calendar chip of a print job.
+
+**Parameters**
+
+- `job` (Object): Print job of the calendar data.
+
+**Returns (Object):** Chip data.
 
 **`load()`**
 
@@ -5087,9 +2129,43 @@ The sub-tab came into view.
 
 The sub-tab left the view.
 
+**`move(step)`**
+
+Move the calendar by a number of months or years, depending on the view.
+
+**Parameters**
+
+- `step` (number): Steps to move; negative goes back.
+
+**`previous()`**
+
+Show the previous month or year.
+
+**`next()`**
+
+Show the next month or year.
+
+**`goToday()`**
+
+Show the current month or year.
+
+**`showMonthView()`**
+
+Switch the calendar to the month view.
+
+**`showYearView()`**
+
+Switch the calendar to the year view.
+
 **`openMonth(month)`**
 
 From the year view to one of its months.
+
+**`dayDialog()`**
+
+Return the day dialog element.
+
+**Returns (jQuery):** Dialog.
 
 **`afterHidden(dialog, then)`**
 
@@ -5110,6 +2186,10 @@ A print in the day dialog: its own dialog, then back to the day.
 **`showDayInJobList()`**
 
 The day of the dialog in the job table.
+
+**`closeDay()`**
+
+Close the day dialog.
 
 </details>
 
@@ -5157,7 +2237,7 @@ License: AGPLv3
 Dialog to view and edit one print job.
 
 <details>
-<summary>Members (29)</summary>
+<summary>Members (44)</summary>
 
 **`canEdit()`**
 
@@ -5165,6 +2245,12 @@ Supplied by the owning view model, which is the side that knows the permission
 names. Defaults to denying, so a caller that forgets it cannot leak a request.
 
 **Returns (boolean):** Whether the user may edit print jobs.
+
+**`_webCamSettings()`**
+
+Return the webcam settings, from the settings view model if available.
+
+**Returns (Object):** Webcam settings.
 
 **`webCamStreamUrl()`**
 
@@ -5193,6 +2279,22 @@ Whether the webcam picture is flipped horizontally.
 Whether the webcam picture is flipped vertically.
 
 **Returns (boolean):** Setting value.
+
+**`_reauthenticateIfNecessary(callback)`**
+
+Ask for the password again if OctoPrint requires it, then run the callback.
+
+**Parameters**
+
+- `callback` (Function): Runs once authenticated.
+
+**`_setSnapshotImageSource(snapshotUrl)`**
+
+Show a snapshot image, bypassing the browser cache.
+
+**Parameters**
+
+- `snapshotUrl` (string): Image URL.
 
 **`init(apiClient, settingsViewModel, loginState, canEdit)`**
 
@@ -5233,6 +2335,31 @@ Shows the job's technical log as text.
 
 Shows the job's maintenance report, as text when MaintenanceManagerProPlus is loaded.
 
+**`_maintenanceReportText(stored)`**
+
+Return the stored maintenance report as text, formatted by
+MaintenanceManagerProPlus
+if its formatter is loaded and supports the report.
+
+**Parameters**
+
+- `stored` (string): Report as stored (JSON).
+
+**Returns (string):** Report text; the stored value if it is not JSON.
+
+**`updateMaintenanceReportPresent()`**
+
+Update whether the edited job has a maintenance report.
+
+**`_showTextAreaDialog(title, content)`**
+
+Show a dialog with a read-only text.
+
+**Parameters**
+
+- `title` (string): Dialog title.
+- `content` (string): Text.
+
 **`closeTextAreaDialog()`**
 
 Closes the text dialog.
@@ -5261,6 +2388,26 @@ Opens the dialog for a job.
 - `closeDialogHandler` (function(boolean)): Called on close; true when the table should reload.
 - `[fullEditMode]` (boolean): Show every field for editing.
 
+**`calcDuration()`**
+
+Recalculate the duration from start and end time, in full edit mode only.
+
+**`_takeChangeSnapshot()`**
+
+Remember the editable fields and the note, to detect changes later.
+
+**`_serializeEditableFields()`**
+
+Serialize the editable fields of the job, for change detection.
+
+**Returns (?string):** Serialized fields, or null without a job.
+
+**`_serializeNote()`**
+
+Serialize the note, for change detection.
+
+**Returns (?string):** Serialized note, or null without an editor.
+
 **`hasUnsavedChanges()`**
 
 Whether fields or note differ from when the dialog opened.
@@ -5278,6 +2425,20 @@ hang on screen.
 
 Closes the dialog, asking first when there are unsaved changes.
 
+**`_discardChangeSnapshot()`**
+
+Forget the remembered field and note values.
+
+**`isEmpty(value)`**
+
+Check whether a value is null or blank.
+
+**Parameters**
+
+- `value` (any): Value.
+
+**Returns (boolean):** True if empty.
+
 **`savePrintJobItem()`**
 
 Stores the job and closes the dialog.
@@ -5290,9 +2451,19 @@ Deletes the job after asking.
 
 Opens the report of the job in a new tab.
 
+**`_refreshReprintableState()`**
+
+Ask the server whether the edited job's file can be printed again.
+
 **`selectForPrinting()`**
 
 Selects the job's file for printing and closes the dialog.
+
+**`_buildTooltipForSelection()`**
+
+Build the tooltip of the select-file button.
+
+**Returns (string):** Tooltip.
 
 **`deleteImage()`**
 
@@ -5318,6 +2489,10 @@ dialog for that print is already open.
 **`performSnapshotUpload()`**
 
 Uploads the chosen image file for the job.
+
+**`perform()`**
+
+Upload the chosen image as the job's snapshot.
 
 **`toggleFullEditMode()`**
 
@@ -5390,7 +2565,7 @@ All state lives here rather than in the main view model: the dialog is self-cont
 and only needs the plugin id to build its urls.
 
 <details>
-<summary>Members (7)</summary>
+<summary>Members (8)</summary>
 
 **`init(currentPluginId)`**
 
@@ -5399,6 +2574,16 @@ Keeps the plugin id for the request URLs.
 **Parameters**
 
 - `currentPluginId` (string): Plugin identifier.
+
+**`url(path)`**
+
+Return the URL of a plugin route.
+
+**Parameters**
+
+- `path` (string): Route path.
+
+**Returns (string):** URL.
 
 **`formatSize(bytes)`**
 
@@ -5535,7 +2720,7 @@ License: AGPLv3
 Compares the slicer settings of the selected print jobs.
 
 <details>
-<summary>Members (6)</summary>
+<summary>Members (7)</summary>
 
 **`init(apiClient, busyIndicatorActive)`**
 
@@ -5570,6 +2755,10 @@ Loads the comparison and opens the dialog.
 
 - `selectedJobIds` (string): Job ids, comma separated.
 - `closeDialogHandler` (function(boolean)): Called on close.
+
+**`_openDialog()`**
+
+Open the slicer settings compare dialog.
 
 **`loadSlicerSettingsCompareResult()`**
 
@@ -5636,6 +2825,21 @@ messages from the server.
 Author: Ajimaru, based on work of OllisGit and vojtakaniok
 License: AGPLv3
 
+<details>
+<summary>Members (1)</summary>
+
+**`toFloatOrZero(floatNumber)`**
+
+Parse a float, falling back to 0.
+
+**Parameters**
+
+- `floatNumber` (any): Value.
+
+**Returns (number):** Number.
+
+</details>
+
 #### `PrintJobItem(data)`
 
 One print job of the table, with observables for every field.
@@ -5645,7 +2849,11 @@ One print job of the table, with observables for every field.
 - `data` (Object): Print job as sent by the server.
 
 <details>
-<summary>Members (1)</summary>
+<summary>Members (2)</summary>
+
+**`recalculateTotalCosts()`**
+
+Recalculate the total costs from the single costs.
 
 **`update(data)`**
 
@@ -5670,7 +2878,27 @@ Print job table, dialogs and the plugin's settings page.
 - `parameters` (Array): loginStateViewModel, settingsViewModel and accessViewModel.
 
 <details>
-<summary>Members (44)</summary>
+<summary>Members (56)</summary>
+
+**`permissionOf(name)`**
+
+Return a permission of the access view model.
+
+**Parameters**
+
+- `name` (string): Permission name.
+
+**Returns (Object|undefined):** Permission, or undefined if unknown.
+
+**`hasPermission(name)`**
+
+Check whether the user has a permission; unknown permissions count as denied.
+
+**Parameters**
+
+- `name` (string): Permission name.
+
+**Returns (boolean):** True if granted.
 
 **`canView()`**
 
@@ -5704,6 +2932,10 @@ sends the usage, and a promise we cannot keep is worse than no hint at all.
 **`stopFilamentUsagePending()`**
 
 Stops waiting for the filament usage.
+
+**`loadSettingsFromBrowserStore()`**
+
+Load the table settings stored in the browser.
 
 **`showPopUp(popupType, popupTitle, message, hide)`**
 
@@ -5772,9 +3004,47 @@ Downloads a URL as a file, rejecting on a failed or empty download.
 A scheme upgrade rewrites the database in place, so the backup is downloaded FIRST and
 the migration only starts once it is safely on disk.
 
+**`handleUpgradeResponse(responseData)`**
+
+Show the result of a database schema upgrade.
+
+**Parameters**
+
+- `responseData` (Object): Server response.
+
+**`handleUpgradeFailure()`**
+
+Show that the database schema upgrade failed.
+
+**`abortWithBackupError(error)`**
+
+Stop the upgrade because the backup failed.
+
+**Parameters**
+
+- `error` (string): Error text.
+
+**`pad(value)`**
+
+Pad a number below ten with a leading zero.
+
+**Parameters**
+
+- `value` (number): Number to pad.
+
+**Returns (string):** Two-digit number.
+
 **`loadKnownInstances()`**
 
 Loads the instance names for the instance filter.
+
+**`initInstanceFilter(currentInstanceName)`**
+
+Fill the instance filter once, preselecting the current instance.
+
+**Parameters**
+
+- `currentInstanceName` (string): Name of this instance.
 
 **`performCSVImportFromUpload()`**
 
@@ -5834,6 +3104,10 @@ URL of the report of all shown jobs or of the selected ones.
 
 Takes the plugin settings, initializes the dialogs and the settings reset button.
 
+**`loadWhatThisUserMaySee()`**
+
+Load the data the user's permissions allow.
+
 **`onUserPermissionsChanged()`**
 
 OctoPrint calls this whenever the current user's needs change, which includes the
@@ -5870,6 +3144,14 @@ optional plugins and pop-ups.
 
 Opens the statistics of the shown jobs.
 
+**`printJobDialogCloseHandler(shouldTableReload)`**
+
+Refresh the snapshot and, if asked, the table after the edit dialog closed.
+
+**Parameters**
+
+- `shouldTableReload` (boolean): Reload the table.
+
 **`showPrintJobDetailsDialogAction(selectedPrintJobItem, forceCloseDialog, afterClose)`**
 
 Opens the edit dialog of a job.
@@ -5889,6 +3171,18 @@ modals, so the next one may only open after the fade-out.
 
 - `dialog` (Object): jQuery element of the modal.
 - `then` (Function): Called once.
+
+**`initTableVisibilities()`**
+
+Load the visible table columns from the browser store.
+
+**`assignVisibility(attributeName)`**
+
+Load the visibility of a table column, default visible.
+
+**Parameters**
+
+- `attributeName` (string): Column attribute.
 
 **`addNewPrintJobItem()`**
 
@@ -5991,7 +3285,16 @@ PrintJobHistory hooks every settings link starting with "#settings_plugin_PrintJ
 - `pluginSettings` (Object): The plugin's settings observables.
 
 <details>
-<summary>Members (1)</summary>
+<summary>Members (3)</summary>
+
+**`resetPluginSettings(pluginSettingsStorage, newSettings)`**
+
+Write new values into the plugin settings observables, one level of nesting deep.
+
+**Parameters**
+
+- `pluginSettingsStorage` (Object): Settings observables.
+- `newSettings` (Object): New values.
 
 **`assignResetSettingsFeature(PLUGIN_ID_string, mapSettingsToViewModel_function)`**
 
@@ -6002,6 +3305,10 @@ the defaults into the dialog; nothing is stored until the user saves.
 
 - `PLUGIN_ID_string` (string): Plugin identifier.
 - `mapSettingsToViewModel_function` (Function): Applies the loaded defaults to the view model.
+
+**`updateResetButtonVisibility()`**
+
+Show the reset button only on the plugin's settings pane.
 
 </details>
 
@@ -6025,7 +3332,17 @@ Keeps the table state and asks for the matching items whenever it changes.
 - `[holdInitialLoad]` (boolean): True: no query is sent until releaseLoad() is called.
 
 <details>
-<summary>Members (14)</summary>
+<summary>Members (16)</summary>
+
+**`_toPageSize(selectedPageSize)`**
+
+Convert a page size choice to a number; "all" becomes 0.
+
+**Parameters**
+
+- `selectedPageSize` (string): Page size choice.
+
+**Returns (number):** Page size.
 
 **`releaseLoad()`**
 
@@ -6046,6 +3363,10 @@ Keeps the header checkbox in step with a row checkbox.
 **Parameters**
 
 - `checkedValue` (boolean): State of the row checkbox.
+
+**`_loadItems()`**
+
+Load the current table page, unless loading is held.
 
 **`getTableQuery()`**
 
