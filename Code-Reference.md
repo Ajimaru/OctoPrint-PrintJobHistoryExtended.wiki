@@ -1,7 +1,7 @@
 # Code Reference
 
 > [!NOTE]
-> Generated from the Python docstrings and JSDoc comments at commit [`2582774`](https://github.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/commit/25827746203422c6709abfc6e92c52720233d3da)
+> Generated from the Python docstrings and JSDoc comments at commit [`7337e9b`](https://github.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/commit/7337e9b33d006f0efe4585f5fd8ae490a879217b)
 > on every wiki sync. Edit the source code, not this page.
 
 **Python:** [`octoprint_PrintJobHistoryExtended.CameraManager`](#octoprint_printjobhistoryextendedcameramanager) · [`octoprint_PrintJobHistoryExtended.DatabaseManager`](#octoprint_printjobhistoryextendeddatabasemanager) · [`octoprint_PrintJobHistoryExtended.WrappedLoggingHandler`](#octoprint_printjobhistoryextendedwrappedlogginghandler) · [`octoprint_PrintJobHistoryExtended`](#octoprint_printjobhistoryextended) · [`octoprint_PrintJobHistoryExtended.api.PrintJobHistoryExtendedAPI`](#octoprint_printjobhistoryextendedapiprintjobhistoryextendedapi) · [`octoprint_PrintJobHistoryExtended.api.TransformPrintJob2JSON`](#octoprint_printjobhistoryextendedapitransformprintjob2json) · [`octoprint_PrintJobHistoryExtended.api.TransformSlicerSettings2JSON`](#octoprint_printjobhistoryextendedapitransformslicersettings2json) · [`octoprint_PrintJobHistoryExtended.api`](#octoprint_printjobhistoryextendedapi) · [`octoprint_PrintJobHistoryExtended.common.CSVExportImporter`](#octoprint_printjobhistoryextendedcommoncsvexportimporter) · [`octoprint_PrintJobHistoryExtended.common.CameraSettingsMigration`](#octoprint_printjobhistoryextendedcommoncamerasettingsmigration) · [`octoprint_PrintJobHistoryExtended.common.DateTimeUtils`](#octoprint_printjobhistoryextendedcommondatetimeutils) · [`octoprint_PrintJobHistoryExtended.common.NoteSanitizer`](#octoprint_printjobhistoryextendedcommonnotesanitizer) · [`octoprint_PrintJobHistoryExtended.common.PendingDialogStore`](#octoprint_printjobhistoryextendedcommonpendingdialogstore) · [`octoprint_PrintJobHistoryExtended.common.PrintCalendar`](#octoprint_printjobhistoryextendedcommonprintcalendar) · [`octoprint_PrintJobHistoryExtended.common.PrintJobUtils`](#octoprint_printjobhistoryextendedcommonprintjobutils) · [`octoprint_PrintJobHistoryExtended.common.PrinterFileSlicerSettings`](#octoprint_printjobhistoryextendedcommonprinterfileslicersettings) · [`octoprint_PrintJobHistoryExtended.common.ResetAbleLogFileHandler`](#octoprint_printjobhistoryextendedcommonresetablelogfilehandler) · [`octoprint_PrintJobHistoryExtended.common.SettingsKeys`](#octoprint_printjobhistoryextendedcommonsettingskeys) · [`octoprint_PrintJobHistoryExtended.common.SlicerSettingsParser`](#octoprint_printjobhistoryextendedcommonslicersettingsparser) · [`octoprint_PrintJobHistoryExtended.common.StringUtils`](#octoprint_printjobhistoryextendedcommonstringutils) · [`octoprint_PrintJobHistoryExtended.common`](#octoprint_printjobhistoryextendedcommon) · [`octoprint_PrintJobHistoryExtended.models.BaseModel`](#octoprint_printjobhistoryextendedmodelsbasemodel) · [`octoprint_PrintJobHistoryExtended.models.CostModel`](#octoprint_printjobhistoryextendedmodelscostmodel) · [`octoprint_PrintJobHistoryExtended.models.FilamentModel`](#octoprint_printjobhistoryextendedmodelsfilamentmodel) · [`octoprint_PrintJobHistoryExtended.models.PluginMetaDataModel`](#octoprint_printjobhistoryextendedmodelspluginmetadatamodel) · [`octoprint_PrintJobHistoryExtended.models.PrintJobModel`](#octoprint_printjobhistoryextendedmodelsprintjobmodel) · [`octoprint_PrintJobHistoryExtended.models.PrintJobSpoolMapModel`](#octoprint_printjobhistoryextendedmodelsprintjobspoolmapmodel) · [`octoprint_PrintJobHistoryExtended.models.TemperatureModel`](#octoprint_printjobhistoryextendedmodelstemperaturemodel) · [`octoprint_PrintJobHistoryExtended.models`](#octoprint_printjobhistoryextendedmodels) · [`octoprint_PrintJobHistoryExtended.services.PrintJobService`](#octoprint_printjobhistoryextendedservicesprintjobservice) · [`octoprint_PrintJobHistoryExtended.services.SlicerSettingsService`](#octoprint_printjobhistoryextendedservicesslicersettingsservice) · [`octoprint_PrintJobHistoryExtended.services`](#octoprint_printjobhistoryextendedservices)
@@ -1635,7 +1635,7 @@ Builds the plugin's URLs and calls its blueprint routes.
 - `baseUrl` (string): OctoPrint's base URL.
 
 <details>
-<summary>Members (35)</summary>
+<summary>Members (34)</summary>
 
 **`_buildRequestQuery(data)`**
 
@@ -1647,27 +1647,17 @@ Build a URL query string from a data object; a string is returned as-is.
 
 **Returns (string):** Query string.
 
-**`_addApiKeyIfNecessary(urlContext)`**
-
-Append the UI API key to a URL, if there is one.
-
-**Parameters**
-
-- `urlContext` (string): URL.
-
-**Returns (string):** URL with the API key.
-
 **`getDownloadDatabaseUrl()`**
 
 URL to download the SQLite database file.
 
-**Returns (string):** URL, with the API key when the UI uses one.
+**Returns (string):** URL.
 
 **`getSampleCSVUrl()`**
 
 URL of a sample CSV file with every column.
 
-**Returns (string):** URL, with the API key when the UI uses one.
+**Returns (string):** URL.
 
 **`getDatabaseBackupDownloadUrl(backupFileName)`**
 
@@ -1677,13 +1667,13 @@ URL to download a database backup.
 
 - `backupFileName` (string): Backup file name.
 
-**Returns (string):** URL, with the API key when the UI uses one.
+**Returns (string):** URL.
 
 **`getDatabaseDumpExportUrl()`**
 
 URL to export a dump of the database.
 
-**Returns (string):** URL, with the API key when the UI uses one.
+**Returns (string):** URL.
 
 **`getExportUrl(exportType)`**
 
@@ -1693,7 +1683,7 @@ URL to export the print jobs.
 
 - `exportType` (string): Export format, `CSV`.
 
-**Returns (string):** URL, with the API key when the UI uses one.
+**Returns (string):** URL.
 
 **`getSnapshotUrl(snapshotFilename)`**
 
@@ -1703,7 +1693,7 @@ URL of a print job image.
 
 - `snapshotFilename` (string): Image name of the job.
 
-**Returns (string):** URL, with the API key when the UI uses one.
+**Returns (string):** URL.
 
 **`callCreateSingleReportUrl(databaseId)`**
 
@@ -1713,7 +1703,7 @@ URL of the report of one print job.
 
 - `databaseId` ((number|string)): Job id, or `sample`.
 
-**Returns (string):** URL, with the API key when the UI uses one.
+**Returns (string):** URL.
 
 **`callCreateMultiReportUrl(tableQuery)`**
 
@@ -1723,7 +1713,7 @@ URL of the report of several print jobs.
 
 - `tableQuery` ((Object|string)): Table query, or `sample`.
 
-**Returns (string):** URL, with the API key when the UI uses one.
+**Returns (string):** URL.
 
 **`getPrintJobReportTemplateUrl(reportType)`**
 
@@ -1733,7 +1723,7 @@ URL to download a report template.
 
 - `reportType` (string): `single` or `multi`.
 
-**Returns (string):** URL, with the API key when the UI uses one.
+**Returns (string):** URL.
 
 **`uploadSnapshotUrl(snapshotFilename)`**
 
@@ -1743,7 +1733,7 @@ URL to upload a print job image.
 
 - `snapshotFilename` (string): Image name of the job.
 
-**Returns (string):** URL, with the API key when the UI uses one.
+**Returns (string):** URL.
 
 **`callLoadPrintJobsByQuery(tableQuery, responseHandler)`**
 
