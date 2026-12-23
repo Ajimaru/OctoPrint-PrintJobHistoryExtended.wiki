@@ -1,7 +1,7 @@
 # Code Reference
 
 > [!NOTE]
-> Generated from the Python docstrings and JSDoc comments at commit [`7337e9b`](https://github.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/commit/7337e9b33d006f0efe4585f5fd8ae490a879217b)
+> Generated from the Python docstrings and JSDoc comments at commit [`19a6474`](https://github.com/Ajimaru/OctoPrint-PrintJobHistoryExtended/commit/19a6474f207d090d58c8ea01f9d8a30251db2be7)
 > on every wiki sync. Edit the source code, not this page.
 
 **Python:** [`octoprint_PrintJobHistoryExtended.CameraManager`](#octoprint_printjobhistoryextendedcameramanager) · [`octoprint_PrintJobHistoryExtended.DatabaseManager`](#octoprint_printjobhistoryextendeddatabasemanager) · [`octoprint_PrintJobHistoryExtended.WrappedLoggingHandler`](#octoprint_printjobhistoryextendedwrappedlogginghandler) · [`octoprint_PrintJobHistoryExtended`](#octoprint_printjobhistoryextended) · [`octoprint_PrintJobHistoryExtended.api.PrintJobHistoryExtendedAPI`](#octoprint_printjobhistoryextendedapiprintjobhistoryextendedapi) · [`octoprint_PrintJobHistoryExtended.api.TransformPrintJob2JSON`](#octoprint_printjobhistoryextendedapitransformprintjob2json) · [`octoprint_PrintJobHistoryExtended.api.TransformSlicerSettings2JSON`](#octoprint_printjobhistoryextendedapitransformslicersettings2json) · [`octoprint_PrintJobHistoryExtended.api`](#octoprint_printjobhistoryextendedapi) · [`octoprint_PrintJobHistoryExtended.common.CSVExportImporter`](#octoprint_printjobhistoryextendedcommoncsvexportimporter) · [`octoprint_PrintJobHistoryExtended.common.CameraSettingsMigration`](#octoprint_printjobhistoryextendedcommoncamerasettingsmigration) · [`octoprint_PrintJobHistoryExtended.common.DateTimeUtils`](#octoprint_printjobhistoryextendedcommondatetimeutils) · [`octoprint_PrintJobHistoryExtended.common.NoteSanitizer`](#octoprint_printjobhistoryextendedcommonnotesanitizer) · [`octoprint_PrintJobHistoryExtended.common.PendingDialogStore`](#octoprint_printjobhistoryextendedcommonpendingdialogstore) · [`octoprint_PrintJobHistoryExtended.common.PrintCalendar`](#octoprint_printjobhistoryextendedcommonprintcalendar) · [`octoprint_PrintJobHistoryExtended.common.PrintJobUtils`](#octoprint_printjobhistoryextendedcommonprintjobutils) · [`octoprint_PrintJobHistoryExtended.common.PrinterFileSlicerSettings`](#octoprint_printjobhistoryextendedcommonprinterfileslicersettings) · [`octoprint_PrintJobHistoryExtended.common.ResetAbleLogFileHandler`](#octoprint_printjobhistoryextendedcommonresetablelogfilehandler) · [`octoprint_PrintJobHistoryExtended.common.SettingsKeys`](#octoprint_printjobhistoryextendedcommonsettingskeys) · [`octoprint_PrintJobHistoryExtended.common.SlicerSettingsParser`](#octoprint_printjobhistoryextendedcommonslicersettingsparser) · [`octoprint_PrintJobHistoryExtended.common.StringUtils`](#octoprint_printjobhistoryextendedcommonstringutils) · [`octoprint_PrintJobHistoryExtended.common`](#octoprint_printjobhistoryextendedcommon) · [`octoprint_PrintJobHistoryExtended.models.BaseModel`](#octoprint_printjobhistoryextendedmodelsbasemodel) · [`octoprint_PrintJobHistoryExtended.models.CostModel`](#octoprint_printjobhistoryextendedmodelscostmodel) · [`octoprint_PrintJobHistoryExtended.models.FilamentModel`](#octoprint_printjobhistoryextendedmodelsfilamentmodel) · [`octoprint_PrintJobHistoryExtended.models.PluginMetaDataModel`](#octoprint_printjobhistoryextendedmodelspluginmetadatamodel) · [`octoprint_PrintJobHistoryExtended.models.PrintJobModel`](#octoprint_printjobhistoryextendedmodelsprintjobmodel) · [`octoprint_PrintJobHistoryExtended.models.PrintJobSpoolMapModel`](#octoprint_printjobhistoryextendedmodelsprintjobspoolmapmodel) · [`octoprint_PrintJobHistoryExtended.models.TemperatureModel`](#octoprint_printjobhistoryextendedmodelstemperaturemodel) · [`octoprint_PrintJobHistoryExtended.models`](#octoprint_printjobhistoryextendedmodels) · [`octoprint_PrintJobHistoryExtended.services.PrintJobService`](#octoprint_printjobhistoryextendedservicesprintjobservice) · [`octoprint_PrintJobHistoryExtended.services.SlicerSettingsService`](#octoprint_printjobhistoryextendedservicesslicersettingsservice) · [`octoprint_PrintJobHistoryExtended.services`](#octoprint_printjobhistoryextendedservices)
@@ -1183,11 +1183,15 @@ Helpers to locate a print job's file and check whether it can be printed again.
 #### Functions
 
 <details>
-<summary>Functions (4)</summary>
+<summary>Functions (5)</summary>
 
 **`isPlaceholderFilePath(filePath)`**
 
 Return whether the file path is empty or the placeholder for an unknown file.
+
+**`isSameFilePath(filePath, otherFilePath)`**
+
+Return whether two paths name one file, even if one of them lacks the folder.
 
 **`fileOriginOrLocal(fileOrigin)`**
 
@@ -1212,11 +1216,19 @@ Read slicer settings from files stored on the printer, including 3MF archives.
 #### Functions
 
 <details>
-<summary>Functions (3)</summary>
+<summary>Functions (5)</summary>
 
 **`resolvePrinterFilePath(fileExists, path)`**
 
 Return the existing path of a printer file, trying 3MF suffixes too, or None.
+
+**`isRefusedByPrinter(error)`**
+
+Return whether a download failed because the printer has no such file.
+
+**`findNewestFileNamed(printerFiles, name)`**
+
+Return the newest printer file of that name in any folder, or None.
 
 **`selectPlateGcode(memberNames, plate)`**
 
